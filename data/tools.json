@@ -1,0 +1,4506 @@
+{
+ "schema": "awesome-hub/tool@v3",
+ "domain": "motion",
+ "generated": "2026-11-30",
+ "tools": [
+  {
+   "id": "hallmark",
+   "name": "Hallmark",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/Nutlope/hallmark"
+   },
+   "summary": {
+    "en": "Anti-AI-slop design skill for Claude Code, Cursor and Codex",
+    "zh-TW": "反「AI 味」設計 skill（Claude Code／Cursor／Codex）"
+   },
+   "tasks": [
+    "design.anti-slop"
+   ],
+   "stages": [
+    "style"
+   ],
+   "io": {
+    "input": [
+     "html"
+    ],
+    "output": [
+     "html"
+    ]
+   },
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ],
+    "agent_docs": [
+     "AGENTS.md"
+    ]
+   },
+   "relations": [
+    {
+     "type": "alternative",
+     "target": "unslop"
+    }
+   ],
+   "github": {
+    "stars": 62830,
+    "last_push": "2026-11-11",
+    "latest_release": null,
+    "archived": false,
+    "language": "CSS",
+    "license_detected": "MIT",
+    "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+    "created_at": "2026-04-27"
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://x.com/woodxbt/status/2126674130615312458",
+      "author": "@woodxbt",
+      "date": "2026-11-28",
+      "claim": "Hallmark → keeps your work from looking generated"
+     }
+    ],
+    "verified_on": "2026-11-29"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set from X posts (@woodxbt, @Y0urDumble) research"
+     }
+    ]
+   },
+   "home_domain": "video",
+   "domains": [
+    "video",
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/Nutlope/hallmark"
+  },
+  {
+   "id": "unslop",
+   "name": "unslop",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/heydamir/unslop"
+   },
+   "summary": {
+    "en": "Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+    "zh-TW": "把「一看就是 AI 做的」介面重新設計得像人做的 Claude skill"
+   },
+   "tasks": [
+    "design.anti-slop"
+   ],
+   "stages": [
+    "style"
+   ],
+   "io": {
+    "input": [
+     "html"
+    ],
+    "output": [
+     "html"
+    ]
+   },
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "CC-BY-4.0",
+    "name": "CC-BY-4.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ]
+   },
+   "github": {
+    "stars": 23462,
+    "last_push": "2026-11-15",
+    "latest_release": null,
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "CC-BY-4.0",
+    "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+    "created_at": "2026-10-29"
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://x.com/woodxbt/status/2126674130615312458",
+      "author": "@woodxbt",
+      "date": "2026-11-28",
+      "claim": "unslop → AI-looking screens, redesigned to feel human"
+     }
+    ],
+    "verified_on": "2026-11-29"
+   },
+   "notes": {
+    "en": "UI design skill, not video-specific; relevant when motion is built in HTML (HyperFrames/Remotion)."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set from X posts (@woodxbt, @Y0urDumble) research"
+     }
+    ]
+   },
+   "home_domain": "video",
+   "domains": [
+    "video",
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/heydamir/unslop"
+  },
+  {
+   "id": "lottiefiles-motion-design-skill",
+   "name": "motion-design-skill",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/LottieFiles/motion-design-skill"
+   },
+   "summary": {
+    "en": "Motion design principles for AI agents: timing, easing, choreography, Disney principles",
+    "zh-TW": "給 AI agent 的動態設計原則（時機、緩動、編排、迪士尼動畫原則）"
+   },
+   "tasks": [
+    "design.motion-principles"
+   ],
+   "stages": [
+    "animate"
+   ],
+   "io": {
+    "input": [],
+    "output": []
+   },
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "any-agent"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 3883,
+    "last_push": "2026-11-23",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "MIT",
+    "description": "Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI",
+    "created_at": "2026-03-12"
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://x.com/Y0urDumble/status/2115164938884862375",
+      "author": "@Y0urDumble (X Article 'How to build a 2.5D motion studio with Opus 5.5')",
+      "date": "2026-10-27",
+      "claim": "Animation principles"
+     },
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Official (LottieFiles) — universal motion principles"
+     }
+    ],
+    "verified_on": "2026-11-29",
+    "editorial": {
+     "verdict": "official"
+    }
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set from X posts (@woodxbt, @Y0urDumble) research"
+     }
+    ]
+   },
+   "home_domain": "video",
+   "domains": [
+    "video",
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/LottieFiles/motion-design-skill"
+  },
+  {
+   "id": "awesome-claude-video-skills",
+   "name": "awesome-claude-video-skills",
+   "kind": "collection",
+   "source": {
+    "repo": "https://github.com/zhuyansen/awesome-claude-video-skills"
+   },
+   "summary": {
+    "en": "Curated list: 180 open-source video skills/toolkits for coding agents, by type, security-graded",
+    "zh-TW": "精選清單：180 個讓 coding agent 做影片的開源 skill，依類型分、附安全評級"
+   },
+   "tasks": [
+    "meta.collection"
+   ],
+   "stages": [],
+   "io": {
+    "input": [],
+    "output": []
+   },
+   "interfaces": [
+    "list"
+   ],
+   "runs_in": [],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": null,
+    "name": "CC0-1.0 (list text)",
+    "class": "public-domain",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "docs_languages": [
+    "en",
+    "zh-CN"
+   ],
+   "github": {
+    "stars": 3025,
+    "last_push": "2026-11-29",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "NOASSERTION",
+    "description": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.",
+    "created_at": "2026-09-27"
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://x.com/Y0urDumble/status/2115164938884862375",
+      "author": "@Y0urDumble (X Article 'How to build a 2.5D motion studio with Opus 5.5')",
+      "date": "2026-10-27",
+      "claim": "180 video skills, graded"
+     }
+    ],
+    "verified_on": "2026-11-29"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set from X posts (@woodxbt, @Y0urDumble) research"
+     }
+    ]
+   },
+   "home_domain": "video",
+   "domains": [
+    "video",
+    "motion",
+    "music",
+    "voice",
+    "agents",
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/zhuyansen/awesome-claude-video-skills"
+  },
+  {
+   "id": "awesome-blender-seedance-workflow-usecases",
+   "name": "Awesome-Blender-Seedance-Workflow-Usecases",
+   "kind": "collection",
+   "source": {
+    "repo": "https://github.com/Evolink-AI/Awesome-Blender-Seedance-Workflow-Usecases",
+    "homepage": "https://evolink.ai/cookbook/blender-to-video"
+   },
+   "summary": {
+    "en": "Curated Blender + Seedance workflows for AI filmmaking: previs, camera control, Blender MCP, reference video, and agent-guided use cases.",
+    "zh-TW": "Blender + Seedance 的 AI 拍片工作流精選：預視、運鏡控制、Blender MCP、參考影片與 agent 引導用法"
+   },
+   "tasks": [
+    "meta.collection"
+   ],
+   "interfaces": [
+    "list"
+   ],
+   "license": {
+    "spdx": null,
+    "name": null,
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": true
+   },
+   "github": {
+    "stars": 360,
+    "last_push": "2026-07-20",
+    "created_at": "2026-06-29",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "NOASSERTION",
+    "description": "Curated Blender + Seedance workflows for AI filmmaking: previs, camera control, Blender MCP, reference video, and agent-guided use cases."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2026-07-01) — curated Blender + Seedance AI-filmmaking workflows"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/Evolink-AI/Awesome-Blender-Seedance-Workflow-Usecases",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2026-07-01) — curated Blender + Seedance AI-filmmaking workflows"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video",
+    "motion",
+    "music",
+    "voice",
+    "agents",
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/Evolink-AI/Awesome-Blender-Seedance-Workflow-Usecases"
+  },
+  {
+   "id": "pixel2motion",
+   "name": "pixel2motion",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/nolangz/pixel2motion",
+    "homepage": "https://nolangz.github.io/pixel2motion/"
+   },
+   "summary": {
+    "en": "AI logo animation skill: turn raster logos into smooth SVG animation, animated HTML demos, GIF/video previews, and motion QA evidence.",
+    "zh-TW": "AI Logo 動畫 skill：把點陣 Logo 變成流暢的 SVG 動畫、HTML 示範與 GIF／影片預覽"
+   },
+   "tasks": [
+    "motion.vector-lottie"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 2734,
+    "last_push": "2026-08-21",
+    "created_at": "2026-06-12",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "AI logo animation skill: turn raster logos into smooth SVG animation, animated HTML demos, GIF/video previews, and motion QA evidence."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2026-06-16) — logo → SVG/HTML/Lottie animation skill"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/nolangz/pixel2motion",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2026-06-16) — logo → SVG/HTML/Lottie animation skill"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video",
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/nolangz/pixel2motion"
+  },
+  {
+   "id": "gsap-skills",
+   "name": "GSAP skills",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/greensock/gsap-skills"
+   },
+   "summary": {
+    "en": "Official AI skills teaching coding agents to use GSAP correctly",
+    "zh-TW": "GSAP 官方 agent skills"
+   },
+   "tasks": [
+    "motion.web-animation"
+   ],
+   "stages": [
+    "animate"
+   ],
+   "io": {
+    "input": [
+     "prompt"
+    ],
+    "output": [
+     "js"
+    ]
+   },
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "cursor",
+    "codex",
+    "gemini"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude",
+     "cursor"
+    ],
+    "agent_docs": [
+     "AGENTS.md",
+     "CLAUDE.md",
+     "GEMINI.md"
+    ]
+   },
+   "relations": [
+    {
+     "type": "skill-for",
+     "target": "gsap"
+    }
+   ],
+   "github": {
+    "stars": 19272,
+    "last_push": "2026-07-29",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "MIT",
+    "description": "Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage.",
+    "created_at": "2026-03-04"
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://x.com/Y0urDumble/status/2115164938884862375",
+      "author": "@Y0urDumble (X Article 'How to build a 2.5D motion studio with Opus 5.5')",
+      "date": "2026-10-27",
+      "claim": "GSAP official skills"
+     },
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Official GSAP — core API, timelines, ScrollTrigger, plugins"
+     }
+    ],
+    "verified_on": "2026-11-29",
+    "editorial": {
+     "verdict": "official"
+    }
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set from X posts (@woodxbt, @Y0urDumble) research"
+     }
+    ]
+   },
+   "home_domain": "video",
+   "domains": [
+    "video",
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/greensock/gsap-skills"
+  },
+  {
+   "id": "papercraft",
+   "name": "papercraft",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/xikhar/papercraft"
+   },
+   "summary": {
+    "en": "Agent skill for games, interactive scenes and animations in a pop-up papercraft style",
+    "zh-TW": "做立體紙藝（pop-up）風格動畫、互動場景的 agent skill"
+   },
+   "tasks": [
+    "style.library",
+    "motion.web-animation"
+   ],
+   "stages": [
+    "animate"
+   ],
+   "io": {
+    "input": [
+     "prompt"
+    ],
+    "output": [
+     "html"
+    ]
+   },
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1668,
+    "last_push": "2026-11-28",
+    "latest_release": null,
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+    "created_at": "2026-11-21"
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://x.com/woodxbt/status/2126674130615312458",
+      "author": "@woodxbt",
+      "date": "2026-11-28",
+      "claim": "papercraft → pop-up paper scenes that fold open"
+     }
+    ],
+    "verified_on": "2026-11-29"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set from X posts (@woodxbt, @Y0urDumble) research"
+     }
+    ]
+   },
+   "home_domain": "video",
+   "domains": [
+    "video",
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/xikhar/papercraft"
+  },
+  {
+   "id": "scroll-world",
+   "name": "scroll-world",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/oso95/scroll-world"
+   },
+   "summary": {
+    "en": "A skill that turn any brand into a scrollable 3D world landing page",
+    "zh-TW": "把任何品牌變成可捲動 3D 世界登陸頁的 skill"
+   },
+   "tasks": [
+    "3d.web"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 11204,
+    "last_push": "2026-07-29",
+    "created_at": "2026-07-06",
+    "latest_release": null,
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "A skill that turn any brand into a scrollable 3D world landing page"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2026-07-13) — skill: brand → scrollable 3D world landing page"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/oso95/scroll-world",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2026-07-13) — skill: brand → scrollable 3D world landing page"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/oso95/scroll-world"
+  },
+  {
+   "id": "threejs-skills",
+   "name": "threejs-skills",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/CloudAI-X/threejs-skills",
+    "homepage": "https://x.com/cloudxdev"
+   },
+   "summary": {
+    "en": "Three.js scene setup, materials, animation patterns",
+    "zh-TW": "Three.js 場景、材質、動畫模式"
+   },
+   "tasks": [
+    "3d.web"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "relations": [
+    {
+     "type": "skill-for",
+     "target": "threejs"
+    }
+   ],
+   "github": {
+    "stars": 4557,
+    "last_push": "2026-10-19",
+    "created_at": "2026-01-19",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "MIT",
+    "description": ""
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Three.js scene setup, materials, animation patterns"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "differentiated"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/CloudAI-X/threejs-skills"
+  },
+  {
+   "id": "claudedesignskills",
+   "name": "claudedesignskills",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/freshtechbro/claudedesignskills"
+   },
+   "summary": {
+    "en": "Three.js / R3F / GSAP-ScrollTrigger / Babylon / Motion / Lottie skill collection",
+    "zh-TW": "Three.js／R3F／GSAP／Babylon／Motion／Lottie skill 合集"
+   },
+   "tasks": [
+    "3d.web",
+    "motion.web-animation",
+    "motion.vector-lottie"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ],
+    "agent_docs": [
+     "CLAUDE.md"
+    ]
+   },
+   "github": {
+    "stars": 1469,
+    "last_push": "2025-11-20",
+    "created_at": "2025-10-25",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "A comprehensive collection of Claude Code skills for modern web development, specializing in 3D graphics, animation, and interactive web experiences."
+   },
+   "lifecycle": {
+    "status": "watch",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "listed",
+      "to": "watch",
+      "by": "bot:staleness",
+      "reason": "no push for 375 days"
+     }
+    ],
+    "flags": [
+     "no push for 375 days"
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Three.js / R3F / GSAP-ScrollTrigger / Babylon / Motion / Lottie collection"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "differentiated"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "stale",
+   "agent_score": 3,
+   "url": "https://github.com/freshtechbro/claudedesignskills"
+  },
+  {
+   "id": "anthropic-frontend-design",
+   "name": "Frontend Design (Anthropic)",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/anthropics/skills",
+    "subpath": "skills/frontend-design",
+    "homepage": "https://claude.com/blog/improving-frontend-design-through-skills"
+   },
+   "summary": {
+    "en": "Official (Anthropic) — forces deliberate aesthetic choices, bans overused fonts",
+    "zh-TW": "官方（Anthropic）：強迫做出有意識的美感選擇、禁用爛大街字型"
+   },
+   "tasks": [
+    "design.anti-slop"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": null,
+    "name": null,
+    "class": "unknown",
+    "commercial_use": "unknown",
+    "note": "No LICENSE at repo root; check the skill folder."
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ]
+   },
+   "github": {
+    "stars": 202224,
+    "last_push": "2026-11-16",
+    "created_at": "2025-09-22",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "none",
+    "description": "Public repository for Agent Skills"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Official (Anthropic) — forces deliberate aesthetic choices, bans overused fonts"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "official"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design"
+  },
+  {
+   "id": "ui-ux-pro-max-skill",
+   "name": "ui-ux-pro-max-skill",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "homepage": "https://www.uupm.cc/"
+   },
+   "summary": {
+    "en": "Opinionated UI styling / UX rules bundle",
+    "zh-TW": "有主見的 UI 風格／UX 規則包"
+   },
+   "tasks": [
+    "design.anti-slop",
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ],
+    "agent_docs": [
+     "AGENTS.md",
+     "CLAUDE.md"
+    ]
+   },
+   "github": {
+    "stars": 155859,
+    "last_push": "2026-11-28",
+    "created_at": "2025-11-30",
+    "latest_release": "v2.15.0",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Opinionated UI styling / UX rules bundle"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "borderline"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+   "id": "make-interfaces-feel-better",
+   "name": "Make Interfaces Feel Better",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/jakubkrehel/make-interfaces-feel-better",
+    "homepage": "https://jakub.kr/writing/details-that-make-interfaces-feel-better"
+   },
+   "summary": {
+    "en": "Small design-engineering details that compound into better interfaces",
+    "zh-TW": "讓介面更好用的小細節（設計工程）"
+   },
+   "tasks": [
+    "design.anti-slop"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "agent_docs": [
+     "AGENTS.md",
+     "CLAUDE.md"
+    ]
+   },
+   "github": {
+    "stars": 4386,
+    "last_push": "2026-11-18",
+    "created_at": "2026-03-13",
+    "latest_release": null,
+    "archived": false,
+    "language": "Markdown",
+    "license_detected": "MIT",
+    "description": "An agent skill that helps make your interface feel better."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Small design-engineering details that compound into better interfaces"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "differentiated"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/jakubkrehel/make-interfaces-feel-better"
+  },
+  {
+   "id": "styleseed",
+   "name": "StyleSeed",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/bitjaru/styleseed",
+    "homepage": "https://styleseed-demo.vercel.app"
+   },
+   "summary": {
+    "en": "Slash-command skills for design judgment — coherence, hierarchy, UX writing",
+    "zh-TW": "設計判斷的 slash 指令 skill：一致性、層級、UX 文案"
+   },
+   "tasks": [
+    "design.anti-slop"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude",
+     "codex"
+    ],
+    "agent_docs": [
+     "AGENTS.md"
+    ]
+   },
+   "github": {
+    "stars": 1073,
+    "last_push": "2026-11-28",
+    "created_at": "2026-04-07",
+    "latest_release": "v5.0.0",
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "Open-source design-method engine for Claude Code, Codex & Cursor. One agent skill with 22 internal workflows for fixed design judgment, multiple grammars, semantic palettes, reference compilation, and evidence-verified UI. MIT."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Slash-command skills for design judgment — coherence, hierarchy, UX-writing"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "borderline"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/bitjaru/styleseed"
+  },
+  {
+   "id": "impeccable",
+   "name": "Impeccable",
+   "kind": "agent-skill",
+   "source": {
+    "homepage": "https://impeccable.style/",
+    "repo": "https://github.com/pbakaus/impeccable"
+   },
+   "summary": {
+    "en": "20 design commands — typography, spacing, visual hierarchy",
+    "zh-TW": "20 個設計指令：字體、間距、視覺層級"
+   },
+   "tasks": [
+    "design.anti-slop"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": null,
+    "name": null,
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "20 design commands — typography, spacing, visual hierarchy"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "borderline"
+    }
+   },
+   "notes": {
+    "en": "Website only (HTTP 200); GitHub repo not verified."
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "n/a",
+   "agent_score": 3,
+   "url": "https://github.com/pbakaus/impeccable"
+  },
+  {
+   "id": "taste-skill",
+   "name": "Taste Skill",
+   "kind": "agent-skill",
+   "source": {
+    "homepage": "https://www.tasteskill.dev/",
+    "repo": "https://github.com/Leonxlnx/taste-skill"
+   },
+   "summary": {
+    "en": "Open-source SKILL.md that stops agents producing cookie-cutter frontends",
+    "zh-TW": "開源 SKILL.md，讓 agent 不再做出千篇一律的前端"
+   },
+   "tasks": [
+    "design.anti-slop"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": null,
+    "name": null,
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Open-source SKILL.md that stops agents producing cookie-cutter frontends"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "differentiated"
+    }
+   },
+   "notes": {
+    "en": "Website only (HTTP 200); GitHub repo not verified."
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "n/a",
+   "agent_score": 3,
+   "url": "https://github.com/Leonxlnx/taste-skill"
+  },
+  {
+   "id": "design-motion-principles",
+   "name": "design-motion-principles",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/kylezantos/design-motion-principles"
+   },
+   "summary": {
+    "en": "Build with purposeful motion or audit existing animations (Emil Kowalski / Jakub Krehel / Jhey Tompkins)",
+    "zh-TW": "有目的地做動畫，或審查既有動畫（整理自 Emil Kowalski 等人）"
+   },
+   "tasks": [
+    "design.motion-principles"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1672,
+    "last_push": "2026-05-30",
+    "created_at": "2026-01-14",
+    "latest_release": "v2.1.0",
+    "archived": false,
+    "language": "HTML",
+    "license_detected": "MIT",
+    "description": "A motion design skill with two modes — build interactive components with purposeful motion, or audit existing animations. Context-aware, per-designer guidance distilled from the published work of Emil Kowalski, Jakub Krehel, and Jhey Tompkins."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Two modes — build with purposeful motion, or audit existing animations"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "differentiated"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/kylezantos/design-motion-principles"
+  },
+  {
+   "id": "awesome-claude-skills-travisvn",
+   "name": "awesome-claude-skills",
+   "kind": "collection",
+   "source": {
+    "repo": "https://github.com/travisvn/awesome-claude-skills"
+   },
+   "summary": {
+    "en": "General curated Claude skills list",
+    "zh-TW": "綜合性 Claude skills 精選清單"
+   },
+   "tasks": [
+    "meta.collection"
+   ],
+   "interfaces": [
+    "list"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": null,
+    "name": null,
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 15974,
+    "last_push": "2026-04-28",
+    "created_at": "2025-10-16",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "none",
+    "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "General curated Claude skills list"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video",
+    "music",
+    "voice",
+    "agents",
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/travisvn/awesome-claude-skills"
+  },
+  {
+   "id": "claude-code-frontend-design-toolkit",
+   "name": "Claude-Code-Frontend-Design-Toolkit",
+   "kind": "collection",
+   "source": {
+    "repo": "https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit"
+   },
+   "summary": {
+    "en": "Skills, plugins, MCP, CLAUDE.md tricks for better frontends",
+    "zh-TW": "更好前端的 skill、外掛、MCP 與 CLAUDE.md 技巧合集"
+   },
+   "tasks": [
+    "meta.collection"
+   ],
+   "interfaces": [
+    "list"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": null,
+    "name": null,
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1405,
+    "last_push": "2026-11-25",
+    "created_at": "2026-02-25",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "none",
+    "description": "Everything I've found that actually makes Claude Code output better-looking frontends. Skills, plugins, MCP servers, CLAUDE.md tricks"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Skills, plugins, MCP, CLAUDE.md tricks for better frontends"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video",
+    "music",
+    "voice",
+    "agents",
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit"
+  },
+  {
+   "id": "awesome-claude-design",
+   "name": "awesome-claude-design",
+   "kind": "collection",
+   "source": {
+    "repo": "https://github.com/rohitg00/awesome-claude-design"
+   },
+   "summary": {
+    "en": "DESIGN.md prompts by aesthetic family, skills, video teardowns",
+    "zh-TW": "依美學風格分類的 DESIGN.md 提示詞、skill、影片拆解"
+   },
+   "tasks": [
+    "meta.collection"
+   ],
+   "interfaces": [
+    "list"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1251,
+    "last_push": "2026-04-23",
+    "created_at": "2026-04-19",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "MIT",
+    "description": "Claude Design DESIGN.md prompts by aesthetic family, remix recipes, skills, video teardowns, X signal, honest community takes."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "DESIGN.md prompts by aesthetic family, skills, video teardowns"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video",
+    "music",
+    "voice",
+    "agents",
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/rohitg00/awesome-claude-design"
+  },
+  {
+   "id": "awesome-ai-tools-for-ui",
+   "name": "awesome-ai-tools-for-ui",
+   "kind": "collection",
+   "source": {
+    "repo": "https://github.com/maxbogo/awesome-ai-tools-for-ui"
+   },
+   "summary": {
+    "en": "Broad AI-for-UI list (design subsection)",
+    "zh-TW": "廣泛的 AI UI 工具清單（含設計分類）"
+   },
+   "tasks": [
+    "meta.collection"
+   ],
+   "interfaces": [
+    "list"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": null,
+    "name": null,
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1068,
+    "last_push": "2026-11-03",
+    "created_at": "2026-03-28",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "none",
+    "description": "Curated list of awesome AI tools to build beautiful UI/UX."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Broad AI-for-UI list (design subsection)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video",
+    "music",
+    "voice",
+    "agents",
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/maxbogo/awesome-ai-tools-for-ui"
+  },
+  {
+   "id": "diffusionstudio-lottie",
+   "name": "Lottie (diffusionstudio)",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/diffusionstudio/lottie",
+    "homepage": "https://diffusion.studio"
+   },
+   "summary": {
+    "en": "Generate production-ready Lottie / dotLottie animations",
+    "zh-TW": "產生可上線的 Lottie／dotLottie 動畫"
+   },
+   "tasks": [
+    "motion.vector-lottie"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 5841,
+    "last_push": "2026-07-25",
+    "created_at": "2026-06-04",
+    "latest_release": "v1.0.0",
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "MIT",
+    "description": "Generate production-ready Lottie animations with Claude Code or Codex"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Generate production-ready Lottie / dotLottie animations"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "differentiated"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/diffusionstudio/lottie"
+  },
+  {
+   "id": "scroll-experience-skill",
+   "name": "agentic-awesome-skills (scroll-experience)",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/sickn33/agentic-awesome-skills",
+    "homepage": "https://aaskills.tech/"
+   },
+   "summary": {
+    "en": "Scroll-driven 'experience' pages — pinning, scrub, staged reveals",
+    "zh-TW": "捲動驅動的體驗頁：釘選、拖曳播放、分段揭示"
+   },
+   "tasks": [
+    "motion.web-animation"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ],
+    "agent_docs": [
+     "AGENTS.md"
+    ]
+   },
+   "github": {
+    "stars": 50550,
+    "last_push": "2026-11-29",
+    "created_at": "2026-01-14",
+    "latest_release": "v21.5.0",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Scroll-driven experience pages — pinning, scrub, staged reveals"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "differentiated"
+    }
+   },
+   "notes": {
+    "en": "Large multi-skill repo (50.5k★); only the scroll-experience skill is in scope. Subpath not verified."
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/sickn33/agentic-awesome-skills"
+  },
+  {
+   "id": "scroll-craft",
+   "name": "scroll-craft",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/nateherkai/scroll-craft",
+    "homepage": "https://github.com/nateherkai/scroll-craft"
+   },
+   "summary": {
+    "en": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin.",
+    "zh-TW": "打造高質感、沉浸式捲動網站的 agent skill，支援 Codex、Claude Code 等"
+   },
+   "tasks": [
+    "motion.web-animation"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 5576,
+    "last_push": "2026-09-30",
+    "created_at": "2026-08-22",
+    "latest_release": null,
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2026-08-25) — skill for scroll-driven immersive websites"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/nateherkai/scroll-craft",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2026-08-25) — skill for scroll-driven immersive websites"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/nateherkai/scroll-craft"
+  },
+  {
+   "id": "motion-dev-animations-skill",
+   "name": "Motion.dev animations",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/199-biotechnologies/motion-dev-animations-skill"
+   },
+   "summary": {
+    "en": "120fps Motion.dev — spring physics, scroll effects, gesture interactions",
+    "zh-TW": "Motion.dev 120fps 動畫：彈簧物理、捲動效果、手勢互動"
+   },
+   "tasks": [
+    "motion.web-animation"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "relations": [
+    {
+     "type": "skill-for",
+     "target": "motion"
+    }
+   ],
+   "github": {
+    "stars": 247,
+    "last_push": "2026-03-30",
+    "created_at": "2025-11-07",
+    "latest_release": null,
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "MIT",
+    "description": "Claude Code skill for Motion.dev -- 120fps web animations, spring physics, scroll effects, gesture interactions"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "120fps Motion.dev — spring physics, scroll effects, gesture interactions"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "differentiated"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/199-biotechnologies/motion-dev-animations-skill"
+  },
+  {
+   "id": "animate-skill",
+   "name": "animate-skill",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/delphi-ai/animate-skill"
+   },
+   "summary": {
+    "en": "Next.js/React animations built on Emil Kowalski's course rules",
+    "zh-TW": "依 Emil Kowalski 課程規則做 Next.js／React 動畫"
+   },
+   "tasks": [
+    "motion.web-animation"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": null,
+    "name": null,
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 189,
+    "last_push": "2026-01-28",
+    "created_at": "2026-01-28",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "none",
+    "description": "Claude Code skill for Next.js/React animations based on Emil Kowalski's course"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Next.js/React animations built on Emil Kowalski's course rules"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "differentiated"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/delphi-ai/animate-skill"
+  },
+  {
+   "id": "css-animation-skill",
+   "name": "css-animation-skill",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/neonwatty/css-animation-skill"
+   },
+   "summary": {
+    "en": "Self-contained HTML/CSS animations for walkthroughs, demos, onboarding",
+    "zh-TW": "自包含 HTML／CSS 動畫：導覽、展示、新手引導"
+   },
+   "tasks": [
+    "motion.web-animation"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 19,
+    "last_push": "2026-10-19",
+    "created_at": "2026-02-26",
+    "latest_release": null,
+    "archived": false,
+    "language": "HTML",
+    "license_detected": "MIT",
+    "description": "A Claude Code skill that generates self-contained HTML/CSS animations of app features for walkthroughs, demos, and onboarding"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Self-contained HTML/CSS animations for walkthroughs, demos, onboarding"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "borderline"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/neonwatty/css-animation-skill"
+  },
+  {
+   "id": "transitions-dev",
+   "name": "Transitions.dev",
+   "kind": "style-pack",
+   "source": {
+    "homepage": "https://transitions.dev/",
+    "repo": "https://github.com/Jakubantalik/transitions.dev"
+   },
+   "summary": {
+    "en": "Copy-paste transition patterns for common web-app interactions",
+    "zh-TW": "常見網頁互動的轉場範例，複製即用"
+   },
+   "tasks": [
+    "motion.web-animation"
+   ],
+   "interfaces": [
+    "prompt-library"
+   ],
+   "runs_in": [
+    "browser"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": null,
+    "name": null,
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Copy-paste transition patterns for common web-app interactions"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "borderline"
+    }
+   },
+   "notes": {
+    "en": "Website only (HTTP 200 on 2026-11-30); no GitHub repo verified."
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "n/a",
+   "agent_score": 0,
+   "url": "https://github.com/Jakubantalik/transitions.dev"
+  },
+  {
+   "id": "nothing-design-skill",
+   "name": "Nothing Design Skill",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/dominikmartn/nothing-design-skill"
+   },
+   "summary": {
+    "en": "Nothing-inspired monochrome, typographic, industrial UI",
+    "zh-TW": "Nothing 風格的單色、字體導向、工業感 UI"
+   },
+   "tasks": [
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 2908,
+    "last_push": "2026-11-10",
+    "created_at": "2026-04-01",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "MIT",
+    "description": "A Claude Code skill for generating UI in the Nothing design language. Monochrome, typographic, industrial."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Nothing-inspired monochrome, typographic, industrial UI"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "borderline"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/dominikmartn/nothing-design-skill"
+  },
+  {
+   "id": "material-3-skill",
+   "name": "Material Design 3",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/hamen/material-3-skill"
+   },
+   "summary": {
+    "en": "MD3 tokens, theming, 30+ components, responsive layout, MD3 audits",
+    "zh-TW": "Material Design 3：token、主題、30+ 元件、響應式、MD3 審查"
+   },
+   "tasks": [
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ]
+   },
+   "github": {
+    "stars": 1621,
+    "last_push": "2026-07-15",
+    "created_at": "2026-04-09",
+    "latest_release": "v1.1.1",
+    "archived": false,
+    "language": "Shell",
+    "license_detected": "MIT",
+    "description": "Material Design 3 skill for Claude Code — 30+ components, design tokens, theming, responsive layout, and MD3 compliance audit"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "MD3 tokens, theming, 30+ components, responsive layout, MD3 audits"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "differentiated"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/hamen/material-3-skill"
+  },
+  {
+   "id": "naksha-studio",
+   "name": "naksha-studio",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/Adityaraj0421/naksha-studio",
+    "homepage": "https://github.com/Adityaraj0421/naksha-studio/releases/latest"
+   },
+   "summary": {
+    "en": "A virtual design team for Claude Code, Cursor, Windsurf, Gemini CLI, and Copilot — 30 roles, 70 commands, 16,000+ lines of expert design knowledge. Your agency's design brain, inside your terminal.",
+    "zh-TW": "給 Claude Code、Cursor 等的虛擬設計團隊：30 個角色、70 個指令與大量設計知識"
+   },
+   "tasks": [
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 359,
+    "last_push": "2026-10-18",
+    "created_at": "2026-03-09",
+    "latest_release": "v6.0.0",
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "A virtual design team for Claude Code, Cursor, Windsurf, Gemini CLI, and Copilot — 30 roles, 70 commands, 16,000+ lines of expert design knowledge. Your agency's design brain, inside your terminal."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2026-03-11) — virtual design team skill for coding agents"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/Adityaraj0421/naksha-studio",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2026-03-11) — virtual design team skill for coding agents"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/Adityaraj0421/naksha-studio"
+  },
+  {
+   "id": "tailwind-v4-shadcn-skill",
+   "name": "Tailwind v4 + shadcn",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/secondsky/claude-skills"
+   },
+   "summary": {
+    "en": "Production-tested Tailwind v4 + shadcn/ui setup, dark mode, CSS-var debugging",
+    "zh-TW": "Tailwind v4＋shadcn/ui 實戰設定、深色模式、CSS 變數除錯"
+   },
+   "tasks": [
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ],
+    "agent_docs": [
+     "AGENTS.md",
+     "CLAUDE.md"
+    ]
+   },
+   "github": {
+    "stars": 257,
+    "last_push": "2026-11-22",
+    "created_at": "2025-11-08",
+    "latest_release": null,
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "MIT",
+    "description": "Production-ready skills for Claude Code CLI - Cloudflare, React, Tailwind v4, and AI integrations"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Production-tested Tailwind v4 + shadcn/ui setup"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "differentiated"
+    }
+   },
+   "notes": {
+    "en": "Multi-skill repo; subpath not verified."
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/secondsky/claude-skills"
+  },
+  {
+   "id": "shadcnblocks-skill",
+   "name": "Shadcnblocks",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/masonjames/Shadcnblocks-Skill"
+   },
+   "summary": {
+    "en": "Expert knowledge of 2,500+ shadcn/ui blocks — select, install, compose sections",
+    "zh-TW": "2,500+ shadcn/ui 區塊的選用、安裝與組合"
+   },
+   "tasks": [
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ]
+   },
+   "github": {
+    "stars": 38,
+    "last_push": "2026-01-30",
+    "created_at": "2026-01-29",
+    "latest_release": null,
+    "archived": false,
+    "language": "Shell",
+    "license_detected": "MIT",
+    "description": "Give Claude Code expert knowledge of 2,500+ shadcn/ui blocks and components. This skill lets Claude intelligently select, install, and   compose pre-built UI sections — from landing pages to dashboards to ecommerce flows — so you describe what you want and it picks the right pieces."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Expert knowledge of 2,500+ shadcn/ui blocks"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "differentiated"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/masonjames/Shadcnblocks-Skill"
+  },
+  {
+   "id": "shadcn-claude-skill",
+   "name": "shadcn-claude-skill",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/capraidev/shadcn-claude-skill"
+   },
+   "summary": {
+    "en": "Accessible Next.js UIs with shadcn/ui + Radix primitives",
+    "zh-TW": "用 shadcn/ui＋Radix 做無障礙 Next.js 介面"
+   },
+   "tasks": [
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 4,
+    "last_push": "2026-03-25",
+    "created_at": "2026-03-25",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "MIT",
+    "description": "Claude Code skill for building accessible Next.js UIs with Shadcn UI."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Accessible Next.js UIs with shadcn/ui + Radix primitives"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "differentiated"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/capraidev/shadcn-claude-skill"
+  },
+  {
+   "id": "swiss-design-system",
+   "name": "Swiss Design System",
+   "kind": "agent-skill",
+   "source": {
+    "homepage": "https://swiss.ziki.boo/"
+   },
+   "summary": {
+    "en": "Swiss principles — grotesque type, disciplined grids, restrained color, Tailwind",
+    "zh-TW": "瑞士設計原則：無襯線字、嚴謹網格、克制配色（Tailwind）"
+   },
+   "tasks": [
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": null,
+    "name": null,
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Swiss principles — grotesque type, disciplined grids, restrained color"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "borderline"
+    }
+   },
+   "notes": {
+    "en": "Website only (HTTP 200); GitHub repo not verified."
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "n/a",
+   "agent_score": 3,
+   "url": "https://swiss.ziki.boo/"
+  },
+  {
+   "id": "claude2figma",
+   "name": "claude2figma",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/senlindesign/claude2figma",
+    "homepage": "https://aiinterface.substack.com/p/how-to-make-claude-code-follow-your"
+   },
+   "summary": {
+    "en": "Enforcement layer keeping AI on your design-system rails in Figma: tokens bound, components linked",
+    "zh-TW": "強制 AI 遵守設計系統（Figma）：綁定 token、連結元件"
+   },
+   "tasks": [
+    "ui.figma-handoff"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ]
+   },
+   "github": {
+    "stars": 210,
+    "last_push": "2026-05-13",
+    "created_at": "2026-04-30",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "MIT",
+    "description": "An enforcement layer for Claude Code + Figma — 4 skills that keep AI on your Design System rails. Components stay linked, tokens stay bound, nothing goes off-spec."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Enforcement layer — keeps AI on your design-system rails"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "differentiated"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/senlindesign/claude2figma"
+  },
+  {
+   "id": "claude-code-design-skills",
+   "name": "claude-code-design-skills",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/scoobynko/claude-code-design-skills"
+   },
+   "summary": {
+    "en": "Figma-to-code production workflow",
+    "zh-TW": "Figma 轉程式的製作流程"
+   },
+   "tasks": [
+    "ui.figma-handoff"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 40,
+    "last_push": "2026-10-06",
+    "created_at": "2025-11-02",
+    "latest_release": "v0.2.1",
+    "archived": false,
+    "language": null,
+    "license_detected": "MIT",
+    "description": " Claude Code skills for automated design-to-code workflows. "
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Figma-to-code production workflow"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "borderline"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/scoobynko/claude-code-design-skills"
+  },
+  {
+   "id": "figma-skill",
+   "name": "figma-skill",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/nafiurrahmanniloy/figma-skill"
+   },
+   "summary": {
+    "en": "Universal Figma→code — browse, extract tokens, generate for 7 frameworks",
+    "zh-TW": "通用 Figma 轉程式：瀏覽、抽 token、產生 7 種框架程式碼"
+   },
+   "tasks": [
+    "ui.figma-handoff"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 2,
+    "last_push": "2026-03-12",
+    "created_at": "2026-03-12",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "Universal Figma-to-code skill for Claude Code. Browse, extract tokens, and generate code for 7 frameworks."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Universal Figma→code — browse, extract tokens, generate for 7 frameworks"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "differentiated"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/nafiurrahmanniloy/figma-skill"
+  },
+  {
+   "id": "software-mansion-skills",
+   "name": "Software Mansion skills",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/software-mansion-labs/skills"
+   },
+   "summary": {
+    "en": "Official — from the authors of Reanimated & Gesture Handler; RN animation, gestures, layout transitions",
+    "zh-TW": "官方：Reanimated／Gesture Handler 作者出品，React Native 動畫、手勢、版面轉場"
+   },
+   "tasks": [
+    "ui.mobile-motion"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": null,
+    "name": null,
+    "class": "unknown",
+    "commercial_use": "unknown",
+    "note": "No LICENSE file at repo root (GitHub reports none)."
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ]
+   },
+   "github": {
+    "stars": 312,
+    "last_push": "2026-11-24",
+    "created_at": "2026-01-27",
+    "latest_release": null,
+    "archived": false,
+    "language": "Go",
+    "license_detected": "none",
+    "description": " Software Mansion's set of skills for AI-assisted React Native development."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Official — from the authors of Reanimated & Gesture Handler"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "official"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/software-mansion-labs/skills"
+  },
+  {
+   "id": "huashu-design",
+   "name": "Huashu Design 花叔設計",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/alchaincyf/huashu-design"
+   },
+   "summary": {
+    "en": "HTML-native skill — prototypes, slides, animations, design reviews",
+    "zh-TW": "HTML 原生 skill：原型、簡報、動畫、設計審查"
+   },
+   "tasks": [
+    "ui.prototyping"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 31229,
+    "last_push": "2026-11-23",
+    "created_at": "2026-04-19",
+    "latest_release": "v3.5.0",
+    "archived": false,
+    "language": "HTML",
+    "license_detected": "MIT",
+    "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "HTML-native skill — prototypes, slides, animations, design reviews"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "differentiated"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/alchaincyf/huashu-design"
+  },
+  {
+   "id": "shaders",
+   "name": "shaders",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/shader-effects-inc/shaders",
+    "homepage": "https://shaders.com"
+   },
+   "summary": {
+    "en": "WebGPU components for React, Vue, Svelte, Solid, JS & Framer",
+    "zh-TW": "給 React、Vue、Svelte、Solid、JS 與 Framer 用的 WebGPU shader 元件（附 MCP）"
+   },
+   "tasks": [
+    "ui.shaders"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": true
+   },
+   "github": {
+    "stars": 6074,
+    "last_push": "2026-11-26",
+    "created_at": "2026-09-29",
+    "latest_release": "v4.0.7",
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "MIT",
+    "description": "WebGPU components for React, Vue, Svelte, Solid, JS & Framer"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj+ulovemusic2023, 2026-10-12) — WebGPU shader components for React/Vue/Svelte with MCP"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/shader-effects-inc/shaders",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj+ulovemusic2023, 2026-10-12) — WebGPU shader components for React/Vue/Svelte with MCP"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/shader-effects-inc/shaders"
+  },
+  {
+   "id": "paper-shaders",
+   "name": "Paper Shaders",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/paper-design/shaders",
+    "homepage": "https://shaders.paper.design"
+   },
+   "summary": {
+    "en": "Zero-dependency canvas shaders — animated backgrounds, textures, masked effects",
+    "zh-TW": "零依賴的 canvas shader：動態背景、材質、遮罩特效"
+   },
+   "tasks": [
+    "ui.shaders"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "runs_in": [
+    "browser"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 4053,
+    "last_push": "2026-11-28",
+    "created_at": "2024-10-09",
+    "latest_release": null,
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "Apache-2.0",
+    "description": "Zero-dependency canvas shaders that can be installed from npm or designed in Paper"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Zero-dependency canvas shaders — animated backgrounds, textures, masked effects"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "differentiated"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/paper-design/shaders"
+  },
+  {
+   "id": "ux-ui-agent-skills",
+   "name": "ux-ui-agent-skills",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/plugin87/ux-ui-agent-skills",
+    "homepage": "https://plugin87.github.io/ux-ui-agent-skills/"
+   },
+   "summary": {
+    "en": "DTCG tokens (3-tier) + 42 components + WCAG 2.2 + 138 design systems",
+    "zh-TW": "三層 DTCG token＋42 元件＋WCAG 2.2＋138 套設計系統"
+   },
+   "tasks": [
+    "ui.tokens",
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ],
+    "agent_docs": [
+     "AGENTS.md",
+     "CLAUDE.md"
+    ]
+   },
+   "github": {
+    "stars": 3253,
+    "last_push": "2026-11-18",
+    "created_at": "2026-03-16",
+    "latest_release": "v3.1.1",
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 design systems, 26 skills, any-framework code, and 52 gates that fail the build instead of taking the agent's word for it."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "DTCG tokens (3-tier) + 42 components + WCAG 2.2 + 138 design systems"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "differentiated"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/plugin87/ux-ui-agent-skills"
+  },
+  {
+   "id": "design-system-ops",
+   "name": "design-system-ops",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/murphytrueman/design-system-ops",
+    "homepage": "https://www.designsystemops.com"
+   },
+   "summary": {
+    "en": "The ops work that keeps a design system alive",
+    "zh-TW": "維護設計系統的日常營運工作"
+   },
+   "tasks": [
+    "ui.tokens",
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ],
+    "agent_docs": [
+     "llms.txt"
+    ]
+   },
+   "github": {
+    "stars": 226,
+    "last_push": "2026-09-24",
+    "created_at": "2026-03-09",
+    "latest_release": "v2.0.0",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "Claude Code skills for the work that keeps a design system alive"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "The ops work that keeps a design system alive"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "differentiated"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/murphytrueman/design-system-ops"
+  },
+  {
+   "id": "design-tokens-skill",
+   "name": "design-tokens-skill",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/ilikescience/design-tokens-skill"
+   },
+   "summary": {
+    "en": "Working with design tokens in DTCG format",
+    "zh-TW": "處理 DTCG 格式的設計 token"
+   },
+   "tasks": [
+    "ui.tokens"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 16,
+    "last_push": "2026-06-17",
+    "created_at": "2025-12-10",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "MIT",
+    "description": "A Claude skill for working with design tokens in dtcg format"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "author": "@romanticamaj",
+      "date": "2026-11-09",
+      "claim": "Working with design tokens in DTCG format"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "verdict": "differentiated"
+    }
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/ilikescience/design-tokens-skill"
+  },
+  {
+   "id": "awesome-python-scientific-audio",
+   "name": "awesome-python-scientific-audio",
+   "kind": "collection",
+   "source": {
+    "repo": "https://github.com/faroit/awesome-python-scientific-audio"
+   },
+   "summary": {
+    "en": " Curated list of python software and packages related to scientific research in audio",
+    "zh-TW": "音訊科學研究相關的 Python 軟體與套件精選"
+   },
+   "tasks": [
+    "meta.collection"
+   ],
+   "interfaces": [
+    "list"
+   ],
+   "license": {
+    "spdx": null,
+    "name": null,
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1724,
+    "last_push": "2026-09-11",
+    "created_at": "2016-11-19",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "none",
+    "description": " Curated list of python software and packages related to scientific research in audio"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2020-09-07) — curated Python scientific-audio packages"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/faroit/awesome-python-scientific-audio",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2020-09-07) — curated Python scientific-audio packages"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music",
+    "video",
+    "motion",
+    "voice",
+    "agents",
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/faroit/awesome-python-scientific-audio"
+  },
+  {
+   "id": "awesome-ai-voice",
+   "name": "awesome-ai-voice",
+   "kind": "collection",
+   "source": {
+    "repo": "https://github.com/wildminder/awesome-ai-voice"
+   },
+   "summary": {
+    "en": "List of open-source TTS, voice cloning, and music generation models",
+    "zh-TW": "開源 TTS、聲音複製與音樂生成模型清單"
+   },
+   "tasks": [
+    "meta.collection"
+   ],
+   "interfaces": [
+    "list"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 572,
+    "last_push": "2026-11-04",
+    "created_at": "2026-03-10",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "MIT",
+    "description": "List of open-source TTS, voice cloning, and music generation models"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2026-04-27) — awesome list: open-source TTS, voice cloning, music models"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/wildminder/awesome-ai-voice",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2026-04-27) — awesome list: open-source TTS, voice cloning, music models"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice",
+    "video",
+    "motion",
+    "music",
+    "agents",
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/wildminder/awesome-ai-voice"
+  },
+  {
+   "id": "awesome-llm-apps",
+   "name": "awesome-llm-apps",
+   "kind": "collection",
+   "source": {
+    "repo": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "homepage": "https://www.theunwindai.com"
+   },
+   "summary": {
+    "en": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+    "zh-TW": "100 多個開源的 AI agent、agent skill 與 RAG 應用"
+   },
+   "tasks": [
+    "meta.collection"
+   ],
+   "interfaces": [
+    "list"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 146195,
+    "last_push": "2026-11-29",
+    "created_at": "2024-04-29",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2025-12-31) — new agents list (t10u)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2025-12-31) — new agents list (t10u)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "agents",
+   "domains": [
+    "agents",
+    "video",
+    "motion",
+    "music",
+    "voice",
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
+  },
+  {
+   "id": "awesome-ai-agents",
+   "name": "awesome-ai-agents",
+   "kind": "collection",
+   "source": {
+    "repo": "https://github.com/e2b-dev/awesome-ai-agents",
+    "homepage": "https://docs.e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=repo_website&utm_content=awesome-ai-agents"
+   },
+   "summary": {
+    "en": "A list of AI autonomous agents",
+    "zh-TW": "自主 AI agent 清單"
+   },
+   "tasks": [
+    "meta.collection"
+   ],
+   "interfaces": [
+    "list"
+   ],
+   "license": {
+    "spdx": null,
+    "name": null,
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 31119,
+    "last_push": "2026-08-21",
+    "created_at": "2023-06-19",
+    "latest_release": "v1.6",
+    "archived": false,
+    "language": null,
+    "license_detected": "NOASSERTION",
+    "description": "A list of AI autonomous agents"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2025-02-18) — new agents list (t10u)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/e2b-dev/awesome-ai-agents",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2025-02-18) — new agents list (t10u)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "agents",
+   "domains": [
+    "agents",
+    "video",
+    "motion",
+    "music",
+    "voice",
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/e2b-dev/awesome-ai-agents"
+  },
+  {
+   "id": "awesome-musicdsp",
+   "name": "awesome-musicdsp",
+   "kind": "collection",
+   "source": {
+    "repo": "https://github.com/olilarkin/awesome-musicdsp"
+   },
+   "summary": {
+    "en": "A curated list of my favourite music DSP and audio programming resources",
+    "zh-TW": "音樂 DSP 與音訊程式設計資源精選"
+   },
+   "tasks": [
+    "meta.collection"
+   ],
+   "interfaces": [
+    "list"
+   ],
+   "license": {
+    "spdx": "CC-BY-4.0",
+    "name": "CC-BY-4.0",
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 3066,
+    "last_push": "2026-05-30",
+    "created_at": "2018-04-04",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "CC-BY-4.0",
+    "description": "A curated list of my favourite music DSP and audio programming resources"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2023-06-23) — new audio-dev list (t10u)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/olilarkin/awesome-musicdsp",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2023-06-23) — new audio-dev list (t10u)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "audio-dev",
+   "domains": [
+    "audio-dev",
+    "video",
+    "motion",
+    "music",
+    "voice",
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/olilarkin/awesome-musicdsp"
+  },
+  {
+   "id": "openaudio",
+   "name": "OpenAudio",
+   "kind": "collection",
+   "source": {
+    "repo": "https://github.com/webprofusion/OpenAudio",
+    "homepage": "https://openaudio.webprofusion.com/"
+   },
+   "summary": {
+    "en": "A list of open source audio software projects (Apps, Plugins and Libraries). Please contribute more links or open source your own plugins.",
+    "zh-TW": "開源音訊軟體清單（應用程式、外掛與函式庫）"
+   },
+   "tasks": [
+    "meta.collection"
+   ],
+   "interfaces": [
+    "list"
+   ],
+   "license": {
+    "spdx": "CC0-1.0",
+    "name": "CC0-1.0",
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 2837,
+    "last_push": "2026-11-28",
+    "created_at": "2016-06-15",
+    "latest_release": null,
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "CC0-1.0",
+    "description": "A list of open source audio software projects (Apps, Plugins and Libraries). Please contribute more links or open source your own plugins."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2023-07-23) — new audio-dev list (t10u)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/webprofusion/OpenAudio",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2023-07-23) — new audio-dev list (t10u)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "audio-dev",
+   "domains": [
+    "audio-dev",
+    "video",
+    "motion",
+    "music",
+    "voice",
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/webprofusion/OpenAudio"
+  },
+  {
+   "id": "awesome-audio-dsp",
+   "name": "awesome-audio-dsp",
+   "kind": "collection",
+   "source": {
+    "repo": "https://github.com/BillyDM/awesome-audio-dsp"
+   },
+   "summary": {
+    "en": "My curated list of audio DSP and plugin development resources (Github fork)",
+    "zh-TW": "音訊 DSP 與外掛開發資源精選"
+   },
+   "tasks": [
+    "meta.collection"
+   ],
+   "interfaces": [
+    "list"
+   ],
+   "license": {
+    "spdx": "CC0-1.0",
+    "name": "CC0-1.0",
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1481,
+    "last_push": "2026-10-08",
+    "created_at": "2020-11-22",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "CC0-1.0",
+    "description": "My curated list of audio DSP and plugin development resources (Github fork)"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2022-09-04) — new audio-dev list (t10u)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/BillyDM/awesome-audio-dsp",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2022-09-04) — new audio-dev list (t10u)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "audio-dev",
+   "domains": [
+    "audio-dev",
+    "video",
+    "motion",
+    "music",
+    "voice",
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/BillyDM/awesome-audio-dsp"
+  },
+  {
+   "id": "awesome-juce",
+   "name": "awesome-juce",
+   "kind": "collection",
+   "source": {
+    "repo": "https://github.com/sudara/awesome-juce"
+   },
+   "summary": {
+    "en": "A curated list of JUCE modules, templates, plugins, oh my!",
+    "zh-TW": "JUCE 模組、範本與外掛精選"
+   },
+   "tasks": [
+    "meta.collection"
+   ],
+   "interfaces": [
+    "list"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1367,
+    "last_push": "2026-10-19",
+    "created_at": "2022-05-08",
+    "latest_release": null,
+    "archived": false,
+    "language": "Ruby",
+    "license_detected": "MIT",
+    "description": "A curated list of JUCE modules, templates, plugins, oh my!"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2023-04-24) — new audio-dev list (t10u)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/sudara/awesome-juce",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2023-04-24) — new audio-dev list (t10u)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "audio-dev",
+   "domains": [
+    "audio-dev",
+    "video",
+    "motion",
+    "music",
+    "voice",
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/sudara/awesome-juce"
+  }
+ ]
+}

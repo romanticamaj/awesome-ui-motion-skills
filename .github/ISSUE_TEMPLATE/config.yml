@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Suggest a tool / 推薦工具
+    url: https://github.com/romanticamaj/awesome-hub-gh/issues/new?template=new-tool.yml
+    about: All of Gary Hsieh's awesome lists take suggestions in awesome-hub-gh.
+  - name: Report an outdated tool / 回報過時工具
+    url: https://github.com/romanticamaj/awesome-hub-gh/issues/new?template=report-outdated.yml
+    about: Nothing is removed without a human review.

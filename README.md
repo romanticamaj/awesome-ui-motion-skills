@@ -1,119 +1,225 @@
-# Awesome Motion & Design Skills
+<div align="center">
 
-The **deep, opinionated index of Claude Code / Agent Skills for motion, animation, and UI design** —
-one vertical, done thoroughly. Broad "AI-for-UI" lists (e.g. [maxbogo/awesome-ai-tools-for-ui](https://github.com/maxbogo/awesome-ai-tools-for-ui))
-carry a shallow design subsection (~8 skills) across many categories; this repo does *only* motion &
-design, so it goes deeper — full sub-taxonomy, honest annotations, and a differentiation note per row.
+# 🌀 Awesome UI Motion & Design Skills
 
-Maintained semi-automatically by [`skill-scout`](./.claude/skills/skill-scout/SKILL.md): it web-researches motion/
-design skills, dedupes against this list, and appends survivors. Run it to top up.
+**The deep, opinionated index of agent skills for motion, animation and UI design.**
 
-## How to read the annotations
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-54-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--11--30-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
-Motion/design knowledge alone is cheap — a strong base model already writes decent animations. So
-each row is tagged honestly:
+[繁體中文](README.zh-TW.md)
 
-- 🏛 **official** — shipped by whoever owns the tool (Motion.dev, GSAP, Software Mansion, Anthropic). Highest trust.
-- 🎯 **differentiated** — depth, gotchas, live data, or enforcement the base model doesn't reliably have.
-- ⚖️ **borderline** — useful, but overlaps what a capable model already does; taste-dependent.
+</div>
 
-## Web animation — Motion / Framer / GSAP / scroll
+A **task-indexed, machine-readable** map of open-source tools. Every entry is verified against its source, carries license and agent-readiness facts, and is refreshed weekly from the GitHub API. Data: [`data/tools.json`](data/tools.json).
 
-| Skill | Tag | What it's for | Source |
-|-------|-----|---------------|--------|
-| GSAP Skills | 🏛 | Official GSAP — core API, timelines, ScrollTrigger, plugins, framework bindings | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) |
-| Motion.dev animations | 🎯 | 120fps Motion.dev — spring physics, scroll effects, gesture interactions | [199-biotechnologies/motion-dev-animations-skill](https://github.com/199-biotechnologies/motion-dev-animations-skill) |
-| animate-skill | 🎯 | Next.js/React animations built on Emil Kowalski's course rules | [delphi-ai/animate-skill](https://github.com/delphi-ai/animate-skill) |
-| agentic-awesome-skills (scroll-experience) | 🎯 | Scroll-driven "experience" pages — pinning, scrub, staged reveals | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) |
-| css-animation-skill | ⚖️ | Self-contained HTML/CSS animations for walkthroughs, demos, onboarding | [neonwatty/css-animation-skill](https://github.com/neonwatty/css-animation-skill) |
-| Transitions.dev | ⚖️ | Copy-paste transition patterns for common web-app interactions | [transitions.dev](https://transitions.dev/) |
+> Part of **[awesome-hub-gh](https://github.com/romanticamaj/awesome-hub-gh)** — the family of awesome lists curated by Gary Hsieh ([@romanticamaj](https://github.com/romanticamaj)), one shared schema and review process: 🎬 [Video & Animation](https://github.com/romanticamaj/awesome-video-toolkit) · 🎵 [Music Generation](https://github.com/romanticamaj/awesome-music-gen-toolkit) · 🖼️ [Image Generation](https://github.com/romanticamaj/awesome-image-gen-toolkit) · 🎙️ [Voice / TTS / Audio control](https://github.com/romanticamaj/awesome-voice-toolkit) · 🤖 [AI Agents & Agent Infra](https://github.com/romanticamaj/awesome-agent-toolkit) · 🎛️ [Audio Dev & DAW](https://github.com/romanticamaj/awesome-audio-dev-toolkit)
 
-## Mobile / React Native motion
+## Contents
 
-| Skill | Tag | What it's for | Source |
-|-------|-----|---------------|--------|
-| Software Mansion skills | 🏛 | Official — from the authors of Reanimated & Gesture Handler; RN animation, gestures, layout transitions | [software-mansion-labs/skills](https://github.com/software-mansion-labs/skills) |
+- [I want to…](#want)
+- [Tools by task](#by-task)
+  - [Motion graphics](#task-motion)
+  - [UI design](#task-ui)
+  - [3D](#task-3d)
+  - [Design & taste](#task-design)
+  - [Meta](#task-meta)
+- [Watch & deprecated](#watch)
+- [Legend](#legend)
+- [For AI agents](#agents)
+- [Contributing](#contributing)
 
-## 3D / WebGL / generative visuals
+<a id="want"></a>
+## I want to…
 
-| Skill | Tag | What it's for | Source |
-|-------|-----|---------------|--------|
-| claudedesignskills | 🎯 | Three.js / R3F / GSAP-ScrollTrigger / Babylon / Motion / Lottie collection | [freshtechbro/claudedesignskills](https://github.com/freshtechbro/claudedesignskills) |
-| Paper Shaders | 🎯 | Zero-dependency canvas shaders — animated backgrounds, textures, masked effects | [paper-design/shaders](https://github.com/paper-design/shaders) |
-| Lottie (diffusionstudio) | 🎯 | Generate production-ready Lottie / dotLottie animations | [diffusionstudio/lottie](https://github.com/diffusionstudio/lottie) |
-| threejs-skills | 🎯 | Three.js scene setup, materials, animation patterns | [cloudai-x/threejs-skills](https://github.com/cloudai-x/threejs-skills) |
+- **Motion graphics** — [Web animation — Motion / GSAP / scroll](#task-motion-web-animation) (9) · [Vector / Lottie animation](#task-motion-vector-lottie) (3)
+- **UI design** — [Mobile / React Native motion](#task-ui-mobile-motion) (1) · [Shaders / generative visuals](#task-ui-shaders) (2) · [Design systems & component libraries](#task-ui-design-system) (10) · [Design tokens](#task-ui-tokens) (3) · [Design → code / Figma handoff](#task-ui-figma-handoff) (3) · [Prototyping / design reviews](#task-ui-prototyping) (1)
+- **3D** — [Web 3D (browser)](#task-3d-web) (3)
+- **Design & taste** — [Design judgment / anti-"AI look"](#task-design-anti-slop) (8) · [Motion principles / taste](#task-design-motion-principles) (2)
+- **Meta** — [Other curated lists](#task-meta-collection) (14)
 
-## Design judgment / anti-slop
+<a id="by-task"></a>
+## Tools by task
 
-| Skill | Tag | What it's for | Source |
-|-------|-----|---------------|--------|
-| Frontend Design | 🏛 | Official (Anthropic) — forces deliberate aesthetic choices, bans overused fonts | [anthropics/skills](https://github.com/anthropics/skills) · [blog](https://claude.com/blog/improving-frontend-design-through-skills) |
-| Taste Skill | 🎯 | Open-source SKILL.md that stops agents producing cookie-cutter frontends | [tasteskill.dev](https://www.tasteskill.dev/) |
-| Make Interfaces Feel Better | 🎯 | Small design-engineering details that compound into better interfaces | [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) |
-| StyleSeed | ⚖️ | Slash-command skills for design judgment — coherence, hierarchy, UX-writing | [bitjaru/styleseed](https://github.com/bitjaru/styleseed) |
-| Impeccable | ⚖️ | 20 design commands — typography, spacing, visual hierarchy | [impeccable.style](https://impeccable.style/) |
-| ui-ux-pro-max-skill | ⚖️ | Opinionated UI styling / UX rules bundle | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+<a id="task-motion"></a>
+### Motion graphics
 
-## Design systems & component libraries
+<a id="task-motion-web-animation"></a>
+#### Web animation — Motion / GSAP / scroll
 
-| Skill | Tag | What it's for | Source |
-|-------|-----|---------------|--------|
-| Material Design 3 | 🎯 | MD3 tokens, theming, 30+ components, responsive layout, MD3 audits | [hamen/material-3-skill](https://github.com/hamen/material-3-skill) |
-| Shadcnblocks | 🎯 | Expert knowledge of 2,500+ shadcn/ui blocks — select, install, compose sections | [masonjames/shadcnblocks-skill](https://github.com/masonjames/shadcnblocks-skill) |
-| shadcn-claude-skill | 🎯 | Accessible Next.js UIs with shadcn/ui + Radix primitives | [capraidev/shadcn-claude-skill](https://github.com/capraidev/shadcn-claude-skill) |
-| Tailwind v4 + shadcn | 🎯 | Production-tested Tailwind v4 + shadcn/ui setup, dark mode, CSS-var debugging | [secondsky/claude-skills](https://github.com/secondsky/claude-skills) |
-| Swiss Design System | ⚖️ | Swiss principles — grotesque type, disciplined grids, restrained color, Tailwind | [swiss.ziki.boo](https://swiss.ziki.boo/) |
-| Nothing Design Skill | ⚖️ | Nothing-inspired monochrome, typographic, industrial UI | [dominikmartn/nothing-design-skill](https://github.com/dominikmartn/nothing-design-skill) |
+| Tool | Kind | ⭐ | License | Agent | What it does |
+|---|---|--:|:-:|:-:|---|
+| [agentic-awesome-skills (scroll-experience)](https://github.com/sickn33/agentic-awesome-skills) 🎯 | skill | 50.5k | 🟢 | 🤖🧩 | Scroll-driven 'experience' pages — pinning, scrub, staged reveals |
+| [GSAP skills](https://github.com/greensock/gsap-skills) 🏛 | skill | 19.3k | 🟢 | 🤖🧩 | Official AI skills teaching coding agents to use GSAP correctly |
+| [scroll-craft](https://github.com/nateherkai/scroll-craft) | skill | 5.6k | 🟢 | 🤖 | An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin. |
+| [papercraft](https://github.com/xikhar/papercraft) | skill | 1.7k | 🟢 | 🤖 | Agent skill for games, interactive scenes and animations in a pop-up papercraft style |
+| [claudedesignskills](https://github.com/freshtechbro/claudedesignskills) 🎯 👀 | skill | 1.5k | 🟢 | 🤖🧩 | Three.js / R3F / GSAP-ScrollTrigger / Babylon / Motion / Lottie skill collection |
+| [Motion.dev animations](https://github.com/199-biotechnologies/motion-dev-animations-skill) 🎯 | skill | 247 | 🟢 | 🤖 | 120fps Motion.dev — spring physics, scroll effects, gesture interactions |
+| [animate-skill](https://github.com/delphi-ai/animate-skill) 🎯 | skill | 189 | ⚪ | 🤖 | Next.js/React animations built on Emil Kowalski's course rules |
+| [css-animation-skill](https://github.com/neonwatty/css-animation-skill) ⚖️ | skill | 19 | 🟢 | 🤖 | Self-contained HTML/CSS animations for walkthroughs, demos, onboarding |
+| [Transitions.dev](https://github.com/Jakubantalik/transitions.dev) ⚖️ | style pack | — | ⚪ | — | Copy-paste transition patterns for common web-app interactions |
 
-## Prototyping / design reviews
+<a id="task-motion-vector-lottie"></a>
+#### Vector / Lottie animation
 
-| Skill | Tag | What it's for | Source |
-|-------|-----|---------------|--------|
-| Huashu Design | 🎯 | HTML-native skill — prototypes, slides, animations, design reviews | [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) |
+| Tool | Kind | ⭐ | License | Agent | What it does |
+|---|---|--:|:-:|:-:|---|
+| [Lottie (diffusionstudio)](https://github.com/diffusionstudio/lottie) 🎯 | skill | 5.8k | 🟢 | 🤖 | Generate production-ready Lottie / dotLottie animations |
+| [pixel2motion](https://github.com/nolangz/pixel2motion) | skill | 2.7k | 🟢 | 🤖 | AI logo animation skill: turn raster logos into smooth SVG animation, animated HTML demos, GIF/video previews, and motion QA evidence. |
+| [claudedesignskills](https://github.com/freshtechbro/claudedesignskills) 🎯 👀 | skill | 1.5k | 🟢 | 🤖🧩 | Three.js / R3F / GSAP-ScrollTrigger / Babylon / Motion / Lottie skill collection |
 
-## Design tokens & design systems
+<a id="task-ui"></a>
+### UI design
 
-| Skill | Tag | What it's for | Source |
-|-------|-----|---------------|--------|
-| design-tokens-skill | 🎯 | Working with design tokens in DTCG format | [ilikescience/design-tokens-skill](https://github.com/ilikescience/design-tokens-skill) |
-| ux-ui-agent-skills | 🎯 | DTCG tokens (3-tier) + 42 components + WCAG 2.2 + 138 design systems | [plugin87/ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) |
-| design-system-ops | 🎯 | The ops work that keeps a design system alive | [murphytrueman/design-system-ops](https://github.com/murphytrueman/design-system-ops) |
+<a id="task-ui-mobile-motion"></a>
+#### Mobile / React Native motion
 
-## Design → code / Figma handoff
+| Tool | Kind | ⭐ | License | Agent | What it does |
+|---|---|--:|:-:|:-:|---|
+| [Software Mansion skills](https://github.com/software-mansion-labs/skills) 🏛 | skill | 312 | ⚪ | 🤖🧩 | Official — from the authors of Reanimated & Gesture Handler; RN animation, gestures, layout transitions |
 
-| Skill | Tag | What it's for | Source |
-|-------|-----|---------------|--------|
-| claude2figma | 🎯 | Enforcement layer — keeps AI on your design-system rails: tokens bound, components linked, on-spec | [senlindesign/claude2figma](https://github.com/senlindesign/claude2figma) |
-| figma-skill | 🎯 | Universal Figma→code — browse, extract tokens, generate for 7 frameworks | [nafiurrahmanniloy/figma-skill](https://github.com/nafiurrahmanniloy/figma-skill) |
-| claude-code-design-skills | ⚖️ | Figma-to-code production workflow | [scoobynko/claude-code-design-skills](https://github.com/scoobynko/claude-code-design-skills) |
+<a id="task-ui-shaders"></a>
+#### Shaders / generative visuals
 
-## Motion principles / taste
+| Tool | Kind | ⭐ | License | Agent | What it does |
+|---|---|--:|:-:|:-:|---|
+| [shaders](https://github.com/shader-effects-inc/shaders) | library | 6.1k | 🟢 | 🔌📚 | WebGPU components for React, Vue, Svelte, Solid, JS & Framer |
+| [Paper Shaders](https://github.com/paper-design/shaders) 🎯 | library | 4.1k | 🟢 | 📚 | Zero-dependency canvas shaders — animated backgrounds, textures, masked effects |
 
-| Skill | Tag | What it's for | Source |
-|-------|-----|---------------|--------|
-| motion-design-skill | 🏛 | Official (LottieFiles) — universal motion principles (timing, easing, choreography) for any animation system | [lottiefiles/motion-design-skill](https://github.com/lottiefiles/motion-design-skill) |
-| design-motion-principles | 🎯 | Two modes — build with purposeful motion, or audit existing animations; distilled from Emil Kowalski / Jakub Krehel / Jhey Tompkins | [kylezantos/design-motion-principles](https://github.com/kylezantos/design-motion-principles) |
+<a id="task-ui-design-system"></a>
+#### Design systems & component libraries
 
-## Scout's queue (unverified sources)
+| Tool | Kind | ⭐ | License | Agent | What it does |
+|---|---|--:|:-:|:-:|---|
+| [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⚖️ | skill | 155.9k | 🟢 | 🤖🧩 | Opinionated UI styling / UX rules bundle |
+| [ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) 🎯 | skill | 3.3k | 🟢 | 🤖🧩 | DTCG tokens (3-tier) + 42 components + WCAG 2.2 + 138 design systems |
+| [Nothing Design Skill](https://github.com/dominikmartn/nothing-design-skill) ⚖️ | skill | 2.9k | 🟢 | 🤖 | Nothing-inspired monochrome, typographic, industrial UI |
+| [Material Design 3](https://github.com/hamen/material-3-skill) 🎯 | skill | 1.6k | 🟢 | 🤖🧩 | MD3 tokens, theming, 30+ components, responsive layout, MD3 audits |
+| [naksha-studio](https://github.com/Adityaraj0421/naksha-studio) | skill | 359 | 🟢 | 🤖 | A virtual design team for Claude Code, Cursor, Windsurf, Gemini CLI, and Copilot — 30 roles, 70 commands, 16,000+ lines of expert design knowledge. Your agency's design brain, inside your terminal. |
+| [Tailwind v4 + shadcn](https://github.com/secondsky/claude-skills) 🎯 | skill | 257 | 🟢 | 🤖🧩 | Production-tested Tailwind v4 + shadcn/ui setup, dark mode, CSS-var debugging |
+| [design-system-ops](https://github.com/murphytrueman/design-system-ops) 🎯 | skill | 226 | 🟢 | 🤖🧩 | The ops work that keeps a design system alive |
+| [Shadcnblocks](https://github.com/masonjames/Shadcnblocks-Skill) 🎯 | skill | 38 | 🟢 | 🤖🧩 | Expert knowledge of 2,500+ shadcn/ui blocks — select, install, compose sections |
+| [shadcn-claude-skill](https://github.com/capraidev/shadcn-claude-skill) 🎯 | skill | 4 | 🟢 | 🤖 | Accessible Next.js UIs with shadcn/ui + Radix primitives |
+| [Swiss Design System](https://swiss.ziki.boo/) ⚖️ | skill | — | ⚪ | 🤖 | Swiss principles — grotesque type, disciplined grids, restrained color, Tailwind |
 
-- **Frontend UI Animator** — React motion auditing, staggered/scroll reveals _(no canonical repo confirmed)_
-- **Web Design Guidelines** (Vercel) — audits UI against 100+ a11y/perf/UX rules _(confirm canonical repo)_
+<a id="task-ui-tokens"></a>
+#### Design tokens
 
-## Meta collections (worth mining for the scout)
+| Tool | Kind | ⭐ | License | Agent | What it does |
+|---|---|--:|:-:|:-:|---|
+| [ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) 🎯 | skill | 3.3k | 🟢 | 🤖🧩 | DTCG tokens (3-tier) + 42 components + WCAG 2.2 + 138 design systems |
+| [design-system-ops](https://github.com/murphytrueman/design-system-ops) 🎯 | skill | 226 | 🟢 | 🤖🧩 | The ops work that keeps a design system alive |
+| [design-tokens-skill](https://github.com/ilikescience/design-tokens-skill) 🎯 | skill | 16 | 🟢 | 🤖 | Working with design tokens in DTCG format |
 
-- [wilwaldon/Claude-Code-Frontend-Design-Toolkit](https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit) — skills, plugins, MCP, CLAUDE.md tricks for better frontends
-- [rohitg00/awesome-claude-design](https://github.com/rohitg00/awesome-claude-design) — DESIGN.md prompts by aesthetic family, skills, video teardowns
-- [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) — general curated Claude skills list (mine for design/motion entries)
-- [maxbogo/awesome-ai-tools-for-ui](https://github.com/maxbogo/awesome-ai-tools-for-ui) — broad AI-for-UI list (design subsection)
-- [42 Claude Design Skills That Kill AI Slop — Novitckii](https://novitckii.com/resources/claude-design-skills/)
-- [Best Claude Code Skills 2026 — Firecrawl](https://www.firecrawl.dev/blog/best-claude-code-skills)
+<a id="task-ui-figma-handoff"></a>
+#### Design → code / Figma handoff
 
-## How this repo is maintained
+| Tool | Kind | ⭐ | License | Agent | What it does |
+|---|---|--:|:-:|:-:|---|
+| [claude2figma](https://github.com/senlindesign/claude2figma) 🎯 | skill | 210 | 🟢 | 🤖🧩 | Enforcement layer keeping AI on your design-system rails in Figma: tokens bound, components linked |
+| [claude-code-design-skills](https://github.com/scoobynko/claude-code-design-skills) ⚖️ | skill | 40 | 🟢 | 🤖 | Figma-to-code production workflow |
+| [figma-skill](https://github.com/nafiurrahmanniloy/figma-skill) 🎯 | skill | 2 | 🟢 | 🤖 | Universal Figma→code — browse, extract tokens, generate for 7 frameworks |
 
-A curation repo scoped to **motion & design skills only** — no application code. Adding entries is a
-research task, so it's driven by [`skill-scout`](./.claude/skills/skill-scout/SKILL.md), which verifies real
-sources and dedupes before appending.
+<a id="task-ui-prototyping"></a>
+#### Prototyping / design reviews
 
-<sub>History note: this repo previously shipped its own UX-motion skill pack. That proved redundant
-(the base model already covers it; stronger tools own the lanes), so it became this curated index.
-The old pack lives in git history.</sub>
+| Tool | Kind | ⭐ | License | Agent | What it does |
+|---|---|--:|:-:|:-:|---|
+| [Huashu Design 花叔設計](https://github.com/alchaincyf/huashu-design) 🎯 | skill | 31.2k | 🟢 | 🤖 | HTML-native skill — prototypes, slides, animations, design reviews |
+
+<a id="task-3d"></a>
+### 3D
+
+<a id="task-3d-web"></a>
+#### Web 3D (browser)
+
+| Tool | Kind | ⭐ | License | Agent | What it does |
+|---|---|--:|:-:|:-:|---|
+| [scroll-world](https://github.com/oso95/scroll-world) | skill | 11.2k | 🟢 | 🤖 | A skill that turn any brand into a scrollable 3D world landing page |
+| [threejs-skills](https://github.com/CloudAI-X/threejs-skills) 🎯 | skill | 4.6k | 🟢 | 🤖 | Three.js scene setup, materials, animation patterns |
+| [claudedesignskills](https://github.com/freshtechbro/claudedesignskills) 🎯 👀 | skill | 1.5k | 🟢 | 🤖🧩 | Three.js / R3F / GSAP-ScrollTrigger / Babylon / Motion / Lottie skill collection |
+
+<a id="task-design"></a>
+### Design & taste
+
+<a id="task-design-anti-slop"></a>
+#### Design judgment / anti-"AI look"
+
+| Tool | Kind | ⭐ | License | Agent | What it does |
+|---|---|--:|:-:|:-:|---|
+| [Frontend Design (Anthropic)](https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design) 🏛 | skill | 202.2k | ⚪ | 🤖🧩 | Official (Anthropic) — forces deliberate aesthetic choices, bans overused fonts |
+| [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⚖️ | skill | 155.9k | 🟢 | 🤖🧩 | Opinionated UI styling / UX rules bundle |
+| [Hallmark](https://github.com/Nutlope/hallmark) | skill | 62.8k | 🟢 | 🤖🧩 | Anti-AI-slop design skill for Claude Code, Cursor and Codex |
+| [unslop](https://github.com/heydamir/unslop) | skill | 23.5k | 🟢 | 🤖🧩 | Claude skill that turns vibecoded, AI-looking UI into a designed interface |
+| [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) 🎯 | skill | 4.4k | 🟢 | 🤖 | Small design-engineering details that compound into better interfaces |
+| [StyleSeed](https://github.com/bitjaru/styleseed) ⚖️ | skill | 1.1k | 🟢 | 🤖🧩 | Slash-command skills for design judgment — coherence, hierarchy, UX writing |
+| [Impeccable](https://github.com/pbakaus/impeccable) ⚖️ | skill | — | ⚪ | 🤖 | 20 design commands — typography, spacing, visual hierarchy |
+| [Taste Skill](https://github.com/Leonxlnx/taste-skill) 🎯 | skill | — | ⚪ | 🤖 | Open-source SKILL.md that stops agents producing cookie-cutter frontends |
+
+<a id="task-design-motion-principles"></a>
+#### Motion principles / taste
+
+| Tool | Kind | ⭐ | License | Agent | What it does |
+|---|---|--:|:-:|:-:|---|
+| [motion-design-skill](https://github.com/LottieFiles/motion-design-skill) 🏛 | skill | 3.9k | 🟢 | 🤖 | Motion design principles for AI agents: timing, easing, choreography, Disney principles |
+| [design-motion-principles](https://github.com/kylezantos/design-motion-principles) 🎯 | skill | 1.7k | 🟢 | 🤖 | Build with purposeful motion or audit existing animations (Emil Kowalski / Jakub Krehel / Jhey Tompkins) |
+
+<a id="task-meta"></a>
+### Meta
+
+<a id="task-meta-collection"></a>
+#### Other curated lists
+
+| Tool | Kind | ⭐ | License | Agent | What it does |
+|---|---|--:|:-:|:-:|---|
+| [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | list | 146.2k | 🟢 | — | 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. |
+| [awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) | list | 31.1k | ⚪ | — | A list of AI autonomous agents |
+| [awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) | list | 16.0k | ⚪ | — | General curated Claude skills list |
+| [awesome-musicdsp](https://github.com/olilarkin/awesome-musicdsp) | list | 3.1k | ⚪ | — | A curated list of my favourite music DSP and audio programming resources |
+| [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) | list | 3.0k | 🟢 | — | Curated list: 180 open-source video skills/toolkits for coding agents, by type, security-graded |
+| [OpenAudio](https://github.com/webprofusion/OpenAudio) | list | 2.8k | ⚪ | — | A list of open source audio software projects (Apps, Plugins and Libraries). Please contribute more links or open source your own plugins. |
+| [awesome-python-scientific-audio](https://github.com/faroit/awesome-python-scientific-audio) | list | 1.7k | ⚪ | — |  Curated list of python software and packages related to scientific research in audio |
+| [awesome-audio-dsp](https://github.com/BillyDM/awesome-audio-dsp) | list | 1.5k | ⚪ | — | My curated list of audio DSP and plugin development resources (Github fork) |
+| [Claude-Code-Frontend-Design-Toolkit](https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit) | list | 1.4k | ⚪ | — | Skills, plugins, MCP, CLAUDE.md tricks for better frontends |
+| [awesome-juce](https://github.com/sudara/awesome-juce) | list | 1.4k | 🟢 | — | A curated list of JUCE modules, templates, plugins, oh my! |
+| [awesome-claude-design](https://github.com/rohitg00/awesome-claude-design) | list | 1.3k | 🟢 | — | DESIGN.md prompts by aesthetic family, skills, video teardowns |
+| [awesome-ai-tools-for-ui](https://github.com/maxbogo/awesome-ai-tools-for-ui) | list | 1.1k | ⚪ | — | Broad AI-for-UI list (design subsection) |
+| [awesome-ai-voice](https://github.com/wildminder/awesome-ai-voice) | list | 572 | 🟢 | — | List of open-source TTS, voice cloning, and music generation models |
+| [Awesome-Blender-Seedance-Workflow-Usecases](https://github.com/Evolink-AI/Awesome-Blender-Seedance-Workflow-Usecases) | list | 360 | ⚪ | 🔌 | Curated Blender + Seedance workflows for AI filmmaking: previs, camera control, Blender MCP, reference video, and agent-guided use cases. |
+
+<a id="watch"></a>
+## Watch & deprecated
+
+| Tool | Status | Why |
+|---|---|---|
+| [claudedesignskills](https://github.com/freshtechbro/claudedesignskills) | 👀 watch | no push for 375 days |
+
+<a id="legend"></a>
+## Legend
+
+- **Agent:** 🤖 ships agent skill(s) · 🔌 MCP server · ⌨️ CLI · 📚 library / API · 🧩 plugin manifest (Claude / Codex / Cursor)
+- **License:** 🟢 permissive / public domain · 🟡 copyleft (GPL/AGPL/MPL) · 🟠 custom: source-available, model licence or mixed — read terms · ⚪ not stated · ¹ commercial use conditional
+- **Status:** 👀 watch · 💤 no push in 12+ months · 🗄️ archived · ⛔ deprecated (kept for reference)
+- **Curator verdict:** 🏛 official (by the tool's authors) · 🎯 differentiated · ⚖️ borderline
+- 🏠 made by the list maintainer (Gary Hsieh) · ⭐ GitHub stars, refreshed weekly · 🤗 Hugging Face-hosted
+
+<a id="agents"></a>
+## For AI agents
+
+The whole list is one JSON file — point your agent at it instead of scraping this page.
+
+```bash
+curl -sL https://raw.githubusercontent.com/romanticamaj/awesome-ui-motion-skills/main/data/tools.json | jq '.tools[] | select(.tasks[] == "motion.web-animation") | {name, url, install, agent_score}'
+```
+
+Schema: [`schema/v3/tools.schema.json`](https://github.com/romanticamaj/awesome-hub-gh/blob/main/schema/v3/tools.schema.json) · Every entry has `tasks`, `interfaces`, `license.class`, `agent` and `usage` fields.
+
+<a id="contributing"></a>
+## Contributing
+
+New tool? Open a [**New tool** issue](https://github.com/romanticamaj/awesome-hub-gh/issues/new?template=new-tool.yml) in the hub repo (pick list `motion`). A bot queues it and a human approves every addition and removal in the weekly review — see [GOVERNANCE.md](https://github.com/romanticamaj/awesome-hub-gh/blob/main/GOVERNANCE.md) and [CONTRIBUTING.md](https://github.com/romanticamaj/awesome-hub-gh/blob/main/CONTRIBUTING.md).
+
+## License
+
+List data and text: [CC0-1.0](LICENSE). Each listed project has its own license — check before use.
+
+<sub>Generated by `scripts/generate.py` from `data/` on 2026-11-30. Do not edit by hand.</sub>
