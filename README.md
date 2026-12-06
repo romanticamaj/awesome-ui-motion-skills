@@ -4,7 +4,7 @@
 
 **The deep, opinionated index of agent skills for motion, animation and UI design.**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-54-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--11--30-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-55-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [繁體中文](README.zh-TW.md)
 
@@ -32,9 +32,9 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 ## I want to…
 
 - **Motion graphics** — [Web animation — Motion / GSAP / scroll](#task-motion-web-animation) (9) · [Vector / Lottie animation](#task-motion-vector-lottie) (3)
-- **UI design** — [Mobile / React Native motion](#task-ui-mobile-motion) (1) · [Shaders / generative visuals](#task-ui-shaders) (2) · [Design systems & component libraries](#task-ui-design-system) (10) · [Design tokens](#task-ui-tokens) (3) · [Design → code / Figma handoff](#task-ui-figma-handoff) (3) · [Prototyping / design reviews](#task-ui-prototyping) (1)
+- **UI design** — [Mobile / React Native motion](#task-ui-mobile-motion) (1) · [Shaders / generative visuals](#task-ui-shaders) (2) · [Design systems & component libraries](#task-ui-design-system) (11) · [Design tokens](#task-ui-tokens) (4) · [Design → code / Figma handoff](#task-ui-figma-handoff) (3) · [Prototyping / design reviews](#task-ui-prototyping) (2)
 - **3D** — [Web 3D (browser)](#task-3d-web) (3)
-- **Design & taste** — [Design judgment / anti-"AI look"](#task-design-anti-slop) (8) · [Motion principles / taste](#task-design-motion-principles) (2)
+- **Design & taste** — [Design judgment / anti-"AI look"](#task-design-anti-slop) (9) · [Motion principles / taste](#task-design-motion-principles) (3)
 - **Meta** — [Other curated lists](#task-meta-collection) (14)
 
 <a id="by-task"></a>
@@ -93,6 +93,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⚖️ | skill | 155.9k | 🟢 | 🤖🧩 | Opinionated UI styling / UX rules bundle |
 | [ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) 🎯 | skill | 3.3k | 🟢 | 🤖🧩 | DTCG tokens (3-tier) + 42 components + WCAG 2.2 + 138 design systems |
 | [Nothing Design Skill](https://github.com/dominikmartn/nothing-design-skill) ⚖️ | skill | 2.9k | 🟢 | 🤖 | Nothing-inspired monochrome, typographic, industrial UI |
+| [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | A 14-skill pack for coding agents: extract a site's taste, film and photograph software, device frames, canvases, design tokens, UI clean-up, accessibility, and animation-jank fixes. Install with `npx skills add ibelick/skills`. |
 | [Material Design 3](https://github.com/hamen/material-3-skill) 🎯 | skill | 1.6k | 🟢 | 🤖🧩 | MD3 tokens, theming, 30+ components, responsive layout, MD3 audits |
 | [naksha-studio](https://github.com/Adityaraj0421/naksha-studio) | skill | 359 | 🟢 | 🤖 | A virtual design team for Claude Code, Cursor, Windsurf, Gemini CLI, and Copilot — 30 roles, 70 commands, 16,000+ lines of expert design knowledge. Your agency's design brain, inside your terminal. |
 | [Tailwind v4 + shadcn](https://github.com/secondsky/claude-skills) 🎯 | skill | 257 | 🟢 | 🤖🧩 | Production-tested Tailwind v4 + shadcn/ui setup, dark mode, CSS-var debugging |
@@ -107,6 +108,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | Tool | Kind | ⭐ | License | Agent | What it does |
 |---|---|--:|:-:|:-:|---|
 | [ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) 🎯 | skill | 3.3k | 🟢 | 🤖🧩 | DTCG tokens (3-tier) + 42 components + WCAG 2.2 + 138 design systems |
+| [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | A 14-skill pack for coding agents: extract a site's taste, film and photograph software, device frames, canvases, design tokens, UI clean-up, accessibility, and animation-jank fixes. Install with `npx skills add ibelick/skills`. |
 | [design-system-ops](https://github.com/murphytrueman/design-system-ops) 🎯 | skill | 226 | 🟢 | 🤖🧩 | The ops work that keeps a design system alive |
 | [design-tokens-skill](https://github.com/ilikescience/design-tokens-skill) 🎯 | skill | 16 | 🟢 | 🤖 | Working with design tokens in DTCG format |
 
@@ -125,6 +127,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | Tool | Kind | ⭐ | License | Agent | What it does |
 |---|---|--:|:-:|:-:|---|
 | [Huashu Design 花叔設計](https://github.com/alchaincyf/huashu-design) 🎯 | skill | 31.2k | 🟢 | 🤖 | HTML-native skill — prototypes, slides, animations, design reviews |
+| [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | A 14-skill pack for coding agents: extract a site's taste, film and photograph software, device frames, canvases, design tokens, UI clean-up, accessibility, and animation-jank fixes. Install with `npx skills add ibelick/skills`. |
 
 <a id="task-3d"></a>
 ### 3D
@@ -151,6 +154,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [Hallmark](https://github.com/Nutlope/hallmark) | skill | 62.8k | 🟢 | 🤖🧩 | Anti-AI-slop design skill for Claude Code, Cursor and Codex |
 | [unslop](https://github.com/heydamir/unslop) | skill | 23.5k | 🟢 | 🤖🧩 | Claude skill that turns vibecoded, AI-looking UI into a designed interface |
 | [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) 🎯 | skill | 4.4k | 🟢 | 🤖 | Small design-engineering details that compound into better interfaces |
+| [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | A 14-skill pack for coding agents: extract a site's taste, film and photograph software, device frames, canvases, design tokens, UI clean-up, accessibility, and animation-jank fixes. Install with `npx skills add ibelick/skills`. |
 | [StyleSeed](https://github.com/bitjaru/styleseed) ⚖️ | skill | 1.1k | 🟢 | 🤖🧩 | Slash-command skills for design judgment — coherence, hierarchy, UX writing |
 | [Impeccable](https://github.com/pbakaus/impeccable) ⚖️ | skill | — | ⚪ | 🤖 | 20 design commands — typography, spacing, visual hierarchy |
 | [Taste Skill](https://github.com/Leonxlnx/taste-skill) 🎯 | skill | — | ⚪ | 🤖 | Open-source SKILL.md that stops agents producing cookie-cutter frontends |
@@ -162,6 +166,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 |---|---|--:|:-:|:-:|---|
 | [motion-design-skill](https://github.com/LottieFiles/motion-design-skill) 🏛 | skill | 3.9k | 🟢 | 🤖 | Motion design principles for AI agents: timing, easing, choreography, Disney principles |
 | [design-motion-principles](https://github.com/kylezantos/design-motion-principles) 🎯 | skill | 1.7k | 🟢 | 🤖 | Build with purposeful motion or audit existing animations (Emil Kowalski / Jakub Krehel / Jhey Tompkins) |
+| [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | A 14-skill pack for coding agents: extract a site's taste, film and photograph software, device frames, canvases, design tokens, UI clean-up, accessibility, and animation-jank fixes. Install with `npx skills add ibelick/skills`. |
 
 <a id="task-meta"></a>
 ### Meta
@@ -222,4 +227,4 @@ New tool? Open a [**New tool** issue](https://github.com/romanticamaj/awesome-hu
 
 List data and text: [CC0-1.0](LICENSE). Each listed project has its own license — check before use.
 
-<sub>Generated by `scripts/generate.py` from `data/` on 2026-11-30. Do not edit by hand.</sub>
+<sub>Generated by `scripts/generate.py` from `data/` on 2026-12-07. Do not edit by hand.</sub>

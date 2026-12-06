@@ -4,7 +4,7 @@
 
 **給 AI agent 的動態、動畫與 UI 設計 skill 精選索引**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-54-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--11--30-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-55-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [English](README.md)
 
@@ -32,9 +32,9 @@
 ## 我想要…
 
 - **動態圖像** — [網頁動畫（Motion／GSAP／捲動）](#task-motion-web-animation) (9) · [向量／Lottie 動畫](#task-motion-vector-lottie) (3)
-- **UI 設計** — [手機／React Native 動態](#task-ui-mobile-motion) (1) · [Shader／生成式視覺](#task-ui-shaders) (2) · [設計系統與元件庫](#task-ui-design-system) (10) · [設計 Token](#task-ui-tokens) (3) · [設計轉程式／Figma 交付](#task-ui-figma-handoff) (3) · [原型與設計審查](#task-ui-prototyping) (1)
+- **UI 設計** — [手機／React Native 動態](#task-ui-mobile-motion) (1) · [Shader／生成式視覺](#task-ui-shaders) (2) · [設計系統與元件庫](#task-ui-design-system) (11) · [設計 Token](#task-ui-tokens) (4) · [設計轉程式／Figma 交付](#task-ui-figma-handoff) (3) · [原型與設計審查](#task-ui-prototyping) (2)
 - **3D** — [網頁 3D](#task-3d-web) (3)
-- **設計與質感** — [設計判斷／去 AI 味](#task-design-anti-slop) (8) · [動態原則與品味](#task-design-motion-principles) (2)
+- **設計與質感** — [設計判斷／去 AI 味](#task-design-anti-slop) (9) · [動態原則與品味](#task-design-motion-principles) (3)
 - **其他清單** — [其他精選清單](#task-meta-collection) (14)
 
 <a id="by-task"></a>
@@ -93,6 +93,7 @@
 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⚖️ | skill | 155.9k | 🟢 | 🤖🧩 | 有主見的 UI 風格／UX 規則包 |
 | [ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) 🎯 | skill | 3.3k | 🟢 | 🤖🧩 | 三層 DTCG token＋42 元件＋WCAG 2.2＋138 套設計系統 |
 | [Nothing Design Skill](https://github.com/dominikmartn/nothing-design-skill) ⚖️ | skill | 2.9k | 🟢 | 🤖 | Nothing 風格的單色、字體導向、工業感 UI |
+| [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | 給寫程式 agent 的 14 個 skill 合集：從網站抽出品味、把軟體拍成產品影片或照片、裝置外框、畫布比較、設計 token、介面清理、無障礙與動畫卡頓修復。用 `npx skills add ibelick/skills` 安裝。 |
 | [Material Design 3](https://github.com/hamen/material-3-skill) 🎯 | skill | 1.6k | 🟢 | 🤖🧩 | Material Design 3：token、主題、30+ 元件、響應式、MD3 審查 |
 | [naksha-studio](https://github.com/Adityaraj0421/naksha-studio) | skill | 359 | 🟢 | 🤖 | 給 Claude Code、Cursor 等的虛擬設計團隊：30 個角色、70 個指令與大量設計知識 |
 | [Tailwind v4 + shadcn](https://github.com/secondsky/claude-skills) 🎯 | skill | 257 | 🟢 | 🤖🧩 | Tailwind v4＋shadcn/ui 實戰設定、深色模式、CSS 變數除錯 |
@@ -107,6 +108,7 @@
 | 工具 | 類型 | ⭐ | 授權 | Agent | 用途 |
 |---|---|--:|:-:|:-:|---|
 | [ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) 🎯 | skill | 3.3k | 🟢 | 🤖🧩 | 三層 DTCG token＋42 元件＋WCAG 2.2＋138 套設計系統 |
+| [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | 給寫程式 agent 的 14 個 skill 合集：從網站抽出品味、把軟體拍成產品影片或照片、裝置外框、畫布比較、設計 token、介面清理、無障礙與動畫卡頓修復。用 `npx skills add ibelick/skills` 安裝。 |
 | [design-system-ops](https://github.com/murphytrueman/design-system-ops) 🎯 | skill | 226 | 🟢 | 🤖🧩 | 維護設計系統的日常營運工作 |
 | [design-tokens-skill](https://github.com/ilikescience/design-tokens-skill) 🎯 | skill | 16 | 🟢 | 🤖 | 處理 DTCG 格式的設計 token |
 
@@ -125,6 +127,7 @@
 | 工具 | 類型 | ⭐ | 授權 | Agent | 用途 |
 |---|---|--:|:-:|:-:|---|
 | [Huashu Design 花叔設計](https://github.com/alchaincyf/huashu-design) 🎯 | skill | 31.2k | 🟢 | 🤖 | HTML 原生 skill：原型、簡報、動畫、設計審查 |
+| [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | 給寫程式 agent 的 14 個 skill 合集：從網站抽出品味、把軟體拍成產品影片或照片、裝置外框、畫布比較、設計 token、介面清理、無障礙與動畫卡頓修復。用 `npx skills add ibelick/skills` 安裝。 |
 
 <a id="task-3d"></a>
 ### 3D
@@ -151,6 +154,7 @@
 | [Hallmark](https://github.com/Nutlope/hallmark) | skill | 62.8k | 🟢 | 🤖🧩 | 反「AI 味」設計 skill（Claude Code／Cursor／Codex） |
 | [unslop](https://github.com/heydamir/unslop) | skill | 23.5k | 🟢 | 🤖🧩 | 把「一看就是 AI 做的」介面重新設計得像人做的 Claude skill |
 | [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) 🎯 | skill | 4.4k | 🟢 | 🤖 | 讓介面更好用的小細節（設計工程） |
+| [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | 給寫程式 agent 的 14 個 skill 合集：從網站抽出品味、把軟體拍成產品影片或照片、裝置外框、畫布比較、設計 token、介面清理、無障礙與動畫卡頓修復。用 `npx skills add ibelick/skills` 安裝。 |
 | [StyleSeed](https://github.com/bitjaru/styleseed) ⚖️ | skill | 1.1k | 🟢 | 🤖🧩 | 設計判斷的 slash 指令 skill：一致性、層級、UX 文案 |
 | [Impeccable](https://github.com/pbakaus/impeccable) ⚖️ | skill | — | ⚪ | 🤖 | 20 個設計指令：字體、間距、視覺層級 |
 | [Taste Skill](https://github.com/Leonxlnx/taste-skill) 🎯 | skill | — | ⚪ | 🤖 | 開源 SKILL.md，讓 agent 不再做出千篇一律的前端 |
@@ -162,6 +166,7 @@
 |---|---|--:|:-:|:-:|---|
 | [motion-design-skill](https://github.com/LottieFiles/motion-design-skill) 🏛 | skill | 3.9k | 🟢 | 🤖 | 給 AI agent 的動態設計原則（時機、緩動、編排、迪士尼動畫原則） |
 | [design-motion-principles](https://github.com/kylezantos/design-motion-principles) 🎯 | skill | 1.7k | 🟢 | 🤖 | 有目的地做動畫，或審查既有動畫（整理自 Emil Kowalski 等人） |
+| [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | 給寫程式 agent 的 14 個 skill 合集：從網站抽出品味、把軟體拍成產品影片或照片、裝置外框、畫布比較、設計 token、介面清理、無障礙與動畫卡頓修復。用 `npx skills add ibelick/skills` 安裝。 |
 
 <a id="task-meta"></a>
 ### 其他清單
@@ -222,4 +227,4 @@ Schema: [`schema/v3/tools.schema.json`](https://github.com/romanticamaj/awesome-
 
 清單資料與文字採 [CC0-1.0](LICENSE)。各專案有自己的授權，使用前請自行確認。
 
-<sub>Generated by `scripts/generate.py` from `data/` on 2026-11-30. Do not edit by hand.</sub>
+<sub>Generated by `scripts/generate.py` from `data/` on 2026-12-07. Do not edit by hand.</sub>
