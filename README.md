@@ -4,7 +4,7 @@
 
 **The deep, opinionated index of agent skills for motion, animation and UI design.**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-55-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-56-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [繁體中文](README.zh-TW.md)
 
@@ -32,9 +32,9 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 ## I want to…
 
 - **Motion graphics** — [Web animation — Motion / GSAP / scroll](#task-motion-web-animation) (9) · [Vector / Lottie animation](#task-motion-vector-lottie) (3)
-- **UI design** — [Mobile / React Native motion](#task-ui-mobile-motion) (1) · [Shaders / generative visuals](#task-ui-shaders) (2) · [Design systems & component libraries](#task-ui-design-system) (11) · [Design tokens](#task-ui-tokens) (4) · [Design → code / Figma handoff](#task-ui-figma-handoff) (3) · [Prototyping / design reviews](#task-ui-prototyping) (2)
+- **UI design** — [Mobile / React Native motion](#task-ui-mobile-motion) (1) · [Shaders / generative visuals](#task-ui-shaders) (2) · [Design systems & component libraries](#task-ui-design-system) (12) · [Design tokens](#task-ui-tokens) (4) · [Design → code / Figma handoff](#task-ui-figma-handoff) (3) · [Prototyping / design reviews](#task-ui-prototyping) (2)
 - **3D** — [Web 3D (browser)](#task-3d-web) (3)
-- **Design & taste** — [Design judgment / anti-"AI look"](#task-design-anti-slop) (9) · [Motion principles / taste](#task-design-motion-principles) (3)
+- **Design & taste** — [Design judgment / anti-"AI look"](#task-design-anti-slop) (9) · [Motion principles / taste](#task-design-motion-principles) (3) · [Icon libraries & icon design](#task-design-icons) (1)
 - **Meta** — [Other curated lists](#task-meta-collection) (14)
 
 <a id="by-task"></a>
@@ -96,6 +96,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | A 14-skill pack for coding agents: extract a site's taste, film and photograph software, device frames, canvases, design tokens, UI clean-up, accessibility, and animation-jank fixes. Install with `npx skills add ibelick/skills`. |
 | [Material Design 3](https://github.com/hamen/material-3-skill) 🎯 | skill | 1.6k | 🟢 | 🤖🧩 | MD3 tokens, theming, 30+ components, responsive layout, MD3 audits |
 | [naksha-studio](https://github.com/Adityaraj0421/naksha-studio) | skill | 359 | 🟢 | 🤖 | A virtual design team for Claude Code, Cursor, Windsurf, Gemini CLI, and Copilot — 30 roles, 70 commands, 16,000+ lines of expert design knowledge. Your agency's design brain, inside your terminal. |
+| [generate-icons](https://github.com/sergiobanhos/generate-icons) | skill | 264 | 🟢 | 🤖 | Agent skill that draws an original icon library matching your design system: it reads your tokens, fonts and current icons, fixes a style sheet, shows a small sample inside your UI, then draws the full set as SVG and builds React, Vue, Svelte, React Native or SVG output (plus sprite, CSS and a review catalog). Never copies paths from existing icon sets. Python 3.8+, standard library only. |
 | [Tailwind v4 + shadcn](https://github.com/secondsky/claude-skills) 🎯 | skill | 257 | 🟢 | 🤖🧩 | Production-tested Tailwind v4 + shadcn/ui setup, dark mode, CSS-var debugging |
 | [design-system-ops](https://github.com/murphytrueman/design-system-ops) 🎯 | skill | 226 | 🟢 | 🤖🧩 | The ops work that keeps a design system alive |
 | [Shadcnblocks](https://github.com/masonjames/Shadcnblocks-Skill) 🎯 | skill | 38 | 🟢 | 🤖🧩 | Expert knowledge of 2,500+ shadcn/ui blocks — select, install, compose sections |
@@ -167,6 +168,13 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [motion-design-skill](https://github.com/LottieFiles/motion-design-skill) 🏛 | skill | 3.9k | 🟢 | 🤖 | Motion design principles for AI agents: timing, easing, choreography, Disney principles |
 | [design-motion-principles](https://github.com/kylezantos/design-motion-principles) 🎯 | skill | 1.7k | 🟢 | 🤖 | Build with purposeful motion or audit existing animations (Emil Kowalski / Jakub Krehel / Jhey Tompkins) |
 | [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | A 14-skill pack for coding agents: extract a site's taste, film and photograph software, device frames, canvases, design tokens, UI clean-up, accessibility, and animation-jank fixes. Install with `npx skills add ibelick/skills`. |
+
+<a id="task-design-icons"></a>
+#### Icon libraries & icon design
+
+| Tool | Kind | ⭐ | License | Agent | What it does |
+|---|---|--:|:-:|:-:|---|
+| [generate-icons](https://github.com/sergiobanhos/generate-icons) | skill | 264 | 🟢 | 🤖 | Agent skill that draws an original icon library matching your design system: it reads your tokens, fonts and current icons, fixes a style sheet, shows a small sample inside your UI, then draws the full set as SVG and builds React, Vue, Svelte, React Native or SVG output (plus sprite, CSS and a review catalog). Never copies paths from existing icon sets. Python 3.8+, standard library only. |
 
 <a id="task-meta"></a>
 ### Meta

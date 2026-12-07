@@ -1618,6 +1618,91 @@
    "url": "https://github.com/Leonxlnx/taste-skill"
   },
   {
+   "id": "generate-icons",
+   "name": "generate-icons",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/sergiobanhos/generate-icons"
+   },
+   "summary": {
+    "en": "Agent skill that draws an original icon library matching your design system: it reads your tokens, fonts and current icons, fixes a style sheet, shows a small sample inside your UI, then draws the full set as SVG and builds React, Vue, Svelte, React Native or SVG output (plus sprite, CSS and a review catalog). Never copies paths from existing icon sets. Python 3.8+, standard library only.",
+    "zh-TW": "Agent skill：照你的 design system 畫一整套原創 icon 圖庫。先讀你的 token、字體與現有 icon，定出風格表，把少量樣本放進你的 UI 給你確認，再畫出整套 SVG，並產出 React、Vue、Svelte、React Native 或 SVG（另附 sprite、CSS 與檢視目錄）。不會複製現有 icon 套件的路徑。只需 Python 3.8+ 標準函式庫。"
+   },
+   "tasks": [
+    "design.icons",
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes",
+    "note": "Icons it generates for you belong to you (per README)."
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "relations": [
+    {
+     "type": "companion-skill",
+     "target": "ibelick-skills"
+    }
+   ],
+   "install": "git clone https://github.com/sergiobanhos/generate-icons ~/.claude/skills/generate-icons",
+   "github": {
+    "stars": 264,
+    "last_push": "2026-11-26",
+    "created_at": "2026-11-26",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "Agent skill that draws an original icon library matching your design system (React, Vue, Svelte, React Native, SVG)."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-08",
+    "history": [
+     {
+      "date": "2026-12-08",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Gary forwarded the repo (t14u); same flow as ibelick/skills"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/sergiobanhos/generate-icons",
+      "author": "@romanticamaj",
+      "date": "2026-12-08",
+      "evidence": "Gary forwarded sergiobanhos/generate-icons (t14u, ⭐264, created 2026-11-26) — agent skill that draws an original icon library following your design system."
+     }
+    ],
+    "verified_on": "2026-12-08"
+   },
+   "notes": {
+    "en": "Repo has a single commit (2026-11-26); new but it ships scripts, references and two example libraries, and the README says it is used in production at CvPorVaga.",
+    "zh-TW": "repo 只有一個 commit（2026-11-26）；雖然很新，但附 scripts、參考文件與兩套範例圖庫，README 說已在 CvPorVaga 正式使用。"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/sergiobanhos/generate-icons"
+  },
+  {
    "id": "design-motion-principles",
    "name": "design-motion-principles",
    "kind": "agent-skill",

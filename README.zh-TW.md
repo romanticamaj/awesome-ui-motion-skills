@@ -4,7 +4,7 @@
 
 **給 AI agent 的動態、動畫與 UI 設計 skill 精選索引**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-55-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-56-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [English](README.md)
 
@@ -32,9 +32,9 @@
 ## 我想要…
 
 - **動態圖像** — [網頁動畫（Motion／GSAP／捲動）](#task-motion-web-animation) (9) · [向量／Lottie 動畫](#task-motion-vector-lottie) (3)
-- **UI 設計** — [手機／React Native 動態](#task-ui-mobile-motion) (1) · [Shader／生成式視覺](#task-ui-shaders) (2) · [設計系統與元件庫](#task-ui-design-system) (11) · [設計 Token](#task-ui-tokens) (4) · [設計轉程式／Figma 交付](#task-ui-figma-handoff) (3) · [原型與設計審查](#task-ui-prototyping) (2)
+- **UI 設計** — [手機／React Native 動態](#task-ui-mobile-motion) (1) · [Shader／生成式視覺](#task-ui-shaders) (2) · [設計系統與元件庫](#task-ui-design-system) (12) · [設計 Token](#task-ui-tokens) (4) · [設計轉程式／Figma 交付](#task-ui-figma-handoff) (3) · [原型與設計審查](#task-ui-prototyping) (2)
 - **3D** — [網頁 3D](#task-3d-web) (3)
-- **設計與質感** — [設計判斷／去 AI 味](#task-design-anti-slop) (9) · [動態原則與品味](#task-design-motion-principles) (3)
+- **設計與質感** — [設計判斷／去 AI 味](#task-design-anti-slop) (9) · [動態原則與品味](#task-design-motion-principles) (3) · [Icon 圖庫與 Icon 設計](#task-design-icons) (1)
 - **其他清單** — [其他精選清單](#task-meta-collection) (14)
 
 <a id="by-task"></a>
@@ -96,6 +96,7 @@
 | [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | 給寫程式 agent 的 14 個 skill 合集：從網站抽出品味、把軟體拍成產品影片或照片、裝置外框、畫布比較、設計 token、介面清理、無障礙與動畫卡頓修復。用 `npx skills add ibelick/skills` 安裝。 |
 | [Material Design 3](https://github.com/hamen/material-3-skill) 🎯 | skill | 1.6k | 🟢 | 🤖🧩 | Material Design 3：token、主題、30+ 元件、響應式、MD3 審查 |
 | [naksha-studio](https://github.com/Adityaraj0421/naksha-studio) | skill | 359 | 🟢 | 🤖 | 給 Claude Code、Cursor 等的虛擬設計團隊：30 個角色、70 個指令與大量設計知識 |
+| [generate-icons](https://github.com/sergiobanhos/generate-icons) | skill | 264 | 🟢 | 🤖 | Agent skill：照你的 design system 畫一整套原創 icon 圖庫。先讀你的 token、字體與現有 icon，定出風格表，把少量樣本放進你的 UI 給你確認，再畫出整套 SVG，並產出 React、Vue、Svelte、React Native 或 SVG（另附 sprite、CSS 與檢視目錄）。不會複製現有 icon 套件的路徑。只需 Python 3.8+ 標準函式庫。 |
 | [Tailwind v4 + shadcn](https://github.com/secondsky/claude-skills) 🎯 | skill | 257 | 🟢 | 🤖🧩 | Tailwind v4＋shadcn/ui 實戰設定、深色模式、CSS 變數除錯 |
 | [design-system-ops](https://github.com/murphytrueman/design-system-ops) 🎯 | skill | 226 | 🟢 | 🤖🧩 | 維護設計系統的日常營運工作 |
 | [Shadcnblocks](https://github.com/masonjames/Shadcnblocks-Skill) 🎯 | skill | 38 | 🟢 | 🤖🧩 | 2,500+ shadcn/ui 區塊的選用、安裝與組合 |
@@ -167,6 +168,13 @@
 | [motion-design-skill](https://github.com/LottieFiles/motion-design-skill) 🏛 | skill | 3.9k | 🟢 | 🤖 | 給 AI agent 的動態設計原則（時機、緩動、編排、迪士尼動畫原則） |
 | [design-motion-principles](https://github.com/kylezantos/design-motion-principles) 🎯 | skill | 1.7k | 🟢 | 🤖 | 有目的地做動畫，或審查既有動畫（整理自 Emil Kowalski 等人） |
 | [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | 給寫程式 agent 的 14 個 skill 合集：從網站抽出品味、把軟體拍成產品影片或照片、裝置外框、畫布比較、設計 token、介面清理、無障礙與動畫卡頓修復。用 `npx skills add ibelick/skills` 安裝。 |
+
+<a id="task-design-icons"></a>
+#### Icon 圖庫與 Icon 設計
+
+| 工具 | 類型 | ⭐ | 授權 | Agent | 用途 |
+|---|---|--:|:-:|:-:|---|
+| [generate-icons](https://github.com/sergiobanhos/generate-icons) | skill | 264 | 🟢 | 🤖 | Agent skill：照你的 design system 畫一整套原創 icon 圖庫。先讀你的 token、字體與現有 icon，定出風格表，把少量樣本放進你的 UI 給你確認，再畫出整套 SVG，並產出 React、Vue、Svelte、React Native 或 SVG（另附 sprite、CSS 與檢視目錄）。不會複製現有 icon 套件的路徑。只需 Python 3.8+ 標準函式庫。 |
 
 <a id="task-meta"></a>
 ### 其他清單
