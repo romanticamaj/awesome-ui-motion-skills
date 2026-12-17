@@ -4,7 +4,7 @@
 
 **The deep, opinionated index of agent skills for motion, animation and UI design.**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-56-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-64-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [繁體中文](README.zh-TW.md)
 
@@ -31,10 +31,10 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 <a id="want"></a>
 ## I want to…
 
-- **Motion graphics** — [Web animation — Motion / GSAP / scroll](#task-motion-web-animation) (9) · [Vector / Lottie animation](#task-motion-vector-lottie) (3)
-- **UI design** — [Mobile / React Native motion](#task-ui-mobile-motion) (1) · [Shaders / generative visuals](#task-ui-shaders) (2) · [Design systems & component libraries](#task-ui-design-system) (12) · [Design tokens](#task-ui-tokens) (4) · [Design → code / Figma handoff](#task-ui-figma-handoff) (3) · [Prototyping / design reviews](#task-ui-prototyping) (2)
+- **Motion graphics** — [Web animation — Motion / GSAP / scroll](#task-motion-web-animation) (11) · [Vector / Lottie animation](#task-motion-vector-lottie) (4)
+- **UI design** — [Mobile / React Native motion](#task-ui-mobile-motion) (1) · [Shaders / generative visuals](#task-ui-shaders) (3) · [Design systems & component libraries](#task-ui-design-system) (13) · [Design tokens](#task-ui-tokens) (4) · [Design → code / Figma handoff](#task-ui-figma-handoff) (3) · [Prototyping / design reviews](#task-ui-prototyping) (2)
 - **3D** — [Web 3D (browser)](#task-3d-web) (3)
-- **Design & taste** — [Design judgment / anti-"AI look"](#task-design-anti-slop) (9) · [Motion principles / taste](#task-design-motion-principles) (3) · [Icon libraries & icon design](#task-design-icons) (1)
+- **Design & taste** — [Design judgment / anti-"AI look"](#task-design-anti-slop) (10) · [Motion principles / taste](#task-design-motion-principles) (4) · [Icon libraries & icon design](#task-design-icons) (2)
 - **Meta** — [Other curated lists](#task-meta-collection) (14)
 
 <a id="by-task"></a>
@@ -51,7 +51,9 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [agentic-awesome-skills (scroll-experience)](https://github.com/sickn33/agentic-awesome-skills) 🎯 | skill | 50.5k | 🟢 | 🤖🧩 | Scroll-driven 'experience' pages — pinning, scrub, staged reveals |
 | [GSAP skills](https://github.com/greensock/gsap-skills) 🏛 | skill | 19.3k | 🟢 | 🤖🧩 | Official AI skills teaching coding agents to use GSAP correctly |
 | [scroll-craft](https://github.com/nateherkai/scroll-craft) | skill | 5.6k | 🟢 | 🤖 | An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin. |
+| [reanimate](https://github.com/NiazMorshed2007/reanimate) | skill | 4.0k | 🟢 | 🤖 | Claude Code skill that reverse-engineers any animation (web, recording, MP4, GIF, Lottie) frame by frame, rebuilds it in your codebase, and verifies the match. |
 | [papercraft](https://github.com/xikhar/papercraft) | skill | 1.7k | 🟢 | 🤖 | Agent skill for games, interactive scenes and animations in a pop-up papercraft style |
+| [scrolltide-ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | skill | 1.5k | 🟠¹ | 🤖 | Claude skill for scroll-driven websites: scroll films, layered parallax, and self-drawing paths. |
 | [claudedesignskills](https://github.com/freshtechbro/claudedesignskills) 🎯 👀 | skill | 1.5k | 🟢 | 🤖🧩 | Three.js / R3F / GSAP-ScrollTrigger / Babylon / Motion / Lottie skill collection |
 | [Motion.dev animations](https://github.com/199-biotechnologies/motion-dev-animations-skill) 🎯 | skill | 247 | 🟢 | 🤖 | 120fps Motion.dev — spring physics, scroll effects, gesture interactions |
 | [animate-skill](https://github.com/delphi-ai/animate-skill) 🎯 | skill | 189 | ⚪ | 🤖 | Next.js/React animations built on Emil Kowalski's course rules |
@@ -65,6 +67,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 |---|---|--:|:-:|:-:|---|
 | [Lottie (diffusionstudio)](https://github.com/diffusionstudio/lottie) 🎯 | skill | 5.8k | 🟢 | 🤖 | Generate production-ready Lottie / dotLottie animations |
 | [pixel2motion](https://github.com/nolangz/pixel2motion) | skill | 2.7k | 🟢 | 🤖 | AI logo animation skill: turn raster logos into smooth SVG animation, animated HTML demos, GIF/video previews, and motion QA evidence. |
+| [line-art-animation](https://github.com/JDhruv14/line-art-animation) | skill | 1.7k | 🟢 | 🤖📚 | Claude skill and TypeScript library for animated ink line-art SVG characters that walk and react, complete with day/night scene cycles. |
 | [claudedesignskills](https://github.com/freshtechbro/claudedesignskills) 🎯 👀 | skill | 1.5k | 🟢 | 🤖🧩 | Three.js / R3F / GSAP-ScrollTrigger / Babylon / Motion / Lottie skill collection |
 
 <a id="task-ui"></a>
@@ -84,6 +87,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 |---|---|--:|:-:|:-:|---|
 | [shaders](https://github.com/shader-effects-inc/shaders) | library | 6.1k | 🟢 | 🔌📚 | WebGPU components for React, Vue, Svelte, Solid, JS & Framer |
 | [Paper Shaders](https://github.com/paper-design/shaders) 🎯 | library | 4.1k | 🟢 | 📚 | Zero-dependency canvas shaders — animated backgrounds, textures, masked effects |
+| [PixelCore](https://github.com/xikhar/pixelcore) | skill | 3.1k | 🟢 | 🤖 | Agent Skill for creating lit, layered, animated pixel-art games, seamless loops, posters, and UI screens. |
 
 <a id="task-ui-design-system"></a>
 #### Design systems & component libraries
@@ -91,6 +95,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | Tool | Kind | ⭐ | License | Agent | What it does |
 |---|---|--:|:-:|:-:|---|
 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⚖️ | skill | 155.9k | 🟢 | 🤖🧩 | Opinionated UI styling / UX rules bundle |
+| [stitch-skills](https://github.com/google-labs-code/stitch-skills) | skill | 18.3k | 🟢 | 🤖 | Official Google Stitch library of Agent Skills and plugins (stitch-design, stitch-build, stitch-utilities) designed to work with the Stitch MCP server. |
 | [ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) 🎯 | skill | 3.3k | 🟢 | 🤖🧩 | DTCG tokens (3-tier) + 42 components + WCAG 2.2 + 138 design systems |
 | [Nothing Design Skill](https://github.com/dominikmartn/nothing-design-skill) ⚖️ | skill | 2.9k | 🟢 | 🤖 | Nothing-inspired monochrome, typographic, industrial UI |
 | [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | A 14-skill pack for coding agents: extract a site's taste, film and photograph software, device frames, canvases, design tokens, UI clean-up, accessibility, and animation-jank fixes. Install with `npx skills add ibelick/skills`. |
@@ -157,6 +162,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) 🎯 | skill | 4.4k | 🟢 | 🤖 | Small design-engineering details that compound into better interfaces |
 | [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | A 14-skill pack for coding agents: extract a site's taste, film and photograph software, device frames, canvases, design tokens, UI clean-up, accessibility, and animation-jank fixes. Install with `npx skills add ibelick/skills`. |
 | [StyleSeed](https://github.com/bitjaru/styleseed) ⚖️ | skill | 1.1k | 🟢 | 🤖🧩 | Slash-command skills for design judgment — coherence, hierarchy, UX writing |
+| [Unprompted](https://github.com/mocasus/unprompted) | skill | 735 | 🟢 | 🤖🔌 | Art-directed web design engine and anti-slop filter for coding agents: 40 craft rules across 7 progressive skills covering UI, copy, accessibility, and mobile. |
 | [Impeccable](https://github.com/pbakaus/impeccable) ⚖️ | skill | — | ⚪ | 🤖 | 20 design commands — typography, spacing, visual hierarchy |
 | [Taste Skill](https://github.com/Leonxlnx/taste-skill) 🎯 | skill | — | ⚪ | 🤖 | Open-source SKILL.md that stops agents producing cookie-cutter frontends |
 
@@ -165,6 +171,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 
 | Tool | Kind | ⭐ | License | Agent | What it does |
 |---|---|--:|:-:|:-:|---|
+| [PixelFX](https://github.com/patch-gg/pixelfx) | skill | 13.1k | 🟢 | 🤖📚 | 244 procedural pixel-art effects and animations (fire, explosions, weather, UI) as small code snippets with live playback, palette editing, sprite-sheet export, and a Claude Code skill. |
 | [motion-design-skill](https://github.com/LottieFiles/motion-design-skill) 🏛 | skill | 3.9k | 🟢 | 🤖 | Motion design principles for AI agents: timing, easing, choreography, Disney principles |
 | [design-motion-principles](https://github.com/kylezantos/design-motion-principles) 🎯 | skill | 1.7k | 🟢 | 🤖 | Build with purposeful motion or audit existing animations (Emil Kowalski / Jakub Krehel / Jhey Tompkins) |
 | [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | A 14-skill pack for coding agents: extract a site's taste, film and photograph software, device frames, canvases, design tokens, UI clean-up, accessibility, and animation-jank fixes. Install with `npx skills add ibelick/skills`. |
@@ -174,6 +181,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 
 | Tool | Kind | ⭐ | License | Agent | What it does |
 |---|---|--:|:-:|:-:|---|
+| [icon-design](https://github.com/Jaksenc/icon-design) | skill | 967 | 🟢 | 🤖 | Single icon skill for Claude Code, Codex, and Cursor: matches your project’s existing icon system (Lucide, Heroicons, SF Symbols, Phosphor, etc.) to draw or refine icons. |
 | [generate-icons](https://github.com/sergiobanhos/generate-icons) | skill | 264 | 🟢 | 🤖 | Agent skill that draws an original icon library matching your design system: it reads your tokens, fonts and current icons, fixes a style sheet, shows a small sample inside your UI, then draws the full set as SVG and builds React, Vue, Svelte, React Native or SVG output (plus sprite, CSS and a review catalog). Never copies paths from existing icon sets. Python 3.8+, standard library only. |
 
 <a id="task-meta"></a>

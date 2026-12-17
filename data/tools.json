@@ -4041,6 +4041,572 @@
    "url": "https://github.com/ilikescience/design-tokens-skill"
   },
   {
+   "id": "stitch-skills",
+   "name": "stitch-skills",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/google-labs-code/stitch-skills",
+    "homepage": "https://stitch.withgoogle.com/docs/mcp/setup"
+   },
+   "summary": {
+    "en": "Official Google Stitch library of Agent Skills and plugins (stitch-design, stitch-build, stitch-utilities) designed to work with the Stitch MCP server.",
+    "zh-TW": "Google Stitch 官方 agent skills 與外掛合集（stitch-design／stitch-build／stitch-utilities），搭配 Stitch MCP 使用"
+   },
+   "tasks": [
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill",
+    "plugin"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 18343,
+    "last_push": "2026-12-16",
+    "created_at": "2026-01-16",
+    "latest_release": "v1.0",
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "Apache-2.0",
+    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-19 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/google-labs-code/stitch-skills"
+  },
+  {
+   "id": "reanimate",
+   "name": "reanimate",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/NiazMorshed2007/reanimate"
+   },
+   "summary": {
+    "en": "Claude Code skill that reverse-engineers any animation (web, recording, MP4, GIF, Lottie) frame by frame, rebuilds it in your codebase, and verifies the match.",
+    "zh-TW": "Claude Code skill：逐格逆向解析網站、錄影、MP4、GIF 或 Lottie 動畫，用你的程式碼重建並自動比對驗證"
+   },
+   "tasks": [
+    "motion.web-animation"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 4049,
+    "last_push": "2026-10-31",
+    "created_at": "2026-10-29",
+    "latest_release": null,
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/NiazMorshed2007/reanimate",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-04 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/NiazMorshed2007/reanimate"
+  },
+  {
+   "id": "pixelfx",
+   "name": "PixelFX",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/patch-gg/pixelfx",
+    "homepage": "https://patch-gg.github.io/pixelfx/"
+   },
+   "summary": {
+    "en": "244 procedural pixel-art effects and animations (fire, explosions, weather, UI) as small code snippets with live playback, palette editing, sprite-sheet export, and a Claude Code skill.",
+    "zh-TW": "244 個像素風特效與動畫（每段都是一小段程式），可即時預覽、改色與匯出 sprite sheet，並附 Claude Code skill"
+   },
+   "tasks": [
+    "design.motion-principles"
+   ],
+   "interfaces": [
+    "agent-skill",
+    "library"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 13139,
+    "last_push": "2026-11-13",
+    "created_at": "2026-10-30",
+    "latest_release": null,
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/patch-gg/pixelfx",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-04 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/patch-gg/pixelfx"
+  },
+  {
+   "id": "pixelcore",
+   "name": "PixelCore",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/xikhar/pixelcore"
+   },
+   "summary": {
+    "en": "Agent Skill for creating lit, layered, animated pixel-art games, seamless loops, posters, and UI screens.",
+    "zh-TW": "專做有光影、有層次、會動的像素藝術 Agent Skill（遊戲、無縫循環動畫、海報與 UI）"
+   },
+   "tasks": [
+    "ui.shaders"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 3142,
+    "last_push": "2026-12-05",
+    "created_at": "2026-12-04",
+    "latest_release": "v0.2.0",
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "An Agent Skill for making pixel art games and animations"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/xikhar/pixelcore",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-12-05 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/xikhar/pixelcore"
+  },
+  {
+   "id": "icon-design",
+   "name": "icon-design",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/Jaksenc/icon-design"
+   },
+   "summary": {
+    "en": "Single icon skill for Claude Code, Codex, and Cursor: matches your project’s existing icon system (Lucide, Heroicons, SF Symbols, Phosphor, etc.) to draw or refine icons.",
+    "zh-TW": "給 Claude Code／Codex／Cursor 的單一 icon skill：比對專案現有 icon 風格（Lucide、Heroicons、SF Symbols 等）補畫或修正圖示"
+   },
+   "tasks": [
+    "design.icons"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 967,
+    "last_push": "2026-12-09",
+    "created_at": "2026-12-09",
+    "latest_release": "v0.2.0",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/Jaksenc/icon-design",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-12-16 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/Jaksenc/icon-design"
+  },
+  {
+   "id": "unprompted",
+   "name": "Unprompted",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/mocasus/unprompted",
+    "homepage": "https://mocasus.github.io/unprompted/"
+   },
+   "summary": {
+    "en": "Art-directed web design engine and anti-slop filter for coding agents: 40 craft rules across 7 progressive skills covering UI, copy, accessibility, and mobile.",
+    "zh-TW": "給 coding agent 的 anti-slop 網頁設計引擎：40 條工藝規則與 7 個漸進式 skills，涵蓋 UI、文案、無障礙與行動版"
+   },
+   "tasks": [
+    "design.anti-slop"
+   ],
+   "interfaces": [
+    "agent-skill",
+    "mcp"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": true
+   },
+   "github": {
+    "stars": 735,
+    "last_push": "2026-12-05",
+    "created_at": "2026-11-29",
+    "latest_release": "v4.3.3",
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/mocasus/unprompted",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-12-01 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/mocasus/unprompted"
+  },
+  {
+   "id": "scrolltide-ai-studio-skill",
+   "name": "scrolltide-ai-studio-skill",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/scrolltide/ai-studio-skill",
+    "homepage": "https://www.scrolltide.co"
+   },
+   "summary": {
+    "en": "Claude skill for scroll-driven websites: scroll films, layered parallax, and self-drawing paths.",
+    "zh-TW": "專做「滾動時會演出」網頁的 Claude skill（scroll film、多層視差與路徑動畫）"
+   },
+   "tasks": [
+    "motion.web-animation"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT (skill) + Scrolltide proprietary (library builds)",
+    "class": "mixed",
+    "commercial_use": "conditional",
+    "note": "Skill instructions, house style, patterns and scripts are MIT; bundled library builds and downloaded assets are © Scrolltide (free for personal and paid client websites, no redistribution as templates/kits)."
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1516,
+    "last_push": "2026-12-03",
+    "created_at": "2026-11-23",
+    "latest_release": "v1.0.0",
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "NOASSERTION",
+    "description": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/scrolltide/ai-studio-skill",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-12-02 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/scrolltide/ai-studio-skill"
+  },
+  {
+   "id": "line-art-animation",
+   "name": "line-art-animation",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/JDhruv14/line-art-animation"
+   },
+   "summary": {
+    "en": "Claude skill and TypeScript library for animated ink line-art SVG characters that walk and react, complete with day/night scene cycles.",
+    "zh-TW": "Claude skill＋TypeScript 套件：會走路、會互動的線稿墨水小人 SVG 元件，附日夜循環場景"
+   },
+   "tasks": [
+    "motion.vector-lottie"
+   ],
+   "interfaces": [
+    "agent-skill",
+    "library"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1702,
+    "last_push": "2026-11-28",
+    "created_at": "2026-11-10",
+    "latest_release": null,
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "MIT",
+    "description": "A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/JDhruv14/line-art-animation",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-20 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/JDhruv14/line-art-animation"
+  },
+  {
    "id": "awesome-python-scientific-audio",
    "name": "awesome-python-scientific-audio",
    "kind": "collection",

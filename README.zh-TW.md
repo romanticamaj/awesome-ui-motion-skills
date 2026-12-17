@@ -4,7 +4,7 @@
 
 **給 AI agent 的動態、動畫與 UI 設計 skill 精選索引**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-56-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-64-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [English](README.md)
 
@@ -31,10 +31,10 @@
 <a id="want"></a>
 ## 我想要…
 
-- **動態圖像** — [網頁動畫（Motion／GSAP／捲動）](#task-motion-web-animation) (9) · [向量／Lottie 動畫](#task-motion-vector-lottie) (3)
-- **UI 設計** — [手機／React Native 動態](#task-ui-mobile-motion) (1) · [Shader／生成式視覺](#task-ui-shaders) (2) · [設計系統與元件庫](#task-ui-design-system) (12) · [設計 Token](#task-ui-tokens) (4) · [設計轉程式／Figma 交付](#task-ui-figma-handoff) (3) · [原型與設計審查](#task-ui-prototyping) (2)
+- **動態圖像** — [網頁動畫（Motion／GSAP／捲動）](#task-motion-web-animation) (11) · [向量／Lottie 動畫](#task-motion-vector-lottie) (4)
+- **UI 設計** — [手機／React Native 動態](#task-ui-mobile-motion) (1) · [Shader／生成式視覺](#task-ui-shaders) (3) · [設計系統與元件庫](#task-ui-design-system) (13) · [設計 Token](#task-ui-tokens) (4) · [設計轉程式／Figma 交付](#task-ui-figma-handoff) (3) · [原型與設計審查](#task-ui-prototyping) (2)
 - **3D** — [網頁 3D](#task-3d-web) (3)
-- **設計與質感** — [設計判斷／去 AI 味](#task-design-anti-slop) (9) · [動態原則與品味](#task-design-motion-principles) (3) · [Icon 圖庫與 Icon 設計](#task-design-icons) (1)
+- **設計與質感** — [設計判斷／去 AI 味](#task-design-anti-slop) (10) · [動態原則與品味](#task-design-motion-principles) (4) · [Icon 圖庫與 Icon 設計](#task-design-icons) (2)
 - **其他清單** — [其他精選清單](#task-meta-collection) (14)
 
 <a id="by-task"></a>
@@ -51,7 +51,9 @@
 | [agentic-awesome-skills (scroll-experience)](https://github.com/sickn33/agentic-awesome-skills) 🎯 | skill | 50.5k | 🟢 | 🤖🧩 | 捲動驅動的體驗頁：釘選、拖曳播放、分段揭示 |
 | [GSAP skills](https://github.com/greensock/gsap-skills) 🏛 | skill | 19.3k | 🟢 | 🤖🧩 | GSAP 官方 agent skills |
 | [scroll-craft](https://github.com/nateherkai/scroll-craft) | skill | 5.6k | 🟢 | 🤖 | 打造高質感、沉浸式捲動網站的 agent skill，支援 Codex、Claude Code 等 |
+| [reanimate](https://github.com/NiazMorshed2007/reanimate) | skill | 4.0k | 🟢 | 🤖 | Claude Code skill：逐格逆向解析網站、錄影、MP4、GIF 或 Lottie 動畫，用你的程式碼重建並自動比對驗證 |
 | [papercraft](https://github.com/xikhar/papercraft) | skill | 1.7k | 🟢 | 🤖 | 做立體紙藝（pop-up）風格動畫、互動場景的 agent skill |
+| [scrolltide-ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | skill | 1.5k | 🟠¹ | 🤖 | 專做「滾動時會演出」網頁的 Claude skill（scroll film、多層視差與路徑動畫） |
 | [claudedesignskills](https://github.com/freshtechbro/claudedesignskills) 🎯 👀 | skill | 1.5k | 🟢 | 🤖🧩 | Three.js／R3F／GSAP／Babylon／Motion／Lottie skill 合集 |
 | [Motion.dev animations](https://github.com/199-biotechnologies/motion-dev-animations-skill) 🎯 | skill | 247 | 🟢 | 🤖 | Motion.dev 120fps 動畫：彈簧物理、捲動效果、手勢互動 |
 | [animate-skill](https://github.com/delphi-ai/animate-skill) 🎯 | skill | 189 | ⚪ | 🤖 | 依 Emil Kowalski 課程規則做 Next.js／React 動畫 |
@@ -65,6 +67,7 @@
 |---|---|--:|:-:|:-:|---|
 | [Lottie (diffusionstudio)](https://github.com/diffusionstudio/lottie) 🎯 | skill | 5.8k | 🟢 | 🤖 | 產生可上線的 Lottie／dotLottie 動畫 |
 | [pixel2motion](https://github.com/nolangz/pixel2motion) | skill | 2.7k | 🟢 | 🤖 | AI Logo 動畫 skill：把點陣 Logo 變成流暢的 SVG 動畫、HTML 示範與 GIF／影片預覽 |
+| [line-art-animation](https://github.com/JDhruv14/line-art-animation) | skill | 1.7k | 🟢 | 🤖📚 | Claude skill＋TypeScript 套件：會走路、會互動的線稿墨水小人 SVG 元件，附日夜循環場景 |
 | [claudedesignskills](https://github.com/freshtechbro/claudedesignskills) 🎯 👀 | skill | 1.5k | 🟢 | 🤖🧩 | Three.js／R3F／GSAP／Babylon／Motion／Lottie skill 合集 |
 
 <a id="task-ui"></a>
@@ -84,6 +87,7 @@
 |---|---|--:|:-:|:-:|---|
 | [shaders](https://github.com/shader-effects-inc/shaders) | 函式庫 | 6.1k | 🟢 | 🔌📚 | 給 React、Vue、Svelte、Solid、JS 與 Framer 用的 WebGPU shader 元件（附 MCP） |
 | [Paper Shaders](https://github.com/paper-design/shaders) 🎯 | 函式庫 | 4.1k | 🟢 | 📚 | 零依賴的 canvas shader：動態背景、材質、遮罩特效 |
+| [PixelCore](https://github.com/xikhar/pixelcore) | skill | 3.1k | 🟢 | 🤖 | 專做有光影、有層次、會動的像素藝術 Agent Skill（遊戲、無縫循環動畫、海報與 UI） |
 
 <a id="task-ui-design-system"></a>
 #### 設計系統與元件庫
@@ -91,6 +95,7 @@
 | 工具 | 類型 | ⭐ | 授權 | Agent | 用途 |
 |---|---|--:|:-:|:-:|---|
 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⚖️ | skill | 155.9k | 🟢 | 🤖🧩 | 有主見的 UI 風格／UX 規則包 |
+| [stitch-skills](https://github.com/google-labs-code/stitch-skills) | skill | 18.3k | 🟢 | 🤖 | Google Stitch 官方 agent skills 與外掛合集（stitch-design／stitch-build／stitch-utilities），搭配 Stitch MCP 使用 |
 | [ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) 🎯 | skill | 3.3k | 🟢 | 🤖🧩 | 三層 DTCG token＋42 元件＋WCAG 2.2＋138 套設計系統 |
 | [Nothing Design Skill](https://github.com/dominikmartn/nothing-design-skill) ⚖️ | skill | 2.9k | 🟢 | 🤖 | Nothing 風格的單色、字體導向、工業感 UI |
 | [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | 給寫程式 agent 的 14 個 skill 合集：從網站抽出品味、把軟體拍成產品影片或照片、裝置外框、畫布比較、設計 token、介面清理、無障礙與動畫卡頓修復。用 `npx skills add ibelick/skills` 安裝。 |
@@ -157,6 +162,7 @@
 | [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) 🎯 | skill | 4.4k | 🟢 | 🤖 | 讓介面更好用的小細節（設計工程） |
 | [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | 給寫程式 agent 的 14 個 skill 合集：從網站抽出品味、把軟體拍成產品影片或照片、裝置外框、畫布比較、設計 token、介面清理、無障礙與動畫卡頓修復。用 `npx skills add ibelick/skills` 安裝。 |
 | [StyleSeed](https://github.com/bitjaru/styleseed) ⚖️ | skill | 1.1k | 🟢 | 🤖🧩 | 設計判斷的 slash 指令 skill：一致性、層級、UX 文案 |
+| [Unprompted](https://github.com/mocasus/unprompted) | skill | 735 | 🟢 | 🤖🔌 | 給 coding agent 的 anti-slop 網頁設計引擎：40 條工藝規則與 7 個漸進式 skills，涵蓋 UI、文案、無障礙與行動版 |
 | [Impeccable](https://github.com/pbakaus/impeccable) ⚖️ | skill | — | ⚪ | 🤖 | 20 個設計指令：字體、間距、視覺層級 |
 | [Taste Skill](https://github.com/Leonxlnx/taste-skill) 🎯 | skill | — | ⚪ | 🤖 | 開源 SKILL.md，讓 agent 不再做出千篇一律的前端 |
 
@@ -165,6 +171,7 @@
 
 | 工具 | 類型 | ⭐ | 授權 | Agent | 用途 |
 |---|---|--:|:-:|:-:|---|
+| [PixelFX](https://github.com/patch-gg/pixelfx) | skill | 13.1k | 🟢 | 🤖📚 | 244 個像素風特效與動畫（每段都是一小段程式），可即時預覽、改色與匯出 sprite sheet，並附 Claude Code skill |
 | [motion-design-skill](https://github.com/LottieFiles/motion-design-skill) 🏛 | skill | 3.9k | 🟢 | 🤖 | 給 AI agent 的動態設計原則（時機、緩動、編排、迪士尼動畫原則） |
 | [design-motion-principles](https://github.com/kylezantos/design-motion-principles) 🎯 | skill | 1.7k | 🟢 | 🤖 | 有目的地做動畫，或審查既有動畫（整理自 Emil Kowalski 等人） |
 | [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | 給寫程式 agent 的 14 個 skill 合集：從網站抽出品味、把軟體拍成產品影片或照片、裝置外框、畫布比較、設計 token、介面清理、無障礙與動畫卡頓修復。用 `npx skills add ibelick/skills` 安裝。 |
@@ -174,6 +181,7 @@
 
 | 工具 | 類型 | ⭐ | 授權 | Agent | 用途 |
 |---|---|--:|:-:|:-:|---|
+| [icon-design](https://github.com/Jaksenc/icon-design) | skill | 967 | 🟢 | 🤖 | 給 Claude Code／Codex／Cursor 的單一 icon skill：比對專案現有 icon 風格（Lucide、Heroicons、SF Symbols 等）補畫或修正圖示 |
 | [generate-icons](https://github.com/sergiobanhos/generate-icons) | skill | 264 | 🟢 | 🤖 | Agent skill：照你的 design system 畫一整套原創 icon 圖庫。先讀你的 token、字體與現有 icon，定出風格表，把少量樣本放進你的 UI 給你確認，再畫出整套 SVG，並產出 React、Vue、Svelte、React Native 或 SVG（另附 sprite、CSS 與檢視目錄）。不會複製現有 icon 套件的路徑。只需 Python 3.8+ 標準函式庫。 |
 
 <a id="task-meta"></a>
