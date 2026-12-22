@@ -4,7 +4,7 @@
 
 **給 AI agent 的動態、動畫與 UI 設計 skill 精選索引**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-71-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--23-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-69-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--23-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [English](README.md)
 
@@ -32,7 +32,7 @@
 ## 我想要…
 
 - **動態圖像** — [網頁動畫（Motion／GSAP／捲動）](#task-motion-web-animation) (11) · [向量／Lottie 動畫](#task-motion-vector-lottie) (4)
-- **UI 設計** — [手機／React Native 動態](#task-ui-mobile-motion) (1) · [Shader／生成式視覺](#task-ui-shaders) (5) · [設計系統與元件庫](#task-ui-design-system) (19) · [設計 Token](#task-ui-tokens) (4) · [設計轉程式／Figma 交付](#task-ui-figma-handoff) (3) · [原型與設計審查](#task-ui-prototyping) (3)
+- **UI 設計** — [手機／React Native 動態](#task-ui-mobile-motion) (1) · [Shader／生成式視覺](#task-ui-shaders) (5) · [設計系統與元件庫](#task-ui-design-system) (18) · [設計 Token](#task-ui-tokens) (4) · [設計轉程式／Figma 交付](#task-ui-figma-handoff) (3) · [原型與設計審查](#task-ui-prototyping) (2)
 - **3D** — [網頁 3D](#task-3d-web) (3)
 - **設計與質感** — [設計判斷／去 AI 味](#task-design-anti-slop) (10) · [動態原則與品味](#task-design-motion-principles) (4) · [Icon 圖庫與 Icon 設計](#task-design-icons) (2)
 - **其他清單** — [其他精選清單](#task-meta-collection) (14)
@@ -114,7 +114,6 @@
 | [Shadcnblocks](https://github.com/masonjames/Shadcnblocks-Skill) 🎯 | skill | 38 | 🟢 | 🤖🧩 | 2,500+ shadcn/ui 區塊的選用、安裝與組合 |
 | [shadcn-claude-skill](https://github.com/capraidev/shadcn-claude-skill) 🎯 | skill | 4 | 🟢 | 🤖 | 用 shadcn/ui＋Radix 做無障礙 Next.js 介面 |
 | [Swiss Design System](https://swiss.ziki.boo/) ⚖️ | skill | — | ⚪ | 🤖 | 瑞士設計原則：無襯線字、嚴謹網格、克制配色（Tailwind） |
-| [Aceternity UI](https://ui.aceternity.com) ⚖️ | 函式庫 | — | 🟠¹ | 📚 | 100+ 個免費、複製即用的 React／Next.js 動態元件，以 Tailwind CSS 與 Motion 打造，可用 shadcn CLI 安裝。非開源，進階區塊與範本要付費 |
 
 <a id="task-ui-tokens"></a>
 #### 設計 Token
@@ -142,7 +141,6 @@
 |---|---|--:|:-:|:-:|---|
 | [Huashu Design 花叔設計](https://github.com/alchaincyf/huashu-design) 🎯 | skill | 31.2k | 🟢 | 🤖 | HTML 原生 skill：原型、簡報、動畫、設計審查 |
 | [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | 給寫程式 agent 的 14 個 skill 合集：從網站抽出品味、把軟體拍成產品影片或照片、裝置外框、畫布比較、設計 token、介面清理、無障礙與動畫卡頓修復。用 `npx skills add ibelick/skills` 安裝。 |
-| [Skillry Skills](https://github.com/yihui-dev/skillry-skills) ⚖️ | skill | 9 | 🟢 | 🤖🔌🧩 | Skillry 官方的 87 個免費 skill（MIT）：10 套完整網站範本，另有簡報、品牌 OG 圖與 54 個動態影片場景 |
 
 <a id="task-3d"></a>
 ### 3D

@@ -4662,7 +4662,7 @@
       "from": null,
       "to": "listed",
       "by": "@romanticamaj",
-      "reason": "Gary forwarded a post listing 7 website-building tools and asked to add them"
+      "reason": "Gary forwarded a post listing website-building tools and approved adding it"
      }
     ]
    },
@@ -4750,7 +4750,7 @@
       "from": null,
       "to": "listed",
       "by": "@romanticamaj",
-      "reason": "Gary forwarded a post listing 7 website-building tools and asked to add them"
+      "reason": "Gary forwarded a post listing website-building tools and approved adding it"
      }
     ]
    },
@@ -4842,7 +4842,7 @@
       "from": null,
       "to": "listed",
       "by": "@romanticamaj",
-      "reason": "Gary forwarded a post listing 7 website-building tools and asked to add them"
+      "reason": "Gary forwarded a post listing website-building tools and approved adding it"
      }
     ]
    },
@@ -4935,7 +4935,7 @@
       "from": null,
       "to": "listed",
       "by": "@romanticamaj",
-      "reason": "Gary forwarded a post listing 7 website-building tools and asked to add them"
+      "reason": "Gary forwarded a post listing website-building tools and approved adding it"
      }
     ]
    },
@@ -5036,7 +5036,7 @@
       "from": null,
       "to": "listed",
       "by": "@romanticamaj",
-      "reason": "Gary forwarded a post listing 7 website-building tools and asked to add them"
+      "reason": "Gary forwarded a post listing website-building tools and approved adding it"
      }
     ]
    },
@@ -5070,177 +5070,6 @@
    "health": "active",
    "agent_score": 3,
    "url": "https://github.com/imskyleen/animate-ui"
-  },
-  {
-   "id": "skillry-skills",
-   "name": "Skillry Skills",
-   "kind": "agent-skill",
-   "source": {
-    "repo": "https://github.com/yihui-dev/skillry-skills",
-    "homepage": "https://skillry.dev"
-   },
-   "summary": {
-    "en": "Skillry's 87 free MIT skills: 10 complete website templates, slide decks, brand OG images and 54 motion-video scenes",
-    "zh-TW": "Skillry 官方的 87 個免費 skill（MIT）：10 套完整網站範本，另有簡報、品牌 OG 圖與 54 個動態影片場景"
-   },
-   "tasks": [
-    "ui.prototyping"
-   ],
-   "interfaces": [
-    "agent-skill",
-    "mcp"
-   ],
-   "runs_in": [
-    "claude-code",
-    "codex",
-    "cursor"
-   ],
-   "license": {
-    "spdx": "MIT",
-    "name": "MIT",
-    "class": "permissive",
-    "commercial_use": "yes",
-    "note": "MIT covers the 87 skills in this repo; the rest of the skillry.dev catalogue is paid."
-   },
-   "agent": {
-    "skills": true,
-    "mcp": true,
-    "plugin_manifests": [
-     "claude",
-     "cursor"
-    ]
-   },
-   "install": "npx skills add yihui-dev/skillry-skills",
-   "usage": [
-    {
-     "interface": "mcp",
-     "cmd": "claude mcp add skillry -- npx --yes skillry-cli@latest mcp"
-    }
-   ],
-   "github": {
-    "stars": 9,
-    "last_push": "2026-12-19",
-    "created_at": "2026-11-28",
-    "latest_release": null,
-    "archived": false,
-    "language": "JavaScript",
-    "license_detected": "MIT",
-    "description": "87 free curated creative Agent Skills by Skillry — 24 CreatorMotion B-roll effects, 30 LaunchMotion product scenes, editable PPT decks, websites, brand OG images & videos."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-23",
-    "history": [
-     {
-      "date": "2026-12-23",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Gary forwarded a post listing 7 website-building tools and asked to add them"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/yihui-dev/skillry-skills",
-      "author": "@romanticamaj",
-      "date": "2026-12-23",
-      "evidence": "Gary forwarded a \"7 tools for building websites with Codex\" post and asked to list it; facts checked on the project's own site and repo."
-     }
-    ],
-    "verified_on": "2026-12-23",
-    "editorial": {
-     "verdict": "borderline",
-     "note": "Free starter pack for a paid catalogue; the website skills need no key."
-    }
-   },
-   "notes": {
-    "en": "23 of the 87 skills (images, decks, videos) use a pay-per-use Skillry API key; the website templates do not.",
-    "zh-TW": "87 個裡有 23 個（圖片、簡報、影片）會用到 Skillry 按量計費的 API key；網站範本不用。"
-   },
-   "home_domain": "motion",
-   "domains": [
-    "motion"
-   ],
-   "health": "active",
-   "agent_score": 3,
-   "url": "https://github.com/yihui-dev/skillry-skills"
-  },
-  {
-   "id": "aceternity-ui",
-   "name": "Aceternity UI",
-   "kind": "library",
-   "source": {
-    "homepage": "https://ui.aceternity.com"
-   },
-   "summary": {
-    "en": "100+ free copy-paste animated components for React and Next.js, built with Tailwind CSS and Motion; installs with the shadcn CLI. Not open source, and blocks and templates are paid",
-    "zh-TW": "100+ 個免費、複製即用的 React／Next.js 動態元件，以 Tailwind CSS 與 Motion 打造，可用 shadcn CLI 安裝。非開源，進階區塊與範本要付費"
-   },
-   "tasks": [
-    "ui.design-system"
-   ],
-   "interfaces": [
-    "library"
-   ],
-   "runs_in": [
-    "browser"
-   ],
-   "license": {
-    "spdx": null,
-    "name": "Aceternity UI licence",
-    "class": "proprietary-free",
-    "commercial_use": "conditional",
-    "note": "Unlimited end products for yourself or clients; no redistributing the items or selling them on a marketplace. Terms at https://ui.aceternity.com/licence"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "install": "npx shadcn@latest add @aceternity/3d-marquee",
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-23",
-    "history": [
-     {
-      "date": "2026-12-23",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Gary forwarded a post listing 7 website-building tools and asked to add them"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://ui.aceternity.com",
-      "author": "@romanticamaj",
-      "date": "2026-12-23",
-      "evidence": "Gary forwarded a \"7 tools for building websites with Codex\" post and asked to list it; facts checked on the project's own site."
-     }
-    ],
-    "verified_on": "2026-12-23",
-    "editorial": {
-     "verdict": "borderline",
-     "bars": [
-      "live-data"
-     ],
-     "note": "Not open source; listed because its registry works with the shadcn MCP server."
-    }
-   },
-   "notes": {
-    "en": "Website only; no maintained public source repo found. Agents reach it through the shadcn MCP server after adding the @aceternity registry.",
-    "zh-TW": "只有網站，沒找到仍在維護的公開原始碼 repo。在 components.json 加上 @aceternity registry 後，agent 可透過 shadcn MCP server 使用。"
-   },
-   "home_domain": "motion",
-   "domains": [
-    "motion"
-   ],
-   "health": "n/a",
-   "agent_score": 1,
-   "url": "https://ui.aceternity.com"
   },
   {
    "id": "awesome-python-scientific-audio",

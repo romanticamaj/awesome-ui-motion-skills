@@ -4,7 +4,7 @@
 
 **The deep, opinionated index of agent skills for motion, animation and UI design.**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-71-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--23-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-69-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--23-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [繁體中文](README.zh-TW.md)
 
@@ -32,7 +32,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 ## I want to…
 
 - **Motion graphics** — [Web animation — Motion / GSAP / scroll](#task-motion-web-animation) (11) · [Vector / Lottie animation](#task-motion-vector-lottie) (4)
-- **UI design** — [Mobile / React Native motion](#task-ui-mobile-motion) (1) · [Shaders / generative visuals](#task-ui-shaders) (5) · [Design systems & component libraries](#task-ui-design-system) (19) · [Design tokens](#task-ui-tokens) (4) · [Design → code / Figma handoff](#task-ui-figma-handoff) (3) · [Prototyping / design reviews](#task-ui-prototyping) (3)
+- **UI design** — [Mobile / React Native motion](#task-ui-mobile-motion) (1) · [Shaders / generative visuals](#task-ui-shaders) (5) · [Design systems & component libraries](#task-ui-design-system) (18) · [Design tokens](#task-ui-tokens) (4) · [Design → code / Figma handoff](#task-ui-figma-handoff) (3) · [Prototyping / design reviews](#task-ui-prototyping) (2)
 - **3D** — [Web 3D (browser)](#task-3d-web) (3)
 - **Design & taste** — [Design judgment / anti-"AI look"](#task-design-anti-slop) (10) · [Motion principles / taste](#task-design-motion-principles) (4) · [Icon libraries & icon design](#task-design-icons) (2)
 - **Meta** — [Other curated lists](#task-meta-collection) (14)
@@ -114,7 +114,6 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [Shadcnblocks](https://github.com/masonjames/Shadcnblocks-Skill) 🎯 | skill | 38 | 🟢 | 🤖🧩 | Expert knowledge of 2,500+ shadcn/ui blocks — select, install, compose sections |
 | [shadcn-claude-skill](https://github.com/capraidev/shadcn-claude-skill) 🎯 | skill | 4 | 🟢 | 🤖 | Accessible Next.js UIs with shadcn/ui + Radix primitives |
 | [Swiss Design System](https://swiss.ziki.boo/) ⚖️ | skill | — | ⚪ | 🤖 | Swiss principles — grotesque type, disciplined grids, restrained color, Tailwind |
-| [Aceternity UI](https://ui.aceternity.com) ⚖️ | library | — | 🟠¹ | 📚 | 100+ free copy-paste animated components for React and Next.js, built with Tailwind CSS and Motion; installs with the shadcn CLI. Not open source, and blocks and templates are paid |
 
 <a id="task-ui-tokens"></a>
 #### Design tokens
@@ -142,7 +141,6 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 |---|---|--:|:-:|:-:|---|
 | [Huashu Design 花叔設計](https://github.com/alchaincyf/huashu-design) 🎯 | skill | 31.2k | 🟢 | 🤖 | HTML-native skill — prototypes, slides, animations, design reviews |
 | [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | A 14-skill pack for coding agents: extract a site's taste, film and photograph software, device frames, canvases, design tokens, UI clean-up, accessibility, and animation-jank fixes. Install with `npx skills add ibelick/skills`. |
-| [Skillry Skills](https://github.com/yihui-dev/skillry-skills) ⚖️ | skill | 9 | 🟢 | 🤖🔌🧩 | Skillry's 87 free MIT skills: 10 complete website templates, slide decks, brand OG images and 54 motion-video scenes |
 
 <a id="task-3d"></a>
 ### 3D
