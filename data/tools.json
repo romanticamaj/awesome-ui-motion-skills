@@ -1,7 +1,7 @@
 {
  "schema": "awesome-hub/tool@v3",
  "domain": "motion",
- "generated": "2026-12-07",
+ "generated": "2026-12-23",
  "tools": [
   {
    "id": "hallmark",
@@ -4605,6 +4605,471 @@
    "health": "active",
    "agent_score": 3,
    "url": "https://github.com/JDhruv14/line-art-animation"
+  },
+  {
+   "id": "react-bits",
+   "name": "React Bits",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/DavidHDev/react-bits",
+    "homepage": "https://reactbits.dev"
+   },
+   "summary": {
+    "en": "220+ free animated React components — text effects, cursor and hover interactions, shader and particle backgrounds — each in JS/TS and CSS/Tailwind, installed with the shadcn CLI",
+    "zh-TW": "220+ 個免費 React 動態元件：文字特效、游標與 hover 互動、shader／粒子背景；每個都有 JS／TS、CSS／Tailwind 版本，用 shadcn CLI 安裝"
+   },
+   "tasks": [
+    "ui.design-system",
+    "ui.shaders"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "runs_in": [
+    "browser"
+   ],
+   "license": {
+    "spdx": null,
+    "name": "MIT + Commons Clause",
+    "class": "source-available",
+    "commercial_use": "conditional",
+    "note": "Free in any app, website or product, commercial included; you may not sell, sublicense or redistribute the components themselves."
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false,
+    "agent_docs": [
+     "llms.txt"
+    ]
+   },
+   "install": "npx shadcn@latest add @react-bits/SplitText-TS-TW",
+   "github": {
+    "stars": 54837,
+    "last_push": "2026-12-22",
+    "created_at": "2024-08-06",
+    "latest_release": null,
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": null,
+    "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-23",
+    "history": [
+     {
+      "date": "2026-12-23",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Gary forwarded a post listing website-building tools and approved adding it"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/DavidHDev/react-bits",
+      "author": "@romanticamaj",
+      "date": "2026-12-23",
+      "evidence": "Gary forwarded a \"7 tools for building websites with Codex\" post and asked to list it; facts checked on the project's own site and repo."
+     }
+    ],
+    "verified_on": "2026-12-23",
+    "editorial": {
+     "verdict": "differentiated",
+     "bars": [
+      "live-data"
+     ],
+     "note": "Component registry that agents can search and install through the shadcn MCP server."
+    }
+   },
+   "notes": {
+    "en": "No MCP server of its own: add the @react-bits registry to components.json and use the shadcn MCP server. React Bits Pro is a separate paid product.",
+    "zh-TW": "本身沒有 MCP server：在 components.json 加上 @react-bits registry，再用 shadcn MCP server。React Bits Pro 是另外的付費產品。"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/DavidHDev/react-bits"
+  },
+  {
+   "id": "cult-ui",
+   "name": "Cult UI",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/nolly-studio/cult-ui",
+    "homepage": "https://www.cult-ui.com"
+   },
+   "summary": {
+    "en": "150+ free animated shadcn/ui components — cards, device mockups, illustrations, textured buttons — built with Tailwind CSS and Motion; the CLI copies the source into your project",
+    "zh-TW": "150+ 個免費的 shadcn/ui 動態元件：卡片、裝置外框、插圖、質感按鈕等，以 Tailwind CSS 與 Motion 打造；CLI 會把原始碼複製進你的專案"
+   },
+   "tasks": [
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "runs_in": [
+    "browser"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false,
+    "agent_docs": [
+     "llms.txt"
+    ]
+   },
+   "install": "npx shadcn@latest add @cult-ui/shift-card",
+   "github": {
+    "stars": 8179,
+    "last_push": "2026-10-29",
+    "created_at": "2024-05-28",
+    "latest_release": null,
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "MIT",
+    "description": "Animated components for design engineers. 150+ free shadcn/ui components, built with Tailwind CSS and Motion. MIT licensed."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-23",
+    "history": [
+     {
+      "date": "2026-12-23",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Gary forwarded a post listing website-building tools and approved adding it"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/nolly-studio/cult-ui",
+      "author": "@romanticamaj",
+      "date": "2026-12-23",
+      "evidence": "Gary forwarded a \"7 tools for building websites with Codex\" post and asked to list it; facts checked on the project's own site and repo."
+     }
+    ],
+    "verified_on": "2026-12-23",
+    "editorial": {
+     "verdict": "differentiated",
+     "bars": [
+      "live-data"
+     ],
+     "note": "Component registry with an official guide for the shadcn MCP server."
+    }
+   },
+   "notes": {
+    "en": "No MCP server of its own: agents search and install it through the shadcn MCP server. Cult Pro is a separate paid product.",
+    "zh-TW": "本身沒有 MCP server：agent 透過 shadcn MCP server 搜尋與安裝。Cult Pro 是另外的付費產品。"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/nolly-studio/cult-ui"
+  },
+  {
+   "id": "motion-primitives",
+   "name": "Motion-Primitives",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/ibelick/motion-primitives",
+    "homepage": "https://motion-primitives.com"
+   },
+   "summary": {
+    "en": "30+ copy-paste motion components for micro-interactions — text effects, morphing dialogs and popovers, dock, magnetic and spotlight effects — built with Motion and Tailwind CSS",
+    "zh-TW": "30+ 個做微互動的動態元件：文字特效、變形對話框與彈出層、Dock、磁吸與聚光效果，以 Motion 與 Tailwind CSS 打造，複製即用"
+   },
+   "tasks": [
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "library",
+    "cli"
+   ],
+   "runs_in": [
+    "browser"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "install": "npx motion-primitives add text-morph",
+   "usage": [
+    {
+     "interface": "cli",
+     "cmd": "npx motion-primitives list"
+    }
+   ],
+   "github": {
+    "stars": 7304,
+    "last_push": "2026-09-28",
+    "created_at": "2024-07-03",
+    "latest_release": null,
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "MIT",
+    "description": "UI kit to make beautiful, animated interfaces, faster. Customizable. Open Source."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-23",
+    "history": [
+     {
+      "date": "2026-12-23",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Gary forwarded a post listing website-building tools and approved adding it"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/ibelick/motion-primitives",
+      "author": "@romanticamaj",
+      "date": "2026-12-23",
+      "evidence": "Gary forwarded a \"7 tools for building websites with Codex\" post and asked to list it; facts checked on the project's own site and repo."
+     }
+    ],
+    "verified_on": "2026-12-23",
+    "editorial": {
+     "verdict": "borderline",
+     "note": "Solid micro-interaction set, but no agent skill or MCP guide."
+    }
+   },
+   "notes": {
+    "en": "README marks the project as beta. Same author as ibelick/skills.",
+    "zh-TW": "README 標示仍是 beta。與 ibelick/skills 是同一位作者。"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/ibelick/motion-primitives"
+  },
+  {
+   "id": "libraries-dev",
+   "name": "Libraries.dev",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/Jakubantalik/Libraries.dev",
+    "homepage": "https://libraries.dev"
+   },
+   "summary": {
+    "en": "Nine drop-in UI effect libraries — liquid metal, gooey/jelly morphs, border beam, thinking orbs, voice glow, pixel-mosaic image loader — for React (one is SwiftUI only), with an official agent skill",
+    "zh-TW": "九個即插即用的 UI 特效套件：液態金屬、果凍融合變形、邊框光束、思考光球、聲控光暈、像素馬賽克圖片載入等，主要給 React（其中一個只有 SwiftUI），附官方 agent skill"
+   },
+   "tasks": [
+    "ui.shaders",
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill",
+    "library"
+   ],
+   "runs_in": [
+    "browser"
+   ],
+   "license": {
+    "spdx": null,
+    "name": "MIT (libraries) + Libraries.dev Model License (models)",
+    "class": "mixed",
+    "commercial_use": "conditional",
+    "note": "The effect libraries are MIT, commercial use included. The on-device models and their kits use a separate licence: shipping them in a commercial app needs a paid plan."
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "agent_docs": [
+     "llms.txt"
+    ]
+   },
+   "install": "npx skills add Jakubantalik/Libraries.dev",
+   "usage": [
+    {
+     "interface": "library",
+     "cmd": "npm install metal-fx"
+    }
+   ],
+   "github": {
+    "stars": 5588,
+    "last_push": "2026-12-21",
+    "created_at": "2026-04-12",
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "MIT",
+    "description": "Libraries and models for next-gen UI"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-23",
+    "history": [
+     {
+      "date": "2026-12-23",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Gary forwarded a post listing website-building tools and approved adding it"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/Jakubantalik/Libraries.dev",
+      "author": "@romanticamaj",
+      "date": "2026-12-23",
+      "evidence": "Gary forwarded a \"7 tools for building websites with Codex\" post and asked to list it; facts checked on the project's own site and repo."
+     }
+    ],
+    "verified_on": "2026-12-23",
+    "editorial": {
+     "verdict": "official",
+     "bars": [
+      "official"
+     ],
+     "note": "Skill shipped by the library author."
+    }
+   },
+   "notes": {
+    "en": "By Jakub Antalik, who also makes Transitions.dev. The Studio and Pro presets are paid.",
+    "zh-TW": "作者 Jakub Antalik 也做了 Transitions.dev。Studio 與 Pro 預設集要付費。"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/Jakubantalik/Libraries.dev"
+  },
+  {
+   "id": "animate-ui",
+   "name": "Animate UI",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/imskyleen/animate-ui",
+    "homepage": "https://animate-ui.com"
+   },
+   "summary": {
+    "en": "Animated drop-in primitives for Radix UI, Base UI and React Aria (Vue: reka-ui), built with Motion; one CLI command animates your installed shadcn/ui components, and the official skill covers the rest",
+    "zh-TW": "可直接替換 Radix UI、Base UI、React Aria（Vue 為 reka-ui）的動態版元件，以 Motion 打造；一行 CLI 就能讓已安裝的 shadcn/ui 元件動起來，並附官方 agent skill"
+   },
+   "tasks": [
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill",
+    "cli",
+    "library"
+   ],
+   "runs_in": [
+    "browser"
+   ],
+   "license": {
+    "spdx": null,
+    "name": "MIT + Commons Clause",
+    "class": "source-available",
+    "commercial_use": "conditional",
+    "note": "Free in any app, website or product, commercial included; you may not sell or redistribute the components themselves."
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude",
+     "codex"
+    ],
+    "agent_docs": [
+     "AGENTS.md",
+     "llms.txt"
+    ]
+   },
+   "install": "npx skills add imskyleen/animate-ui",
+   "usage": [
+    {
+     "interface": "cli",
+     "cmd": "npx @animate-ui/cli@latest animate all"
+    }
+   ],
+   "github": {
+    "stars": 5493,
+    "last_push": "2026-12-21",
+    "created_at": "2025-03-26",
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": null,
+    "description": "Fully animated, open-source component distribution built with React, TypeScript, Tailwind CSS, Motion, and Shadcn CLI. Browse a list of components you can install, modify, and use in your projects."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-23",
+    "history": [
+     {
+      "date": "2026-12-23",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Gary forwarded a post listing website-building tools and approved adding it"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/imskyleen/animate-ui",
+      "author": "@romanticamaj",
+      "date": "2026-12-23",
+      "evidence": "Gary forwarded a \"7 tools for building websites with Codex\" post and asked to list it; facts checked on the project's own site and repo."
+     }
+    ],
+    "verified_on": "2026-12-23",
+    "editorial": {
+     "verdict": "official",
+     "bars": [
+      "official",
+      "enforcement"
+     ],
+     "note": "Skill and plugin shipped by the library author, with motion tokens and a motion review."
+    }
+   },
+   "notes": {
+    "en": "The forwarded post gave no link; this is the project at animate-ui.com.",
+    "zh-TW": "轉貼的貼文沒附連結；這是 animate-ui.com 的官方專案。"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/imskyleen/animate-ui"
   },
   {
    "id": "awesome-python-scientific-audio",
