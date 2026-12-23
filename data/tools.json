@@ -1,7 +1,7 @@
 {
  "schema": "awesome-hub/tool@v3",
  "domain": "motion",
- "generated": "2026-12-23",
+ "generated": "2026-12-07",
  "tools": [
   {
    "id": "hallmark",
@@ -5070,6 +5070,184 @@
    "health": "active",
    "agent_score": 3,
    "url": "https://github.com/imskyleen/animate-ui"
+  },
+  {
+   "id": "aceternity-ui",
+   "name": "Aceternity UI",
+   "kind": "library",
+   "source": {
+    "homepage": "https://ui.aceternity.com"
+   },
+   "summary": {
+    "en": "200+ animated React, Next.js, Tailwind CSS and Motion components, blocks and landing page templates (119+ free copy-paste components) with shadcn CLI and MCP support for Claude Code, Codex and Cursor",
+    "zh-TW": "200+ 個 React、Next.js、Tailwind CSS 與 Motion 動畫元件、區塊與落地頁模板（119+ 免費複製貼上元件），支援 shadcn CLI 與 Claude Code／Codex／Cursor MCP 安裝"
+   },
+   "tasks": [
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "library",
+    "mcp",
+    "web-app"
+   ],
+   "runs_in": [
+    "browser"
+   ],
+   "license": {
+    "spdx": null,
+    "name": "Aceternity License (Freemium)",
+    "class": "proprietary-free",
+    "commercial_use": "conditional",
+    "note": "119+ free copy-paste components usable in unlimited personal and commercial end products; reselling or redistributing components as a competing library is prohibited (ui.aceternity.com/licence). Paid All-Access one-time tier ($169 1-yr / $199 lifetime / $1,590 team) unlocks 185+ blocks and 17 templates."
+   },
+   "agent": {
+    "skills": false,
+    "mcp": true,
+    "agent_docs": [
+     "llms.txt"
+    ]
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-23",
+    "history": [
+     {
+      "date": "2026-12-23",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Gary t28u: forwarded 7 website-building tools for awesome-ui-motion-skills"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://ui.aceternity.com",
+      "author": "@romanticamaj",
+      "date": "2026-12-23",
+      "evidence": "Gary t28u requested adding Aceternity UI; verified live site, brand-facts, llms-full.txt, and licence terms on 2026-12-23."
+     }
+    ],
+    "verified_on": "2026-12-23",
+    "editorial": {
+     "verdict": "official",
+     "bars": [
+      "official"
+     ],
+     "note": "Commercial freemium React/Tailwind/Motion component registry by Manu Arora (no public GitHub repo for the component library); provides official MCP registry and llms-full.txt."
+    }
+   },
+   "notes": {
+    "en": "By Manu Arora (Aceternity Labs LLC). No public GitHub repo for the component library; 119+ components are free and copy-paste, while Pro blocks/templates are a one-time paid All-Access plan.",
+    "zh-TW": "由 Manu Arora（Aceternity Labs LLC）打造。元件庫未公開於 GitHub；119+ 個元件免費複製貼上，進階區塊與模板採一次性買斷 All-Access 方案。"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "n/a",
+   "agent_score": 3,
+   "url": "https://ui.aceternity.com"
+  },
+  {
+   "id": "skillry",
+   "name": "Skillry",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/yihui-dev/skillry-skills",
+    "homepage": "https://skillry.dev"
+   },
+   "summary": {
+    "en": "Curated Agent Skills marketplace and open-source starter pack (87 free creative skills on GitHub, 900+ full catalog on skillry.dev) for building websites, motion graphics, decks and images in Claude Code, Codex and Cursor via MCP or CLI",
+    "zh-TW": "精選 Agent Skills 技能庫與開源精選包（GitHub 提供 87 個免費創意 skill，官網完整目錄超過 900 個），透過 MCP 或 CLI 讓 Claude Code、Codex、Cursor 直接產出網站、動態影像、簡報與圖片"
+   },
+   "tasks": [
+    "ui.design-system",
+    "meta.collection"
+   ],
+   "interfaces": [
+    "agent-skill",
+    "mcp",
+    "cli",
+    "web-app"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT (87 free skills & MCP) + Commercial subscription (full catalog)",
+    "class": "mixed",
+    "commercial_use": "conditional",
+    "note": "Open-source repos yihui-dev/skillry-skills (87 free skills) and yihui-dev/skillry-mcp are MIT-licensed; full 900+ skill catalog on skillry.dev is commercial (Pro subscription / Business license)."
+   },
+   "agent": {
+    "skills": true,
+    "mcp": true,
+    "plugin_manifests": [
+     "claude",
+     "codex"
+    ]
+   },
+   "github": {
+    "stars": 10,
+    "last_push": "2026-12-19",
+    "created_at": "2026-11-28",
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "87 free curated creative Agent Skills by Skillry — 24 CreatorMotion B-roll effects, 30 LaunchMotion product scenes, editable PPT decks, websites, brand OG images & videos."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-23",
+    "history": [
+     {
+      "date": "2026-12-23",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Gary t28u: forwarded 7 website-building tools for awesome-ui-motion-skills"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://skillry.dev",
+      "author": "@romanticamaj",
+      "date": "2026-12-23",
+      "evidence": "Gary t28u requested adding Skillry; verified live site skillry.dev and official GitHub repos yihui-dev/skillry-skills & yihui-dev/skillry-mcp on 2026-12-23."
+     }
+    ],
+    "verified_on": "2026-12-23",
+    "editorial": {
+     "verdict": "official",
+     "bars": [
+      "official"
+     ],
+     "note": "Official open-source skill collection and MCP server (yihui-dev/skillry-mcp) accompanying the commercial skillry.dev catalog."
+    }
+   },
+   "notes": {
+    "en": "Freemium catalog (144+ Web & HTML skills, 571+ Video skills, etc.). Free tier and 87 open-source skills on GitHub require no card; full 900+ catalog is paid. Companion MCP repo: github.com/yihui-dev/skillry-mcp.",
+    "zh-TW": "免費增值型技能庫（含 144+ 網頁與 HTML 技能、571+ 影片技能等）。GitHub 上 87 個免費 skill 與官網免費區免綁卡，900+ 完整目錄需付費訂閱。官方 MCP 倉庫：github.com/yihui-dev/skillry-mcp。"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video",
+    "music",
+    "voice",
+    "agents",
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/yihui-dev/skillry-skills"
   },
   {
    "id": "awesome-python-scientific-audio",

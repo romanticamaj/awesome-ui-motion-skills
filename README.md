@@ -4,7 +4,7 @@
 
 **The deep, opinionated index of agent skills for motion, animation and UI design.**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-69-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--23-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-71-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [繁體中文](README.zh-TW.md)
 
@@ -32,10 +32,10 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 ## I want to…
 
 - **Motion graphics** — [Web animation — Motion / GSAP / scroll](#task-motion-web-animation) (11) · [Vector / Lottie animation](#task-motion-vector-lottie) (4)
-- **UI design** — [Mobile / React Native motion](#task-ui-mobile-motion) (1) · [Shaders / generative visuals](#task-ui-shaders) (5) · [Design systems & component libraries](#task-ui-design-system) (18) · [Design tokens](#task-ui-tokens) (4) · [Design → code / Figma handoff](#task-ui-figma-handoff) (3) · [Prototyping / design reviews](#task-ui-prototyping) (2)
+- **UI design** — [Mobile / React Native motion](#task-ui-mobile-motion) (1) · [Shaders / generative visuals](#task-ui-shaders) (5) · [Design systems & component libraries](#task-ui-design-system) (20) · [Design tokens](#task-ui-tokens) (4) · [Design → code / Figma handoff](#task-ui-figma-handoff) (3) · [Prototyping / design reviews](#task-ui-prototyping) (2)
 - **3D** — [Web 3D (browser)](#task-3d-web) (3)
 - **Design & taste** — [Design judgment / anti-"AI look"](#task-design-anti-slop) (10) · [Motion principles / taste](#task-design-motion-principles) (4) · [Icon libraries & icon design](#task-design-icons) (2)
-- **Meta** — [Other curated lists](#task-meta-collection) (14)
+- **Meta** — [Other curated lists](#task-meta-collection) (15)
 
 <a id="by-task"></a>
 ## Tools by task
@@ -112,8 +112,10 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [Tailwind v4 + shadcn](https://github.com/secondsky/claude-skills) 🎯 | skill | 257 | 🟢 | 🤖🧩 | Production-tested Tailwind v4 + shadcn/ui setup, dark mode, CSS-var debugging |
 | [design-system-ops](https://github.com/murphytrueman/design-system-ops) 🎯 | skill | 226 | 🟢 | 🤖🧩 | The ops work that keeps a design system alive |
 | [Shadcnblocks](https://github.com/masonjames/Shadcnblocks-Skill) 🎯 | skill | 38 | 🟢 | 🤖🧩 | Expert knowledge of 2,500+ shadcn/ui blocks — select, install, compose sections |
+| [Skillry](https://github.com/yihui-dev/skillry-skills) 🏛 | skill | 10 | 🟠¹ | 🤖🔌⌨️🧩 | Curated Agent Skills marketplace and open-source starter pack (87 free creative skills on GitHub, 900+ full catalog on skillry.dev) for building websites, motion graphics, decks and images in Claude Code, Codex and Cursor via MCP or CLI |
 | [shadcn-claude-skill](https://github.com/capraidev/shadcn-claude-skill) 🎯 | skill | 4 | 🟢 | 🤖 | Accessible Next.js UIs with shadcn/ui + Radix primitives |
 | [Swiss Design System](https://swiss.ziki.boo/) ⚖️ | skill | — | ⚪ | 🤖 | Swiss principles — grotesque type, disciplined grids, restrained color, Tailwind |
+| [Aceternity UI](https://ui.aceternity.com) 🏛 | library | — | 🟠¹ | 🔌📚 | 200+ animated React, Next.js, Tailwind CSS and Motion components, blocks and landing page templates (119+ free copy-paste components) with shadcn CLI and MCP support for Claude Code, Codex and Cursor |
 
 <a id="task-ui-tokens"></a>
 #### Design tokens
@@ -213,6 +215,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [awesome-ai-tools-for-ui](https://github.com/maxbogo/awesome-ai-tools-for-ui) | list | 1.1k | ⚪ | — | Broad AI-for-UI list (design subsection) |
 | [awesome-ai-voice](https://github.com/wildminder/awesome-ai-voice) | list | 572 | 🟢 | — | List of open-source TTS, voice cloning, and music generation models |
 | [Awesome-Blender-Seedance-Workflow-Usecases](https://github.com/Evolink-AI/Awesome-Blender-Seedance-Workflow-Usecases) | list | 360 | ⚪ | 🔌 | Curated Blender + Seedance workflows for AI filmmaking: previs, camera control, Blender MCP, reference video, and agent-guided use cases. |
+| [Skillry](https://github.com/yihui-dev/skillry-skills) 🏛 | skill | 10 | 🟠¹ | 🤖🔌⌨️🧩 | Curated Agent Skills marketplace and open-source starter pack (87 free creative skills on GitHub, 900+ full catalog on skillry.dev) for building websites, motion graphics, decks and images in Claude Code, Codex and Cursor via MCP or CLI |
 
 <a id="watch"></a>
 ## Watch & deprecated
@@ -250,4 +253,4 @@ New tool? Open a [**New tool** issue](https://github.com/romanticamaj/awesome-hu
 
 List data and text: [CC0-1.0](LICENSE). Each listed project has its own license — check before use.
 
-<sub>Generated by `scripts/generate.py` from `data/` on 2026-12-23. Do not edit by hand.</sub>
+<sub>Generated by `scripts/generate.py` from `data/` on 2026-12-07. Do not edit by hand.</sub>
