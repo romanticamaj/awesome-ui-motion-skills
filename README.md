@@ -4,7 +4,7 @@
 
 **The deep, opinionated index of agent skills for motion, animation and UI design.**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-71-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-89-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [繁體中文](README.zh-TW.md)
 
@@ -32,9 +32,9 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 ## I want to…
 
 - **Motion graphics** — [Web animation — Motion / GSAP / scroll](#task-motion-web-animation) (11) · [Vector / Lottie animation](#task-motion-vector-lottie) (4)
-- **UI design** — [Mobile / React Native motion](#task-ui-mobile-motion) (1) · [Shaders / generative visuals](#task-ui-shaders) (5) · [Design systems & component libraries](#task-ui-design-system) (20) · [Design tokens](#task-ui-tokens) (4) · [Design → code / Figma handoff](#task-ui-figma-handoff) (3) · [Prototyping / design reviews](#task-ui-prototyping) (2)
+- **UI design** — [Mobile / React Native motion](#task-ui-mobile-motion) (5) · [Shaders / generative visuals](#task-ui-shaders) (5) · [Design systems & component libraries](#task-ui-design-system) (30) · [Design tokens](#task-ui-tokens) (5) · [Design → code / Figma handoff](#task-ui-figma-handoff) (4) · [Prototyping / design reviews](#task-ui-prototyping) (3)
 - **3D** — [Web 3D (browser)](#task-3d-web) (3)
-- **Design & taste** — [Design judgment / anti-"AI look"](#task-design-anti-slop) (10) · [Motion principles / taste](#task-design-motion-principles) (4) · [Icon libraries & icon design](#task-design-icons) (2)
+- **Design & taste** — [Design judgment / anti-"AI look"](#task-design-anti-slop) (19) · [Motion principles / taste](#task-design-motion-principles) (6) · [Icon libraries & icon design](#task-design-icons) (2)
 - **Meta** — [Other curated lists](#task-meta-collection) (15)
 
 <a id="by-task"></a>
@@ -78,7 +78,11 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 
 | Tool | Kind | ⭐ | License | Agent | What it does |
 |---|---|--:|:-:|:-:|---|
+| [Emil Kowalski skills](https://github.com/emilkowalski/skills) | skill | 68.2k | 🟢 | 🤖🧩 | Skills for designers and engineers by Emil Kowalski (Vercel, Linear): emil-design-eng, apple-design, mobile-native, animate, animate-expo, gestures and more |
+| [Expo Skills](https://github.com/expo/skills) | skill | 4.5k | 🟢 | 🤖🧩 | Official Expo agent skills for building, deploying and debugging Expo apps, including expo-native-ui (native-feeling screens, Apple HIG styling) and expo-design-system |
+| [Platform Design Skills](https://github.com/ehmo/platform-design-skills) | skill | 714 | 🟢 | 🤖 | Platform design skill pack: 450+ rules from Apple HIG, Material Design 3 and WCAG 2.2, one skill each for iOS, iPadOS, macOS, watchOS, visionOS, tvOS, Android and Web |
 | [Software Mansion skills](https://github.com/software-mansion-labs/skills) 🏛 | skill | 312 | ⚪ | 🤖🧩 | Official — from the authors of Reanimated & Gesture Handler; RN animation, gestures, layout transitions |
+| [mobile-taste-skill](https://github.com/draftbit/mobile-taste-skill) | skill | 69 | 🟢 | 🤖🧩 | Anti-slop design taste for React Native / Expo apps, by Draftbit: six skills for building screens, navigation planning, design system, design review, and redesigning a screen or the whole app |
 
 <a id="task-ui-shaders"></a>
 #### Shaders / generative visuals
@@ -99,15 +103,25 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⚖️ | skill | 155.9k | 🟢 | 🤖🧩 | Opinionated UI styling / UX rules bundle |
 | [React Bits](https://github.com/DavidHDev/react-bits) 🎯 | library | 54.8k | 🟠¹ | 📚 | 220+ free animated React components — text effects, cursor and hover interactions, shader and particle backgrounds — each in JS/TS and CSS/Tailwind, installed with the shadcn CLI |
 | [stitch-skills](https://github.com/google-labs-code/stitch-skills) | skill | 18.3k | 🟢 | 🤖 | Official Google Stitch library of Agent Skills and plugins (stitch-design, stitch-build, stitch-utilities) designed to work with the Stitch MCP server. |
+| [AI Design Skills (Elaya)](https://github.com/elayadesign/ai-design-skills) | skill | 17.9k | 🟢 | 🤖 | Design skills for AI coding tools: landing-page-design (intake, structure, conversion copy, full visual system) and figma-designer (structured Figma files with variables, styles and components) |
 | [Cult UI](https://github.com/nolly-studio/cult-ui) 🎯 | library | 8.2k | 🟢 | 📚 | 150+ free animated shadcn/ui components — cards, device mockups, illustrations, textured buttons — built with Tailwind CSS and Motion; the CLI copies the source into your project |
 | [Motion-Primitives](https://github.com/ibelick/motion-primitives) ⚖️ | library | 7.3k | 🟢 | ⌨️📚 | 30+ copy-paste motion components for micro-interactions — text effects, morphing dialogs and popovers, dock, magnetic and spotlight effects — built with Motion and Tailwind CSS |
+| [Interface Design](https://github.com/Dammyjay93/interface-design) | skill | 6.3k | 🟢 | 🤖🧩 | Design engineering for dashboards, apps, tools and admin panels (not marketing sites): craft, visual direction, and memory of design decisions across sessions for consistent UI |
 | [Libraries.dev](https://github.com/Jakubantalik/Libraries.dev) 🏛 | library | 5.6k | 🟠¹ | 🤖📚 | Nine drop-in UI effect libraries — liquid metal, gooey/jelly morphs, border beam, thinking orbs, voice glow, pixel-mosaic image loader — for React (one is SwiftUI only), with an official agent skill |
 | [Animate UI](https://github.com/imskyleen/animate-ui) 🏛 | library | 5.5k | 🟠¹ | 🤖⌨️📚🧩 | Animated drop-in primitives for Radix UI, Base UI and React Aria (Vue: reka-ui), built with Motion; one CLI command animates your installed shadcn/ui components, and the official skill covers the rest |
+| [Expo Skills](https://github.com/expo/skills) | skill | 4.5k | 🟢 | 🤖🧩 | Official Expo agent skills for building, deploying and debugging Expo apps, including expo-native-ui (native-feeling screens, Apple HIG styling) and expo-design-system |
 | [ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) 🎯 | skill | 3.3k | 🟢 | 🤖🧩 | DTCG tokens (3-tier) + 42 components + WCAG 2.2 + 138 design systems |
 | [Nothing Design Skill](https://github.com/dominikmartn/nothing-design-skill) ⚖️ | skill | 2.9k | 🟢 | 🤖 | Nothing-inspired monochrome, typographic, industrial UI |
+| [Dashboard Design](https://github.com/abdiraimov-otabek/dashboard-design-skill) | skill | 1.7k | 🟢 | 🤖🧩 | Dashboard UI skill for web and SwiftUI: KPI tiles, charts, date pickers, ranked lists, states and layouts, with a screenshot QA pass; distilled from 127 shipped dashboards |
 | [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | A 14-skill pack for coding agents: extract a site's taste, film and photograph software, device frames, canvases, design tokens, UI clean-up, accessibility, and animation-jank fixes. Install with `npx skills add ibelick/skills`. |
 | [Material Design 3](https://github.com/hamen/material-3-skill) 🎯 | skill | 1.6k | 🟢 | 🤖🧩 | MD3 tokens, theming, 30+ components, responsive layout, MD3 audits |
+| [Superdesign](https://github.com/superdesigndev/superdesign-skill) | skill | 1.2k | 🟢 | 🤖🧩 | Design skill for Claude Code, Cursor and Codex: finds a design direction, sets up design systems, and generates UI, presentations and graphics on an infinite canvas via the Superdesign CLI |
+| [Mobile App UI/UX Design](https://github.com/ceorkm/mobile-app-ui-design) | skill | 774 | ⚪ | 🤖 | Mobile app UI/UX design skill for React Native, Flutter and SwiftUI: 5-step design process, industry conventions, typography, 60/30/10 color and 8-point spacing |
+| [Platform Design Skills](https://github.com/ehmo/platform-design-skills) | skill | 714 | 🟢 | 🤖 | Platform design skill pack: 450+ rules from Apple HIG, Material Design 3 and WCAG 2.2, one skill each for iOS, iPadOS, macOS, watchOS, visionOS, tvOS, Android and Web |
+| [craft](https://github.com/diego3g/craft) | skill | 596 | 🟢 | 🤖🧩 | Design skills for AI agents: /craft-setup writes a design brief, /craft designs screens with every state from your design system and reviews them; works with Paper, pen.dev, Figma, Penpot or HTML |
+| [Material Design 3 UI/UX Skill](https://github.com/skydashnet/material-design-3-ui-skill) | skill | 515 | 🟢 | 🤖 | Agent skill for designing, reviewing and implementing UI with Material Design 3, Material You and M3 Expressive: accessibility, adaptive layouts and semantic tokens |
 | [naksha-studio](https://github.com/Adityaraj0421/naksha-studio) | skill | 359 | 🟢 | 🤖 | A virtual design team for Claude Code, Cursor, Windsurf, Gemini CLI, and Copilot — 30 roles, 70 commands, 16,000+ lines of expert design knowledge. Your agency's design brain, inside your terminal. |
+| [dembrandt-skills](https://github.com/dembrandt/dembrandt-skills) | skill | 268 | 🟢 | 🤖🧩 | Senior-level UX and design-system knowledge packaged as ~45 skills (component consistency, color, elevation, app shells, data views) so the agent applies it automatically |
 | [generate-icons](https://github.com/sergiobanhos/generate-icons) | skill | 264 | 🟢 | 🤖 | Agent skill that draws an original icon library matching your design system: it reads your tokens, fonts and current icons, fixes a style sheet, shows a small sample inside your UI, then draws the full set as SVG and builds React, Vue, Svelte, React Native or SVG output (plus sprite, CSS and a review catalog). Never copies paths from existing icon sets. Python 3.8+, standard library only. |
 | [Tailwind v4 + shadcn](https://github.com/secondsky/claude-skills) 🎯 | skill | 257 | 🟢 | 🤖🧩 | Production-tested Tailwind v4 + shadcn/ui setup, dark mode, CSS-var debugging |
 | [design-system-ops](https://github.com/murphytrueman/design-system-ops) 🎯 | skill | 226 | 🟢 | 🤖🧩 | The ops work that keeps a design system alive |
@@ -124,6 +138,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 |---|---|--:|:-:|:-:|---|
 | [ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) 🎯 | skill | 3.3k | 🟢 | 🤖🧩 | DTCG tokens (3-tier) + 42 components + WCAG 2.2 + 138 design systems |
 | [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | A 14-skill pack for coding agents: extract a site's taste, film and photograph software, device frames, canvases, design tokens, UI clean-up, accessibility, and animation-jank fixes. Install with `npx skills add ibelick/skills`. |
+| [Refactoring UI skill](https://github.com/edisonmbli/refactoring-ui-skill) | skill | 622 | 🟢 | 🤖🧩 | Unofficial Claude skill derived from the book Refactoring UI: a web UI design rulebook and diagnostic layer with 151 tracked rules, design token generation and Tailwind mappings |
 | [design-system-ops](https://github.com/murphytrueman/design-system-ops) 🎯 | skill | 226 | 🟢 | 🤖🧩 | The ops work that keeps a design system alive |
 | [design-tokens-skill](https://github.com/ilikescience/design-tokens-skill) 🎯 | skill | 16 | 🟢 | 🤖 | Working with design tokens in DTCG format |
 
@@ -132,6 +147,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 
 | Tool | Kind | ⭐ | License | Agent | What it does |
 |---|---|--:|:-:|:-:|---|
+| [AI Design Skills (Elaya)](https://github.com/elayadesign/ai-design-skills) | skill | 17.9k | 🟢 | 🤖 | Design skills for AI coding tools: landing-page-design (intake, structure, conversion copy, full visual system) and figma-designer (structured Figma files with variables, styles and components) |
 | [claude2figma](https://github.com/senlindesign/claude2figma) 🎯 | skill | 210 | 🟢 | 🤖🧩 | Enforcement layer keeping AI on your design-system rails in Figma: tokens bound, components linked |
 | [claude-code-design-skills](https://github.com/scoobynko/claude-code-design-skills) ⚖️ | skill | 40 | 🟢 | 🤖 | Figma-to-code production workflow |
 | [figma-skill](https://github.com/nafiurrahmanniloy/figma-skill) 🎯 | skill | 2 | 🟢 | 🤖 | Universal Figma→code — browse, extract tokens, generate for 7 frameworks |
@@ -143,6 +159,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 |---|---|--:|:-:|:-:|---|
 | [Huashu Design 花叔設計](https://github.com/alchaincyf/huashu-design) 🎯 | skill | 31.2k | 🟢 | 🤖 | HTML-native skill — prototypes, slides, animations, design reviews |
 | [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | A 14-skill pack for coding agents: extract a site's taste, film and photograph software, device frames, canvases, design tokens, UI clean-up, accessibility, and animation-jank fixes. Install with `npx skills add ibelick/skills`. |
+| [craft](https://github.com/diego3g/craft) | skill | 596 | 🟢 | 🤖🧩 | Design skills for AI agents: /craft-setup writes a design brief, /craft designs screens with every state from your design system and reviews them; works with Paper, pen.dev, Figma, Penpot or HTML |
 
 <a id="task-3d"></a>
 ### 3D
@@ -166,12 +183,21 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 |---|---|--:|:-:|:-:|---|
 | [Frontend Design (Anthropic)](https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design) 🏛 | skill | 202.2k | ⚪ | 🤖🧩 | Official (Anthropic) — forces deliberate aesthetic choices, bans overused fonts |
 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⚖️ | skill | 155.9k | 🟢 | 🤖🧩 | Opinionated UI styling / UX rules bundle |
+| [Emil Kowalski skills](https://github.com/emilkowalski/skills) | skill | 68.2k | 🟢 | 🤖🧩 | Skills for designers and engineers by Emil Kowalski (Vercel, Linear): emil-design-eng, apple-design, mobile-native, animate, animate-expo, gestures and more |
 | [Hallmark](https://github.com/Nutlope/hallmark) | skill | 62.8k | 🟢 | 🤖🧩 | Anti-AI-slop design skill for Claude Code, Cursor and Codex |
 | [unslop](https://github.com/heydamir/unslop) | skill | 23.5k | 🟢 | 🤖🧩 | Claude skill that turns vibecoded, AI-looking UI into a designed interface |
+| [unslop-anything](https://github.com/erkamyaman/unslop-anything) | skill | 5.2k | 🟢 | 🤖🧩 | Agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps and websites; scores the app, removes AI tells, and can restyle to Material 3 or Apple HIG |
 | [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) 🎯 | skill | 4.4k | 🟢 | 🤖 | Small design-engineering details that compound into better interfaces |
 | [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | A 14-skill pack for coding agents: extract a site's taste, film and photograph software, device frames, canvases, design tokens, UI clean-up, accessibility, and animation-jank fixes. Install with `npx skills add ibelick/skills`. |
+| [unslop-ui](https://github.com/felipebasurto/unslop-ui) | skill | 1.3k | 🟢 | 🤖🧩 | Agent skill that cuts AI tells from UI copy, charts and dashboards: eyebrow labels, decorative numbering, botsplaining, decorative icons, badges and status dots |
+| [Superdesign](https://github.com/superdesigndev/superdesign-skill) | skill | 1.2k | 🟢 | 🤖🧩 | Design skill for Claude Code, Cursor and Codex: finds a design direction, sets up design systems, and generates UI, presentations and graphics on an infinite canvas via the Superdesign CLI |
 | [StyleSeed](https://github.com/bitjaru/styleseed) ⚖️ | skill | 1.1k | 🟢 | 🤖🧩 | Slash-command skills for design judgment — coherence, hierarchy, UX writing |
+| [genjutsu](https://github.com/AThevon/genjutsu) | skill | 1.1k | 🟢 | 🤖🧩 | Design skills for motion, visual identity and whole websites across Web, Jetpack Compose and SwiftUI; shows the look and motion for approval before building, and audits model defaults |
 | [Unprompted](https://github.com/mocasus/unprompted) | skill | 735 | 🟢 | 🤖🔌 | Art-directed web design engine and anti-slop filter for coding agents: 40 craft rules across 7 progressive skills covering UI, copy, accessibility, and mobile. |
+| [Refactoring UI skill](https://github.com/edisonmbli/refactoring-ui-skill) | skill | 622 | 🟢 | 🤖🧩 | Unofficial Claude skill derived from the book Refactoring UI: a web UI design rulebook and diagnostic layer with 151 tracked rules, design token generation and Tailwind mappings |
+| [Redesign Skill](https://github.com/elayadesign/redesign-skill) | skill | 600 | 🟢 | 🤖 | Design audit for existing sites: finds generic patterns, missing states and sloppy code, then fixes them in place without rewriting the project |
+| [SwiftUI Design Skill](https://github.com/Wholiver/swiftui-design-skill) | skill | 226 | 🟢 | 🤖 | SwiftUI design skill: six rules against AI sloppiness, design direction consulting, brand asset guidelines and a five-dimension review |
+| [mobile-taste-skill](https://github.com/draftbit/mobile-taste-skill) | skill | 69 | 🟢 | 🤖🧩 | Anti-slop design taste for React Native / Expo apps, by Draftbit: six skills for building screens, navigation planning, design system, design review, and redesigning a screen or the whole app |
 | [Impeccable](https://github.com/pbakaus/impeccable) ⚖️ | skill | — | ⚪ | 🤖 | 20 design commands — typography, spacing, visual hierarchy |
 | [Taste Skill](https://github.com/Leonxlnx/taste-skill) 🎯 | skill | — | ⚪ | 🤖 | Open-source SKILL.md that stops agents producing cookie-cutter frontends |
 
@@ -180,10 +206,12 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 
 | Tool | Kind | ⭐ | License | Agent | What it does |
 |---|---|--:|:-:|:-:|---|
+| [Emil Kowalski skills](https://github.com/emilkowalski/skills) | skill | 68.2k | 🟢 | 🤖🧩 | Skills for designers and engineers by Emil Kowalski (Vercel, Linear): emil-design-eng, apple-design, mobile-native, animate, animate-expo, gestures and more |
 | [PixelFX](https://github.com/patch-gg/pixelfx) | skill | 13.1k | 🟢 | 🤖📚 | 244 procedural pixel-art effects and animations (fire, explosions, weather, UI) as small code snippets with live playback, palette editing, sprite-sheet export, and a Claude Code skill. |
 | [motion-design-skill](https://github.com/LottieFiles/motion-design-skill) 🏛 | skill | 3.9k | 🟢 | 🤖 | Motion design principles for AI agents: timing, easing, choreography, Disney principles |
 | [design-motion-principles](https://github.com/kylezantos/design-motion-principles) 🎯 | skill | 1.7k | 🟢 | 🤖 | Build with purposeful motion or audit existing animations (Emil Kowalski / Jakub Krehel / Jhey Tompkins) |
 | [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | A 14-skill pack for coding agents: extract a site's taste, film and photograph software, device frames, canvases, design tokens, UI clean-up, accessibility, and animation-jank fixes. Install with `npx skills add ibelick/skills`. |
+| [genjutsu](https://github.com/AThevon/genjutsu) | skill | 1.1k | 🟢 | 🤖🧩 | Design skills for motion, visual identity and whole websites across Web, Jetpack Compose and SwiftUI; shows the look and motion for approval before building, and audits model defaults |
 
 <a id="task-design-icons"></a>
 #### Icon libraries & icon design

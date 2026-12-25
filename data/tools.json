@@ -5250,6 +5250,1461 @@
    "url": "https://github.com/yihui-dev/skillry-skills"
   },
   {
+   "id": "unslop-anything",
+   "name": "unslop-anything",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/erkamyaman/unslop-anything",
+    "homepage": "https://unslop-anything.dev"
+   },
+   "summary": {
+    "en": "Agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps and websites; scores the app, removes AI tells, and can restyle to Material 3 or Apple HIG",
+    "zh-TW": "找出並修正行動 App、網頁 App 與網站上「一看就是 AI 做的」UI/UX：先評分、清除 AI 痕跡，也能改成 Material 3 或 Apple HIG 風格"
+   },
+   "tasks": [
+    "design.anti-slop"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude",
+     "codex"
+    ]
+   },
+   "relations": [
+    {
+     "type": "alternative",
+     "target": "unslop"
+    }
+   ],
+   "github": {
+    "stars": 5242,
+    "last_push": "2026-12-25",
+    "created_at": "2026-11-09",
+    "latest_release": "v4.0.0",
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-26",
+    "history": [
+     {
+      "date": "2026-12-26",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Web/app UI design skills similar to unslop; Gary asked to add them to awesome (t37u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/erkamyaman/unslop-anything",
+      "author": "@romanticamaj",
+      "date": "2026-12-26",
+      "evidence": "Found in GitHub search for unslop-like UI/UX design skills (t36u), presented to Gary, who asked to add them to awesome (t37u). Repo, SKILL.md/plugin manifest, license and stars checked via GitHub API on 2026-12-26."
+     }
+    ],
+    "verified_on": "2026-12-26"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/erkamyaman/unslop-anything"
+  },
+  {
+   "id": "unslop-ui",
+   "name": "unslop-ui",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/felipebasurto/unslop-ui"
+   },
+   "summary": {
+    "en": "Agent skill that cuts AI tells from UI copy, charts and dashboards: eyebrow labels, decorative numbering, botsplaining, decorative icons, badges and status dots",
+    "zh-TW": "清除 UI 文案、圖表與儀表板裡的 AI 痕跡：標題上方小標籤、裝飾性編號、多餘說明、裝飾 icon、徽章與狀態圓點"
+   },
+   "tasks": [
+    "design.anti-slop"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude",
+     "cursor"
+    ],
+    "agent_docs": [
+     "AGENTS.md"
+    ]
+   },
+   "relations": [
+    {
+     "type": "alternative",
+     "target": "unslop"
+    }
+   ],
+   "github": {
+    "stars": 1300,
+    "last_push": "2026-12-23",
+    "created_at": "2026-10-27",
+    "latest_release": "v2.0.0",
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "MIT",
+    "description": "Agent skill that cuts AI tells from UI copy, charts and dashboards: eyebrows, numbering, botsplaining, decorative icons, badges and status dots. Opt-in surface rules."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-26",
+    "history": [
+     {
+      "date": "2026-12-26",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Web/app UI design skills similar to unslop; Gary asked to add them to awesome (t37u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/felipebasurto/unslop-ui",
+      "author": "@romanticamaj",
+      "date": "2026-12-26",
+      "evidence": "Found in GitHub search for unslop-like UI/UX design skills (t36u), presented to Gary, who asked to add them to awesome (t37u). Repo, SKILL.md/plugin manifest, license and stars checked via GitHub API on 2026-12-26."
+     }
+    ],
+    "verified_on": "2026-12-26"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/felipebasurto/unslop-ui"
+  },
+  {
+   "id": "superdesign-skill",
+   "name": "Superdesign",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/superdesigndev/superdesign-skill",
+    "homepage": "https://superdesign.dev"
+   },
+   "summary": {
+    "en": "Design skill for Claude Code, Cursor and Codex: finds a design direction, sets up design systems, and generates UI, presentations and graphics on an infinite canvas via the Superdesign CLI",
+    "zh-TW": "給 Claude Code、Cursor、Codex 的設計 skill：找設計方向、建立設計系統，透過 Superdesign CLI 在無限畫布上產出 UI、簡報與圖像"
+   },
+   "tasks": [
+    "design.anti-slop",
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude",
+     "codex",
+     "cursor"
+    ],
+    "agent_docs": [
+     "AGENTS.md",
+     "CLAUDE.md"
+    ]
+   },
+   "github": {
+    "stars": 1199,
+    "last_push": "2026-08-21",
+    "created_at": "2026-01-21",
+    "latest_release": null,
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install: npx skills add superdesigndev/superdesign-skill. Powered by superdesign.dev"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-26",
+    "history": [
+     {
+      "date": "2026-12-26",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Web/app UI design skills similar to unslop; Gary asked to add them to awesome (t37u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/superdesigndev/superdesign-skill",
+      "author": "@romanticamaj",
+      "date": "2026-12-26",
+      "evidence": "Found in GitHub search for unslop-like UI/UX design skills (t36u), presented to Gary, who asked to add them to awesome (t37u). Repo, SKILL.md/plugin manifest, license and stars checked via GitHub API on 2026-12-26."
+     }
+    ],
+    "verified_on": "2026-12-26"
+   },
+   "notes": {
+    "en": "The skill is MIT; it drives the @superdesign/cli and the superdesign.dev service.",
+    "zh-TW": "skill 本身為 MIT；運作時會呼叫 @superdesign/cli 與 superdesign.dev 服務。"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/superdesigndev/superdesign-skill"
+  },
+  {
+   "id": "genjutsu",
+   "name": "genjutsu",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/AThevon/genjutsu",
+    "homepage": "https://genjutsu.athevon.dev"
+   },
+   "summary": {
+    "en": "Design skills for motion, visual identity and whole websites across Web, Jetpack Compose and SwiftUI; shows the look and motion for approval before building, and audits model defaults",
+    "zh-TW": "處理動效、視覺識別與整站設計的 skill，支援 Web、Jetpack Compose 與 SwiftUI；動手前先展示外觀與動效讓你確認，並檢查 AI 模型的預設套路"
+   },
+   "tasks": [
+    "design.anti-slop",
+    "design.motion-principles"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude",
+     "cursor"
+    ]
+   },
+   "github": {
+    "stars": 1061,
+    "last_push": "2026-12-23",
+    "created_at": "2026-03-28",
+    "latest_release": "v4.5.0",
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "NOASSERTION",
+    "description": "Design skills for Claude Code and other AI agents: motion, visual identity, whole websites. Web, Jetpack Compose and SwiftUI. Anti-AI-slop."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-26",
+    "history": [
+     {
+      "date": "2026-12-26",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Web/app UI design skills similar to unslop; Gary asked to add them to awesome (t37u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/AThevon/genjutsu",
+      "author": "@romanticamaj",
+      "date": "2026-12-26",
+      "evidence": "Found in GitHub search for unslop-like UI/UX design skills (t36u), presented to Gary, who asked to add them to awesome (t37u). Repo, SKILL.md/plugin manifest, license and stars checked via GitHub API on 2026-12-26."
+     }
+    ],
+    "verified_on": "2026-12-26"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/AThevon/genjutsu"
+  },
+  {
+   "id": "redesign-skill",
+   "name": "Redesign Skill",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/elayadesign/redesign-skill"
+   },
+   "summary": {
+    "en": "Design audit for existing sites: finds generic patterns, missing states and sloppy code, then fixes them in place without rewriting the project",
+    "zh-TW": "既有網站的設計審查：找出套版感、缺少的互動狀態與粗糙程式碼，直接原地修正，不重寫整個專案"
+   },
+   "tasks": [
+    "design.anti-slop"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "relations": [
+    {
+     "type": "alternative",
+     "target": "unslop"
+    }
+   ],
+   "github": {
+    "stars": 600,
+    "last_push": "2026-10-26",
+    "created_at": "2026-07-18",
+    "latest_release": "v1.0.0",
+    "archived": false,
+    "language": null,
+    "license_detected": "MIT",
+    "description": null
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-26",
+    "history": [
+     {
+      "date": "2026-12-26",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Web/app UI design skills similar to unslop; Gary asked to add them to awesome (t37u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/elayadesign/redesign-skill",
+      "author": "@romanticamaj",
+      "date": "2026-12-26",
+      "evidence": "Found in GitHub search for unslop-like UI/UX design skills (t36u), presented to Gary, who asked to add them to awesome (t37u). Repo, SKILL.md/plugin manifest, license and stars checked via GitHub API on 2026-12-26."
+     }
+    ],
+    "verified_on": "2026-12-26"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/elayadesign/redesign-skill"
+  },
+  {
+   "id": "ai-design-skills",
+   "name": "AI Design Skills (Elaya)",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/elayadesign/ai-design-skills"
+   },
+   "summary": {
+    "en": "Design skills for AI coding tools: landing-page-design (intake, structure, conversion copy, full visual system) and figma-designer (structured Figma files with variables, styles and components)",
+    "zh-TW": "給 AI 寫程式工具的設計 skill：landing-page-design（需求訪談、頁面結構、轉換文案與完整視覺系統）與 figma-designer（含變數、樣式與元件的結構化 Figma 檔）"
+   },
+   "tasks": [
+    "ui.design-system",
+    "ui.figma-handoff"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 17939,
+    "last_push": "2026-11-01",
+    "created_at": "2026-07-29",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": null
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-26",
+    "history": [
+     {
+      "date": "2026-12-26",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Web/app UI design skills similar to unslop; Gary asked to add them to awesome (t37u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/elayadesign/ai-design-skills",
+      "author": "@romanticamaj",
+      "date": "2026-12-26",
+      "evidence": "Found in GitHub search for unslop-like UI/UX design skills (t36u), presented to Gary, who asked to add them to awesome (t37u). Repo, SKILL.md/plugin manifest, license and stars checked via GitHub API on 2026-12-26."
+     }
+    ],
+    "verified_on": "2026-12-26"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/elayadesign/ai-design-skills"
+  },
+  {
+   "id": "interface-design",
+   "name": "Interface Design",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/Dammyjay93/interface-design",
+    "homepage": "https://interface-design.dev"
+   },
+   "summary": {
+    "en": "Design engineering for dashboards, apps, tools and admin panels (not marketing sites): craft, visual direction, and memory of design decisions across sessions for consistent UI",
+    "zh-TW": "針對儀表板、App、工具與後台（非行銷頁）的設計工程 skill：講究工藝、視覺方向，並跨對話記住設計決策以維持一致"
+   },
+   "tasks": [
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ]
+   },
+   "github": {
+    "stars": 6254,
+    "last_push": "2026-06-20",
+    "created_at": "2026-01-05",
+    "latest_release": "v2026.6.12.1248",
+    "archived": false,
+    "language": "Shell",
+    "license_detected": "MIT",
+    "description": "Design engineering for Claude Code. Craft, memory, and enforcement for consistent UI."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-26",
+    "history": [
+     {
+      "date": "2026-12-26",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Web/app UI design skills similar to unslop; Gary asked to add them to awesome (t37u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/Dammyjay93/interface-design",
+      "author": "@romanticamaj",
+      "date": "2026-12-26",
+      "evidence": "Found in GitHub search for unslop-like UI/UX design skills (t36u), presented to Gary, who asked to add them to awesome (t37u). Repo, SKILL.md/plugin manifest, license and stars checked via GitHub API on 2026-12-26."
+     }
+    ],
+    "verified_on": "2026-12-26"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/Dammyjay93/interface-design"
+  },
+  {
+   "id": "dashboard-design-skill",
+   "name": "Dashboard Design",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/abdiraimov-otabek/dashboard-design-skill"
+   },
+   "summary": {
+    "en": "Dashboard UI skill for web and SwiftUI: KPI tiles, charts, date pickers, ranked lists, states and layouts, with a screenshot QA pass; distilled from 127 shipped dashboards",
+    "zh-TW": "Web 與 SwiftUI 儀表板 UI skill：KPI 卡片、圖表、日期選擇、排名清單、各種狀態與版面，最後用截圖做視覺檢查；整理自 127 個上線儀表板"
+   },
+   "tasks": [
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ]
+   },
+   "github": {
+    "stars": 1686,
+    "last_push": "2026-12-09",
+    "created_at": "2026-10-20",
+    "latest_release": "v2.3.1",
+    "archived": false,
+    "language": "Shell",
+    "license_detected": "MIT",
+    "description": "A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and a screenshot QA pass. Distilled from 127 shipped dashboards."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-26",
+    "history": [
+     {
+      "date": "2026-12-26",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Web/app UI design skills similar to unslop; Gary asked to add them to awesome (t37u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
+      "author": "@romanticamaj",
+      "date": "2026-12-26",
+      "evidence": "Found in GitHub search for unslop-like UI/UX design skills (t36u), presented to Gary, who asked to add them to awesome (t37u). Repo, SKILL.md/plugin manifest, license and stars checked via GitHub API on 2026-12-26."
+     }
+    ],
+    "verified_on": "2026-12-26"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill"
+  },
+  {
+   "id": "refactoring-ui-skill",
+   "name": "Refactoring UI skill",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/edisonmbli/refactoring-ui-skill"
+   },
+   "summary": {
+    "en": "Unofficial Claude skill derived from the book Refactoring UI: a web UI design rulebook and diagnostic layer with 151 tracked rules, design token generation and Tailwind mappings",
+    "zh-TW": "非官方、取材自《Refactoring UI》一書的 Claude skill：網頁 UI 設計規則書與診斷層，含 151 條規則、設計 token 產生與 Tailwind 對應"
+   },
+   "tasks": [
+    "design.anti-slop",
+    "ui.tokens"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ],
+    "agent_docs": [
+     "AGENTS.md"
+    ]
+   },
+   "github": {
+    "stars": 622,
+    "last_push": "2026-11-16",
+    "created_at": "2026-08-20",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "NOASSERTION",
+    "description": "Unofficial Claude Skill derived from the book Refactoring UI — a design rulebook and diagnostic layer for web UI. 151 tracked rules, design token generation, and Tailwind mappings."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-26",
+    "history": [
+     {
+      "date": "2026-12-26",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Web/app UI design skills similar to unslop; Gary asked to add them to awesome (t37u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/edisonmbli/refactoring-ui-skill",
+      "author": "@romanticamaj",
+      "date": "2026-12-26",
+      "evidence": "Found in GitHub search for unslop-like UI/UX design skills (t36u), presented to Gary, who asked to add them to awesome (t37u). Repo, SKILL.md/plugin manifest, license and stars checked via GitHub API on 2026-12-26."
+     }
+    ],
+    "verified_on": "2026-12-26"
+   },
+   "notes": {
+    "en": "Unofficial; not affiliated with or endorsed by the book's authors.",
+    "zh-TW": "非官方專案，與原書作者無關，也未獲其背書。"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/edisonmbli/refactoring-ui-skill"
+  },
+  {
+   "id": "craft",
+   "name": "craft",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/diego3g/craft"
+   },
+   "summary": {
+    "en": "Design skills for AI agents: /craft-setup writes a design brief, /craft designs screens with every state from your design system and reviews them; works with Paper, pen.dev, Figma, Penpot or HTML",
+    "zh-TW": "給 AI agent 的設計 skill：/craft-setup 寫設計 brief，/craft 依你的設計系統設計含各種狀態的畫面並自我審查；支援 Paper、pen.dev、Figma、Penpot 或 HTML"
+   },
+   "tasks": [
+    "ui.prototyping",
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ]
+   },
+   "github": {
+    "stars": 596,
+    "last_push": "2026-11-23",
+    "created_at": "2026-11-15",
+    "latest_release": "v0.8.0",
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "NOASSERTION",
+    "description": "Design skills for AI agents: /craft-setup writes your design brief, /craft designs screens with every state from your design system and reviews them. Works with Paper, pen.dev, Figma or HTML."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-26",
+    "history": [
+     {
+      "date": "2026-12-26",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Web/app UI design skills similar to unslop; Gary asked to add them to awesome (t37u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/diego3g/craft",
+      "author": "@romanticamaj",
+      "date": "2026-12-26",
+      "evidence": "Found in GitHub search for unslop-like UI/UX design skills (t36u), presented to Gary, who asked to add them to awesome (t37u). Repo, SKILL.md/plugin manifest, license and stars checked via GitHub API on 2026-12-26."
+     }
+    ],
+    "verified_on": "2026-12-26"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/diego3g/craft"
+  },
+  {
+   "id": "dembrandt-skills",
+   "name": "dembrandt-skills",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/dembrandt/dembrandt-skills",
+    "homepage": "https://www.dembrandt.com/skills"
+   },
+   "summary": {
+    "en": "Senior-level UX and design-system knowledge packaged as ~45 skills (component consistency, color, elevation, app shells, data views) so the agent applies it automatically",
+    "zh-TW": "把資深 UX 與設計系統知識包成約 45 個 skill（元件一致性、色彩、層次、App 框架、資料檢視），讓 agent 自動套用"
+   },
+   "tasks": [
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ]
+   },
+   "github": {
+    "stars": 268,
+    "last_push": "2026-12-25",
+    "created_at": "2026-04-19",
+    "latest_release": null,
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "Senior-level UX and design-system knowledge, packaged so your AI agent applies it automatically."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-26",
+    "history": [
+     {
+      "date": "2026-12-26",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Web/app UI design skills similar to unslop; Gary asked to add them to awesome (t37u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/dembrandt/dembrandt-skills",
+      "author": "@romanticamaj",
+      "date": "2026-12-26",
+      "evidence": "Found in GitHub search for unslop-like UI/UX design skills (t36u), presented to Gary, who asked to add them to awesome (t37u). Repo, SKILL.md/plugin manifest, license and stars checked via GitHub API on 2026-12-26."
+     }
+    ],
+    "verified_on": "2026-12-26"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/dembrandt/dembrandt-skills"
+  },
+  {
+   "id": "emilkowalski-skills",
+   "name": "Emil Kowalski skills",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/emilkowalski/skills",
+    "homepage": "https://aiforui.dev/skills"
+   },
+   "summary": {
+    "en": "Skills for designers and engineers by Emil Kowalski (Vercel, Linear): emil-design-eng, apple-design, mobile-native, animate, animate-expo, gestures and more",
+    "zh-TW": "Emil Kowalski（Vercel、Linear）的設計師與工程師 skill 合集：emil-design-eng、apple-design、mobile-native、animate、animate-expo、gestures 等"
+   },
+   "tasks": [
+    "design.motion-principles",
+    "ui.mobile-motion",
+    "design.anti-slop"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ]
+   },
+   "github": {
+    "stars": 68164,
+    "last_push": "2026-12-17",
+    "created_at": "2026-03-16",
+    "latest_release": null,
+    "archived": false,
+    "language": "Markdown",
+    "license_detected": "MIT",
+    "description": "Skills for Designers and Engineers."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-26",
+    "history": [
+     {
+      "date": "2026-12-26",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Web/app UI design skills similar to unslop; Gary asked to add them to awesome (t37u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/emilkowalski/skills",
+      "author": "@romanticamaj",
+      "date": "2026-12-26",
+      "evidence": "Found in GitHub search for unslop-like UI/UX design skills (t36u), presented to Gary, who asked to add them to awesome (t37u). Repo, SKILL.md/plugin manifest, license and stars checked via GitHub API on 2026-12-26."
+     }
+    ],
+    "verified_on": "2026-12-26"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/emilkowalski/skills"
+  },
+  {
+   "id": "expo-skills",
+   "name": "Expo Skills",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/expo/skills"
+   },
+   "summary": {
+    "en": "Official Expo agent skills for building, deploying and debugging Expo apps, including expo-native-ui (native-feeling screens, Apple HIG styling) and expo-design-system",
+    "zh-TW": "Expo 官方 agent skill，用於開發、部署與除錯 Expo App，包含 expo-native-ui（原生質感畫面、Apple HIG 風格）與 expo-design-system"
+   },
+   "tasks": [
+    "ui.mobile-motion",
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ],
+    "agent_docs": [
+     "AGENTS.md",
+     "CLAUDE.md"
+    ]
+   },
+   "github": {
+    "stars": 4462,
+    "last_push": "2026-12-18",
+    "created_at": "2025-11-30",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "A collection of AI agent skills for working with Expo projects and Expo Application Services"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-26",
+    "history": [
+     {
+      "date": "2026-12-26",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Web/app UI design skills similar to unslop; Gary asked to add them to awesome (t37u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/expo/skills",
+      "author": "@romanticamaj",
+      "date": "2026-12-26",
+      "evidence": "Found in GitHub search for unslop-like UI/UX design skills (t36u), presented to Gary, who asked to add them to awesome (t37u). Repo, SKILL.md/plugin manifest, license and stars checked via GitHub API on 2026-12-26."
+     }
+    ],
+    "verified_on": "2026-12-26"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/expo/skills"
+  },
+  {
+   "id": "mobile-app-ui-design",
+   "name": "Mobile App UI/UX Design",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/ceorkm/mobile-app-ui-design"
+   },
+   "summary": {
+    "en": "Mobile app UI/UX design skill for React Native, Flutter and SwiftUI: 5-step design process, industry conventions, typography, 60/30/10 color and 8-point spacing",
+    "zh-TW": "適用 React Native、Flutter 與 SwiftUI 的行動 App UI/UX 設計 skill：五步驟設計流程、產業慣例、字體、60/30/10 配色與 8 點間距"
+   },
+   "tasks": [
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": null,
+    "name": null,
+    "class": "unknown",
+    "commercial_use": "unknown",
+    "note": "No LICENSE file at repo root (GitHub reports none); README badge says MIT."
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 774,
+    "last_push": "2026-10-28",
+    "created_at": "2026-02-15",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "none",
+    "description": "Professional mobile app UI/UX design skill for Claude Code"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-26",
+    "history": [
+     {
+      "date": "2026-12-26",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Web/app UI design skills similar to unslop; Gary asked to add them to awesome (t37u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/ceorkm/mobile-app-ui-design",
+      "author": "@romanticamaj",
+      "date": "2026-12-26",
+      "evidence": "Found in GitHub search for unslop-like UI/UX design skills (t36u), presented to Gary, who asked to add them to awesome (t37u). Repo, SKILL.md/plugin manifest, license and stars checked via GitHub API on 2026-12-26."
+     }
+    ],
+    "verified_on": "2026-12-26"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/ceorkm/mobile-app-ui-design"
+  },
+  {
+   "id": "platform-design-skills",
+   "name": "Platform Design Skills",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/ehmo/platform-design-skills"
+   },
+   "summary": {
+    "en": "Platform design skill pack: 450+ rules from Apple HIG, Material Design 3 and WCAG 2.2, one skill each for iOS, iPadOS, macOS, watchOS, visionOS, tvOS, Android and Web",
+    "zh-TW": "平台設計 skill 包：整理 450+ 條 Apple HIG、Material Design 3 與 WCAG 2.2 規範，iOS、iPadOS、macOS、watchOS、visionOS、tvOS、Android 與 Web 各一個 skill"
+   },
+   "tasks": [
+    "ui.design-system",
+    "ui.mobile-motion"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "agent_docs": [
+     "AGENTS.md",
+     "CLAUDE.md"
+    ]
+   },
+   "github": {
+    "stars": 714,
+    "last_push": "2026-12-23",
+    "created_at": "2026-02-01",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "MIT",
+    "description": "Platform design skill pack: 300+ rules for Apple HIG, Material Design 3, and WCAG 2.2 across iOS, iPadOS, macOS, watchOS, visionOS, tvOS, Android, and Web."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-26",
+    "history": [
+     {
+      "date": "2026-12-26",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Web/app UI design skills similar to unslop; Gary asked to add them to awesome (t37u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/ehmo/platform-design-skills",
+      "author": "@romanticamaj",
+      "date": "2026-12-26",
+      "evidence": "Found in GitHub search for unslop-like UI/UX design skills (t36u), presented to Gary, who asked to add them to awesome (t37u). Repo, SKILL.md/plugin manifest, license and stars checked via GitHub API on 2026-12-26."
+     }
+    ],
+    "verified_on": "2026-12-26"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/ehmo/platform-design-skills"
+  },
+  {
+   "id": "material-design-3-ui-skill",
+   "name": "Material Design 3 UI/UX Skill",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/skydashnet/material-design-3-ui-skill"
+   },
+   "summary": {
+    "en": "Agent skill for designing, reviewing and implementing UI with Material Design 3, Material You and M3 Expressive: accessibility, adaptive layouts and semantic tokens",
+    "zh-TW": "用 Material Design 3、Material You 與 M3 Expressive 設計、審查與實作 UI 的 agent skill：無障礙、自適應版面與語意化 token"
+   },
+   "tasks": [
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "relations": [
+    {
+     "type": "alternative",
+     "target": "material-3-skill"
+    }
+   ],
+   "github": {
+    "stars": 515,
+    "last_push": "2026-09-30",
+    "created_at": "2026-08-17",
+    "latest_release": "v1.1.1",
+    "archived": false,
+    "language": "PowerShell",
+    "license_detected": "MIT",
+    "description": "A reusable Agent Skill for designing, reviewing, and implementing UI/UX with Google Material Design 3, Material You, M3 Expressive, accessibility, adaptive layouts, and semantic design tokens."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-26",
+    "history": [
+     {
+      "date": "2026-12-26",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Web/app UI design skills similar to unslop; Gary asked to add them to awesome (t37u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/skydashnet/material-design-3-ui-skill",
+      "author": "@romanticamaj",
+      "date": "2026-12-26",
+      "evidence": "Found in GitHub search for unslop-like UI/UX design skills (t36u), presented to Gary, who asked to add them to awesome (t37u). Repo, SKILL.md/plugin manifest, license and stars checked via GitHub API on 2026-12-26."
+     }
+    ],
+    "verified_on": "2026-12-26"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/skydashnet/material-design-3-ui-skill"
+  },
+  {
+   "id": "swiftui-design-skill",
+   "name": "SwiftUI Design Skill",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/Wholiver/swiftui-design-skill"
+   },
+   "summary": {
+    "en": "SwiftUI design skill: six rules against AI sloppiness, design direction consulting, brand asset guidelines and a five-dimension review",
+    "zh-TW": "SwiftUI 設計 skill：6 條去 AI 味鐵則、設計方向諮詢、品牌素材規範與五面向審查"
+   },
+   "tasks": [
+    "design.anti-slop"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 226,
+    "last_push": "2026-05-01",
+    "created_at": "2026-04-30",
+    "latest_release": "v1.0.0",
+    "archived": false,
+    "language": null,
+    "license_detected": "MIT",
+    "description": "SwiftUI Front-End Design Skills — Six Ironclad Rules Against AI Sloppiness, Design Direction Consulting, Brand Asset Guidelines, and Five-Dimensional Review. Supports all AI agent platforms, including Claude Code, Cursor, Codex, and OpenCode."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-26",
+    "history": [
+     {
+      "date": "2026-12-26",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Web/app UI design skills similar to unslop; Gary asked to add them to awesome (t37u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/Wholiver/swiftui-design-skill",
+      "author": "@romanticamaj",
+      "date": "2026-12-26",
+      "evidence": "Found in GitHub search for unslop-like UI/UX design skills (t36u), presented to Gary, who asked to add them to awesome (t37u). Repo, SKILL.md/plugin manifest, license and stars checked via GitHub API on 2026-12-26."
+     }
+    ],
+    "verified_on": "2026-12-26"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/Wholiver/swiftui-design-skill"
+  },
+  {
+   "id": "mobile-taste-skill",
+   "name": "mobile-taste-skill",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/draftbit/mobile-taste-skill"
+   },
+   "summary": {
+    "en": "Anti-slop design taste for React Native / Expo apps, by Draftbit: six skills for building screens, navigation planning, design system, design review, and redesigning a screen or the whole app",
+    "zh-TW": "Draftbit 出品，React Native／Expo App 的去 AI 味設計品味：6 個 skill，涵蓋畫面建置、導覽規劃、設計系統、設計審查，以及單頁或整個 App 重設計"
+   },
+   "tasks": [
+    "design.anti-slop",
+    "ui.mobile-motion"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ]
+   },
+   "relations": [
+    {
+     "type": "derived-from",
+     "target": "taste-skill"
+    }
+   ],
+   "github": {
+    "stars": 69,
+    "last_push": "2026-07-02",
+    "created_at": "2026-07-02",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "NOASSERTION",
+    "description": "Anti-slop design taste for React Native / Expo apps. A Claude Code skill for screens, navigation, and motion that don't look AI-generated."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-26",
+    "history": [
+     {
+      "date": "2026-12-26",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Web/app UI design skills similar to unslop; Gary asked to add them to awesome (t37u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/draftbit/mobile-taste-skill",
+      "author": "@romanticamaj",
+      "date": "2026-12-26",
+      "evidence": "Found in GitHub search for unslop-like UI/UX design skills (t36u), presented to Gary, who asked to add them to awesome (t37u). Repo, SKILL.md/plugin manifest, license and stars checked via GitHub API on 2026-12-26."
+     }
+    ],
+    "verified_on": "2026-12-26"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/draftbit/mobile-taste-skill"
+  },
+  {
    "id": "awesome-python-scientific-audio",
    "name": "awesome-python-scientific-audio",
    "kind": "collection",
