@@ -4,7 +4,7 @@
 
 **給 AI agent 的動態、動畫與 UI 設計 skill 精選索引**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-89-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-92-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [English](README.md)
 
@@ -32,9 +32,9 @@
 ## 我想要…
 
 - **動態圖像** — [網頁動畫（Motion／GSAP／捲動）](#task-motion-web-animation) (11) · [向量／Lottie 動畫](#task-motion-vector-lottie) (4)
-- **UI 設計** — [手機／React Native 動態](#task-ui-mobile-motion) (5) · [Shader／生成式視覺](#task-ui-shaders) (5) · [設計系統與元件庫](#task-ui-design-system) (30) · [設計 Token](#task-ui-tokens) (5) · [設計轉程式／Figma 交付](#task-ui-figma-handoff) (4) · [原型與設計審查](#task-ui-prototyping) (3)
+- **UI 設計** — [手機／React Native 動態](#task-ui-mobile-motion) (5) · [Shader／生成式視覺](#task-ui-shaders) (5) · [設計系統與元件庫](#task-ui-design-system) (30) · [設計 Token](#task-ui-tokens) (5) · [設計轉程式／Figma 交付](#task-ui-figma-handoff) (4) · [原型與設計審查](#task-ui-prototyping) (6)
 - **3D** — [網頁 3D](#task-3d-web) (3)
-- **設計與質感** — [設計判斷／去 AI 味](#task-design-anti-slop) (19) · [動態原則與品味](#task-design-motion-principles) (6) · [Icon 圖庫與 Icon 設計](#task-design-icons) (2)
+- **設計與質感** — [設計判斷／去 AI 味](#task-design-anti-slop) (20) · [動態原則與品味](#task-design-motion-principles) (6) · [Icon 圖庫與 Icon 設計](#task-design-icons) (2)
 - **其他清單** — [其他精選清單](#task-meta-collection) (15)
 
 <a id="by-task"></a>
@@ -159,7 +159,10 @@
 |---|---|--:|:-:|:-:|---|
 | [Huashu Design 花叔設計](https://github.com/alchaincyf/huashu-design) 🎯 | skill | 31.2k | 🟢 | 🤖 | HTML 原生 skill：原型、簡報、動畫、設計審查 |
 | [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | 給寫程式 agent 的 14 個 skill 合集：從網站抽出品味、把軟體拍成產品影片或照片、裝置外框、畫布比較、設計 token、介面清理、無障礙與動畫卡頓修復。用 `npx skills add ibelick/skills` 安裝。 |
+| [tastelab](https://github.com/PostHog/tastelab) | MCP | 807 | ⚪ | 🔌 | PostHog 的本地 MCP server，用來校正設計品味：coding agent 遇到 UI、動效或文案決策時，會並排顯示草圖讓你挑選或修改 |
+| [Origami Studio](https://github.com/facebookincubator/origami-oss) | 應用程式 | 690 | 🟢 | — | Meta 開源的 macOS Origami Studio：在畫布上排版 UI，並在節點編輯器串接手勢、邏輯與動畫，製作互動產品原型 |
 | [craft](https://github.com/diego3g/craft) | skill | 596 | 🟢 | 🤖🧩 | 給 AI agent 的設計 skill：/craft-setup 寫設計 brief，/craft 依你的設計系統設計含各種狀態的畫面並自我審查；支援 Paper、pen.dev、Figma、Penpot 或 HTML |
+| [HTML Canvas](https://github.com/tt-a1i/html-canvas) | 應用程式 | 305 | 🟢 | 🤖⌨️ | 在本地畫布上並排比較互動式 HTML 原型，並把標記的回饋交給 coding agent；附 agent skill |
 
 <a id="task-3d"></a>
 ### 3D
@@ -193,6 +196,7 @@
 | [Superdesign](https://github.com/superdesigndev/superdesign-skill) | skill | 1.2k | 🟢 | 🤖🧩 | 給 Claude Code、Cursor、Codex 的設計 skill：找設計方向、建立設計系統，透過 Superdesign CLI 在無限畫布上產出 UI、簡報與圖像 |
 | [StyleSeed](https://github.com/bitjaru/styleseed) ⚖️ | skill | 1.1k | 🟢 | 🤖🧩 | 設計判斷的 slash 指令 skill：一致性、層級、UX 文案 |
 | [genjutsu](https://github.com/AThevon/genjutsu) | skill | 1.1k | 🟢 | 🤖🧩 | 處理動效、視覺識別與整站設計的 skill，支援 Web、Jetpack Compose 與 SwiftUI；動手前先展示外觀與動效讓你確認，並檢查 AI 模型的預設套路 |
+| [tastelab](https://github.com/PostHog/tastelab) | MCP | 807 | ⚪ | 🔌 | PostHog 的本地 MCP server，用來校正設計品味：coding agent 遇到 UI、動效或文案決策時，會並排顯示草圖讓你挑選或修改 |
 | [Unprompted](https://github.com/mocasus/unprompted) | skill | 735 | 🟢 | 🤖🔌 | 給 coding agent 的 anti-slop 網頁設計引擎：40 條工藝規則與 7 個漸進式 skills，涵蓋 UI、文案、無障礙與行動版 |
 | [Refactoring UI skill](https://github.com/edisonmbli/refactoring-ui-skill) | skill | 622 | 🟢 | 🤖🧩 | 非官方、取材自《Refactoring UI》一書的 Claude skill：網頁 UI 設計規則書與診斷層，含 151 條規則、設計 token 產生與 Tailwind 對應 |
 | [Redesign Skill](https://github.com/elayadesign/redesign-skill) | skill | 600 | 🟢 | 🤖 | 既有網站的設計審查：找出套版感、缺少的互動狀態與粗糙程式碼，直接原地修正，不重寫整個專案 |

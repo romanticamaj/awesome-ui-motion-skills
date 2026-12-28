@@ -6705,6 +6705,219 @@
    "url": "https://github.com/draftbit/mobile-taste-skill"
   },
   {
+   "id": "origami-oss",
+   "name": "Origami Studio",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/facebookincubator/origami-oss",
+    "homepage": "https://origami.design"
+   },
+   "summary": {
+    "en": "Meta's open-sourced Origami Studio for macOS: design interactive product prototypes by laying out UI on a canvas and connecting gestures, logic and animation in a patch editor",
+    "zh-TW": "Meta 開源的 macOS Origami Studio：在畫布上排版 UI，並在節點編輯器串接手勢、邏輯與動畫，製作互動產品原型"
+   },
+   "tasks": [
+    "ui.prototyping"
+   ],
+   "interfaces": [
+    "desktop-app"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 690,
+    "last_push": "2026-12-20",
+    "created_at": "2026-12-16",
+    "latest_release": null,
+    "archived": false,
+    "language": "Objective-C++",
+    "license_detected": "Apache-2.0",
+    "description": "Origami Open Source Software repository. Origami Studio is Meta's macOS design and prototyping tool for turning interface ideas into interactive experiences. Its purpose is to help designers explore, demonstrate"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/facebookincubator/origami-oss",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/facebookincubator/origami-oss"
+  },
+  {
+   "id": "tastelab",
+   "name": "tastelab",
+   "kind": "mcp-server",
+   "source": {
+    "repo": "https://github.com/PostHog/tastelab"
+   },
+   "summary": {
+    "en": "Local MCP server by PostHog that calibrates design taste: when a coding agent faces a UI, motion or copy decision, it shows you sketches side by side and you pick or edit",
+    "zh-TW": "PostHog 的本地 MCP server，用來校正設計品味：coding agent 遇到 UI、動效或文案決策時，會並排顯示草圖讓你挑選或修改"
+   },
+   "tasks": [
+    "design.anti-slop",
+    "ui.prototyping"
+   ],
+   "interfaces": [
+    "mcp"
+   ],
+   "license": {
+    "spdx": null,
+    "name": null,
+    "class": "unknown",
+    "commercial_use": "unknown",
+    "note": "No LICENSE file in the repo (GitHub reports none)."
+   },
+   "agent": {
+    "skills": false,
+    "mcp": true
+   },
+   "github": {
+    "stars": 807,
+    "last_push": "2026-12-22",
+    "created_at": "2026-12-09",
+    "latest_release": "v0.2.1",
+    "archived": false,
+    "language": "Rust",
+    "license_detected": "none",
+    "description": "Interactive design, motion, and UI copy calibration server for humans and AI coding agents"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/PostHog/tastelab",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/PostHog/tastelab"
+  },
+  {
+   "id": "html-canvas",
+   "name": "HTML Canvas",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/tt-a1i/html-canvas"
+   },
+   "summary": {
+    "en": "Compare interactive HTML prototypes side by side on a local canvas and share pinned feedback with your coding agent; includes an agent skill",
+    "zh-TW": "在本地畫布上並排比較互動式 HTML 原型，並把標記的回饋交給 coding agent；附 agent skill"
+   },
+   "tasks": [
+    "ui.prototyping"
+   ],
+   "interfaces": [
+    "web-app",
+    "cli",
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 305,
+    "last_push": "2026-12-19",
+    "created_at": "2026-12-19",
+    "latest_release": null,
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "Compare interactive HTML prototypes on a local canvas and share pinned feedback with your coding agent."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/tt-a1i/html-canvas",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/tt-a1i/html-canvas"
+  },
+  {
    "id": "awesome-python-scientific-audio",
    "name": "awesome-python-scientific-audio",
    "kind": "collection",
