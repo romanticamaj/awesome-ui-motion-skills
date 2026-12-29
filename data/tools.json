@@ -2294,6 +2294,172 @@
    "url": "https://github.com/elayadesign/redesign-skill"
   },
   {
+   "id": "no-slop-ui",
+   "name": "no-slop-ui",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/LeoStehlik/no-slop-ui",
+    "homepage": "https://no-slop-ui.dev/"
+   },
+   "summary": {
+    "en": "Frontend design and review skill for dashboards, forms and tables; checks buried actions, readability and responsive layouts with a review checklist",
+    "zh-TW": "用於儀表板、表單與表格的前端設計及審查 skill，透過檢查清單找出不易發現的操作、難讀的內容與響應式版面問題"
+   },
+   "tasks": [
+    "design.anti-slop",
+    "ui.prototyping"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "codex",
+    "claude-code",
+    "cursor"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "agent_docs": [
+     "AGENTS.md"
+    ]
+   },
+   "github": {
+    "stars": 514,
+    "last_push": "2026-12-24",
+    "created_at": "2026-03-30",
+    "latest_release": "v0.8.3",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "Spot buried actions and hard-to-scan tables in AI-generated UI. A frontend design and review skill for Codex, Claude Code, OpenClaw and Cursor."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-30",
+    "history": [
+     {
+      "date": "2026-12-30",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Gary forwarded an X post listing anti-AI-slop UI tools and asked to add it to awesome (t46u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://x.com/aymenpursue/status/2137866272474050893",
+      "author": "@romanticamaj",
+      "date": "2026-12-30",
+      "evidence": "Recommended in @aymenpursue's X post; Gary asked to check it and add it to awesome. Repo, README, stars and license checked via GitHub API on 2026-12-30."
+     }
+    ],
+    "verified_on": "2026-12-30"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/LeoStehlik/no-slop-ui"
+  },
+  {
+   "id": "design-anti-slop",
+   "name": "design-anti-slop",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/prathameshagrawal/design-anti-slop"
+   },
+   "summary": {
+    "en": "Detects and fixes 25 generic AI design patterns across visual, structural and conceptual layers, before generating a page or by auditing an existing one",
+    "zh-TW": "偵測並修正 25 種常見的 AI 制式設計模式，涵蓋視覺、結構與概念層面，可在生成前提問或審查既有設計"
+   },
+   "tasks": [
+    "design.anti-slop",
+    "ui.prototyping"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "cursor",
+    "gemini",
+    "codex"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": null,
+    "name": "MIT (stated in README)",
+    "class": "unknown",
+    "commercial_use": "unknown",
+    "note": "The README states MIT, but the repo has no LICENSE file (GitHub reports none)."
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 244,
+    "last_push": "2026-05-10",
+    "created_at": "2026-05-10",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "none",
+    "description": "A Claude skill that stops AI-generated design from looking like AI-generated design."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-30",
+    "history": [
+     {
+      "date": "2026-12-30",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Gary forwarded an X post listing anti-AI-slop UI tools and asked to add it to awesome (t46u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://x.com/aymenpursue/status/2137866272474050893",
+      "author": "@romanticamaj",
+      "date": "2026-12-30",
+      "evidence": "Recommended in @aymenpursue's X post; Gary asked to check it and add it to awesome. Repo, README, stars and license checked via GitHub API on 2026-12-30."
+     }
+    ],
+    "verified_on": "2026-12-30"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/prathameshagrawal/design-anti-slop"
+  },
+  {
    "id": "swiftui-design-skill",
    "name": "SwiftUI Design Skill",
    "kind": "agent-skill",
@@ -2367,6 +2533,90 @@
    "health": "active",
    "agent_score": 3,
    "url": "https://github.com/Wholiver/swiftui-design-skill"
+  },
+  {
+   "id": "no-slop-design",
+   "name": "no-slop-design",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/agshinrajabov/no-slop-design"
+   },
+   "summary": {
+    "en": "Design skill that has coding agents research the brief, build a moodboard from real references, set design tokens, follow platform rules and score the result",
+    "zh-TW": "讓 coding agent 先研究需求、用真實參考建立情緒板、設定設計 Token、遵守平台規範，最後為成果評分的設計 skill"
+   },
+   "tasks": [
+    "design.anti-slop",
+    "ui.tokens"
+   ],
+   "interfaces": [
+    "agent-skill",
+    "plugin"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ]
+   },
+   "github": {
+    "stars": 184,
+    "last_push": "2026-09-25",
+    "created_at": "2026-09-03",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "A design skill for coding agents: research, a real moodboard, design tokens and platform rules — so the output does not read as AI-generated."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-30",
+    "history": [
+     {
+      "date": "2026-12-30",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Gary forwarded an X post listing anti-AI-slop UI tools and asked to add it to awesome (t46u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://x.com/aymenpursue/status/2137866272474050893",
+      "author": "@romanticamaj",
+      "date": "2026-12-30",
+      "evidence": "Recommended in @aymenpursue's X post; Gary asked to check it and add it to awesome. Repo, README, stars and license checked via GitHub API on 2026-12-30."
+     }
+    ],
+    "verified_on": "2026-12-30"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/agshinrajabov/no-slop-design"
   },
   {
    "id": "mobile-taste-skill",
@@ -4856,6 +5106,89 @@
    "health": "active",
    "agent_score": 3,
    "url": "https://github.com/imskyleen/animate-ui"
+  },
+  {
+   "id": "affectui",
+   "name": "affectUI",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/flohoeller/affectui",
+    "homepage": "https://www.affectui.com"
+   },
+   "summary": {
+    "en": "React components for AI agent interfaces (tool calls, traces, approvals) and general apps; each component is a single file, installable with the shadcn CLI or MCP",
+    "zh-TW": "用於 AI agent 介面（工具呼叫、執行追蹤、審批）與一般應用程式的 React 元件庫，每個元件只有一個檔案，可用 shadcn CLI 或 MCP 安裝"
+   },
+   "tasks": [
+    "ui.design-system"
+   ],
+   "interfaces": [
+    "library",
+    "mcp",
+    "agent-skill"
+   ],
+   "runs_in": [
+    "browser",
+    "claude-code",
+    "cursor",
+    "codex"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes",
+    "note": "Everything in the repository is MIT. Additional affectUI Pro components are a separate paid purchase and are not in the repository."
+   },
+   "agent": {
+    "skills": true,
+    "mcp": true
+   },
+   "github": {
+    "stars": 3023,
+    "last_push": "2026-12-29",
+    "created_at": "2026-10-03",
+    "latest_release": null,
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "MIT",
+    "description": "UI for AI agents. React components for what agents do – agent trees, tool calls, traces, handoffs and approvals – and for the rest of your app. One file each, install with shadcn or via MCP. Free and open source."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-30",
+    "history": [
+     {
+      "date": "2026-12-30",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Gary forwarded an X post listing anti-AI-slop UI tools and asked to add it to awesome (t46u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://x.com/aymenpursue/status/2137866272474050893",
+      "author": "@romanticamaj",
+      "date": "2026-12-30",
+      "evidence": "Recommended in @aymenpursue's X post; Gary asked to check it and add it to awesome. Repo, README, stars and license checked via GitHub API on 2026-12-30."
+     }
+    ],
+    "verified_on": "2026-12-30"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/flohoeller/affectui"
   },
   {
    "id": "nothing-design-skill",

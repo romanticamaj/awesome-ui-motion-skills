@@ -4,7 +4,7 @@
 
 **The deep, opinionated index of agent skills for motion, animation and UI design.**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-100-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--28-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-104-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--28-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [繁體中文](README.zh-TW.md)
 
@@ -32,9 +32,9 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 ## I want to…
 
 - **Motion graphics** — [Web animation — Motion / GSAP / scroll](#task-motion-web-animation) (12) · [Vector / Lottie animation](#task-motion-vector-lottie) (4)
-- **UI design** — [Mobile / React Native motion](#task-ui-mobile-motion) (5) · [Shaders / generative visuals](#task-ui-shaders) (7) · [Design systems & component libraries](#task-ui-design-system) (32) · [Design tokens](#task-ui-tokens) (5) · [Design → code / Figma handoff](#task-ui-figma-handoff) (4) · [Prototyping / design reviews](#task-ui-prototyping) (7)
+- **UI design** — [Mobile / React Native motion](#task-ui-mobile-motion) (5) · [Shaders / generative visuals](#task-ui-shaders) (7) · [Design systems & component libraries](#task-ui-design-system) (33) · [Design tokens](#task-ui-tokens) (6) · [Design → code / Figma handoff](#task-ui-figma-handoff) (4) · [Prototyping / design reviews](#task-ui-prototyping) (9)
 - **3D** — [Web 3D (browser)](#task-3d-web) (3)
-- **Design & taste** — [Design judgment / anti-"AI look"](#task-design-anti-slop) (20) · [Motion principles / taste](#task-design-motion-principles) (6) · [Icon libraries & icon design](#task-design-icons) (2)
+- **Design & taste** — [Design judgment / anti-"AI look"](#task-design-anti-slop) (23) · [Motion principles / taste](#task-design-motion-principles) (6) · [Icon libraries & icon design](#task-design-icons) (2)
 - **Meta** — [Other curated lists](#task-meta-collection) (17)
 
 <a id="by-task"></a>
@@ -117,6 +117,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [Expo Skills](https://github.com/expo/skills) | skill | 4.5k | 🟢 | 🤖🧩 | Official Expo agent skills for building, deploying and debugging Expo apps, including expo-native-ui (native-feeling screens, Apple HIG styling) and expo-design-system |
 | [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 3.9k | 🟢 | 🤖🧩 | A 14-skill pack for coding agents: extract a site's taste, film and photograph software, device frames, canvases, design tokens, UI clean-up, accessibility, and animation-jank fixes. Install with `npx skills add ibelick/skills`. |
 | [ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) 🎯 | skill | 3.4k | 🟢 | 🤖🧩 | DTCG tokens (3-tier) + 42 components + WCAG 2.2 + 138 design systems |
+| [affectUI](https://github.com/flohoeller/affectui) | library | 3.0k | 🟢 | 🤖🔌📚 | React components for AI agent interfaces (tool calls, traces, approvals) and general apps; each component is a single file, installable with the shadcn CLI or MCP |
 | [Nothing Design Skill](https://github.com/dominikmartn/nothing-design-skill) ⚖️ | skill | 3.0k | 🟢 | 🤖 | Nothing-inspired monochrome, typographic, industrial UI |
 | [Dashboard Design](https://github.com/abdiraimov-otabek/dashboard-design-skill) | skill | 1.7k | 🟢 | 🤖🧩 | Dashboard UI skill for web and SwiftUI: KPI tiles, charts, date pickers, ranked lists, states and layouts, with a screenshot QA pass; distilled from 127 shipped dashboards |
 | [Material Design 3](https://github.com/hamen/material-3-skill) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | MD3 tokens, theming, 30+ components, responsive layout, MD3 audits |
@@ -145,6 +146,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) 🎯 | skill | 3.4k | 🟢 | 🤖🧩 | DTCG tokens (3-tier) + 42 components + WCAG 2.2 + 138 design systems |
 | [Refactoring UI skill](https://github.com/edisonmbli/refactoring-ui-skill) | skill | 627 | 🟢 | 🤖🧩 | Unofficial Claude skill derived from the book Refactoring UI: a web UI design rulebook and diagnostic layer with 151 tracked rules, design token generation and Tailwind mappings |
 | [design-system-ops](https://github.com/murphytrueman/design-system-ops) 🎯 | skill | 247 | 🟢 | 🤖🧩 | The ops work that keeps a design system alive |
+| [no-slop-design](https://github.com/agshinrajabov/no-slop-design) | skill | 184 | 🟢 | 🤖🧩 | Design skill that has coding agents research the brief, build a moodboard from real references, set design tokens, follow platform rules and score the result |
 | [design-tokens-skill](https://github.com/ilikescience/design-tokens-skill) 🎯 | skill | 18 | 🟢 | 🤖 | Working with design tokens in DTCG format |
 
 <a id="task-ui-figma-handoff"></a>
@@ -168,7 +170,9 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [tastelab](https://github.com/PostHog/tastelab) | MCP | 809 | ⚪ | 🔌 | Local MCP server by PostHog that calibrates design taste: when a coding agent faces a UI, motion or copy decision, it shows you sketches side by side and you pick or edit |
 | [Origami Studio](https://github.com/facebookincubator/origami-oss) | app | 690 | 🟢 | — | Meta's open-sourced Origami Studio for macOS: design interactive product prototypes by laying out UI on a canvas and connecting gestures, logic and animation in a patch editor |
 | [craft](https://github.com/diego3g/craft) | skill | 599 | 🟢 | 🤖🧩 | Design skills for AI agents: /craft-setup writes a design brief, /craft designs screens with every state from your design system and reviews them; works with Paper, pen.dev, Figma, Penpot or HTML |
+| [no-slop-ui](https://github.com/LeoStehlik/no-slop-ui) | skill | 514 | 🟢 | 🤖 | Frontend design and review skill for dashboards, forms and tables; checks buried actions, readability and responsive layouts with a review checklist |
 | [HTML Canvas](https://github.com/tt-a1i/html-canvas) | app | 305 | 🟢 | 🤖⌨️ | Compare interactive HTML prototypes side by side on a local canvas and share pinned feedback with your coding agent; includes an agent skill |
+| [design-anti-slop](https://github.com/prathameshagrawal/design-anti-slop) | skill | 244 | ⚪ | 🤖 | Detects and fixes 25 generic AI design patterns across visual, structural and conceptual layers, before generating a page or by auditing an existing one |
 
 <a id="task-3d"></a>
 ### 3D
@@ -208,7 +212,10 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [Unprompted](https://github.com/mocasus/unprompted) | skill | 749 | 🟢 | 🤖🔌 | Art-directed web design engine and anti-slop filter for coding agents: 40 craft rules across 7 progressive skills covering UI, copy, accessibility, and mobile. |
 | [Refactoring UI skill](https://github.com/edisonmbli/refactoring-ui-skill) | skill | 627 | 🟢 | 🤖🧩 | Unofficial Claude skill derived from the book Refactoring UI: a web UI design rulebook and diagnostic layer with 151 tracked rules, design token generation and Tailwind mappings |
 | [Redesign Skill](https://github.com/elayadesign/redesign-skill) | skill | 602 | 🟢 | 🤖 | Design audit for existing sites: finds generic patterns, missing states and sloppy code, then fixes them in place without rewriting the project |
+| [no-slop-ui](https://github.com/LeoStehlik/no-slop-ui) | skill | 514 | 🟢 | 🤖 | Frontend design and review skill for dashboards, forms and tables; checks buried actions, readability and responsive layouts with a review checklist |
+| [design-anti-slop](https://github.com/prathameshagrawal/design-anti-slop) | skill | 244 | ⚪ | 🤖 | Detects and fixes 25 generic AI design patterns across visual, structural and conceptual layers, before generating a page or by auditing an existing one |
 | [SwiftUI Design Skill](https://github.com/Wholiver/swiftui-design-skill) | skill | 227 | 🟢 | 🤖 | SwiftUI design skill: six rules against AI sloppiness, design direction consulting, brand asset guidelines and a five-dimension review |
+| [no-slop-design](https://github.com/agshinrajabov/no-slop-design) | skill | 184 | 🟢 | 🤖🧩 | Design skill that has coding agents research the brief, build a moodboard from real references, set design tokens, follow platform rules and score the result |
 | [mobile-taste-skill](https://github.com/draftbit/mobile-taste-skill) | skill | 70 | 🟢 | 🤖🧩 | Anti-slop design taste for React Native / Expo apps, by Draftbit: six skills for building screens, navigation planning, design system, design review, and redesigning a screen or the whole app |
 
 <a id="task-design-motion-principles"></a>

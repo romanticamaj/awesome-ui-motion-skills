@@ -4,7 +4,7 @@
 
 **給 AI agent 的動態、動畫與 UI 設計 skill 精選索引**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-100-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--28-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-104-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--28-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [English](README.md)
 
@@ -32,9 +32,9 @@
 ## 我想要…
 
 - **動態圖像** — [網頁動畫（Motion／GSAP／捲動）](#task-motion-web-animation) (12) · [向量／Lottie 動畫](#task-motion-vector-lottie) (4)
-- **UI 設計** — [手機／React Native 動態](#task-ui-mobile-motion) (5) · [Shader／生成式視覺](#task-ui-shaders) (7) · [設計系統與元件庫](#task-ui-design-system) (32) · [設計 Token](#task-ui-tokens) (5) · [設計轉程式／Figma 交付](#task-ui-figma-handoff) (4) · [原型與設計審查](#task-ui-prototyping) (7)
+- **UI 設計** — [手機／React Native 動態](#task-ui-mobile-motion) (5) · [Shader／生成式視覺](#task-ui-shaders) (7) · [設計系統與元件庫](#task-ui-design-system) (33) · [設計 Token](#task-ui-tokens) (6) · [設計轉程式／Figma 交付](#task-ui-figma-handoff) (4) · [原型與設計審查](#task-ui-prototyping) (9)
 - **3D** — [網頁 3D](#task-3d-web) (3)
-- **設計與質感** — [設計判斷／去 AI 味](#task-design-anti-slop) (20) · [動態原則與品味](#task-design-motion-principles) (6) · [Icon 圖庫與 Icon 設計](#task-design-icons) (2)
+- **設計與質感** — [設計判斷／去 AI 味](#task-design-anti-slop) (23) · [動態原則與品味](#task-design-motion-principles) (6) · [Icon 圖庫與 Icon 設計](#task-design-icons) (2)
 - **其他清單** — [其他精選清單](#task-meta-collection) (17)
 
 <a id="by-task"></a>
@@ -117,6 +117,7 @@
 | [Expo Skills](https://github.com/expo/skills) | skill | 4.5k | 🟢 | 🤖🧩 | Expo 官方 agent skill，用於開發、部署與除錯 Expo App，包含 expo-native-ui（原生質感畫面、Apple HIG 風格）與 expo-design-system |
 | [ibelick/skills](https://github.com/ibelick/skills) 🎯 | skill | 3.9k | 🟢 | 🤖🧩 | 給寫程式 agent 的 14 個 skill 合集：從網站抽出品味、把軟體拍成產品影片或照片、裝置外框、畫布比較、設計 token、介面清理、無障礙與動畫卡頓修復。用 `npx skills add ibelick/skills` 安裝。 |
 | [ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) 🎯 | skill | 3.4k | 🟢 | 🤖🧩 | 三層 DTCG token＋42 元件＋WCAG 2.2＋138 套設計系統 |
+| [affectUI](https://github.com/flohoeller/affectui) | 函式庫 | 3.0k | 🟢 | 🤖🔌📚 | 用於 AI agent 介面（工具呼叫、執行追蹤、審批）與一般應用程式的 React 元件庫，每個元件只有一個檔案，可用 shadcn CLI 或 MCP 安裝 |
 | [Nothing Design Skill](https://github.com/dominikmartn/nothing-design-skill) ⚖️ | skill | 3.0k | 🟢 | 🤖 | Nothing 風格的單色、字體導向、工業感 UI |
 | [Dashboard Design](https://github.com/abdiraimov-otabek/dashboard-design-skill) | skill | 1.7k | 🟢 | 🤖🧩 | Web 與 SwiftUI 儀表板 UI skill：KPI 卡片、圖表、日期選擇、排名清單、各種狀態與版面，最後用截圖做視覺檢查；整理自 127 個上線儀表板 |
 | [Material Design 3](https://github.com/hamen/material-3-skill) 🎯 | skill | 1.7k | 🟢 | 🤖🧩 | Material Design 3：token、主題、30+ 元件、響應式、MD3 審查 |
@@ -145,6 +146,7 @@
 | [ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) 🎯 | skill | 3.4k | 🟢 | 🤖🧩 | 三層 DTCG token＋42 元件＋WCAG 2.2＋138 套設計系統 |
 | [Refactoring UI skill](https://github.com/edisonmbli/refactoring-ui-skill) | skill | 627 | 🟢 | 🤖🧩 | 非官方、取材自《Refactoring UI》一書的 Claude skill：網頁 UI 設計規則書與診斷層，含 151 條規則、設計 token 產生與 Tailwind 對應 |
 | [design-system-ops](https://github.com/murphytrueman/design-system-ops) 🎯 | skill | 247 | 🟢 | 🤖🧩 | 維護設計系統的日常營運工作 |
+| [no-slop-design](https://github.com/agshinrajabov/no-slop-design) | skill | 184 | 🟢 | 🤖🧩 | 讓 coding agent 先研究需求、用真實參考建立情緒板、設定設計 Token、遵守平台規範，最後為成果評分的設計 skill |
 | [design-tokens-skill](https://github.com/ilikescience/design-tokens-skill) 🎯 | skill | 18 | 🟢 | 🤖 | 處理 DTCG 格式的設計 token |
 
 <a id="task-ui-figma-handoff"></a>
@@ -168,7 +170,9 @@
 | [tastelab](https://github.com/PostHog/tastelab) | MCP | 809 | ⚪ | 🔌 | PostHog 的本地 MCP server，用來校正設計品味：coding agent 遇到 UI、動效或文案決策時，會並排顯示草圖讓你挑選或修改 |
 | [Origami Studio](https://github.com/facebookincubator/origami-oss) | 應用程式 | 690 | 🟢 | — | Meta 開源的 macOS Origami Studio：在畫布上排版 UI，並在節點編輯器串接手勢、邏輯與動畫，製作互動產品原型 |
 | [craft](https://github.com/diego3g/craft) | skill | 599 | 🟢 | 🤖🧩 | 給 AI agent 的設計 skill：/craft-setup 寫設計 brief，/craft 依你的設計系統設計含各種狀態的畫面並自我審查；支援 Paper、pen.dev、Figma、Penpot 或 HTML |
+| [no-slop-ui](https://github.com/LeoStehlik/no-slop-ui) | skill | 514 | 🟢 | 🤖 | 用於儀表板、表單與表格的前端設計及審查 skill，透過檢查清單找出不易發現的操作、難讀的內容與響應式版面問題 |
 | [HTML Canvas](https://github.com/tt-a1i/html-canvas) | 應用程式 | 305 | 🟢 | 🤖⌨️ | 在本地畫布上並排比較互動式 HTML 原型，並把標記的回饋交給 coding agent；附 agent skill |
+| [design-anti-slop](https://github.com/prathameshagrawal/design-anti-slop) | skill | 244 | ⚪ | 🤖 | 偵測並修正 25 種常見的 AI 制式設計模式，涵蓋視覺、結構與概念層面，可在生成前提問或審查既有設計 |
 
 <a id="task-3d"></a>
 ### 3D
@@ -208,7 +212,10 @@
 | [Unprompted](https://github.com/mocasus/unprompted) | skill | 749 | 🟢 | 🤖🔌 | 給 coding agent 的 anti-slop 網頁設計引擎：40 條工藝規則與 7 個漸進式 skills，涵蓋 UI、文案、無障礙與行動版 |
 | [Refactoring UI skill](https://github.com/edisonmbli/refactoring-ui-skill) | skill | 627 | 🟢 | 🤖🧩 | 非官方、取材自《Refactoring UI》一書的 Claude skill：網頁 UI 設計規則書與診斷層，含 151 條規則、設計 token 產生與 Tailwind 對應 |
 | [Redesign Skill](https://github.com/elayadesign/redesign-skill) | skill | 602 | 🟢 | 🤖 | 既有網站的設計審查：找出套版感、缺少的互動狀態與粗糙程式碼，直接原地修正，不重寫整個專案 |
+| [no-slop-ui](https://github.com/LeoStehlik/no-slop-ui) | skill | 514 | 🟢 | 🤖 | 用於儀表板、表單與表格的前端設計及審查 skill，透過檢查清單找出不易發現的操作、難讀的內容與響應式版面問題 |
+| [design-anti-slop](https://github.com/prathameshagrawal/design-anti-slop) | skill | 244 | ⚪ | 🤖 | 偵測並修正 25 種常見的 AI 制式設計模式，涵蓋視覺、結構與概念層面，可在生成前提問或審查既有設計 |
 | [SwiftUI Design Skill](https://github.com/Wholiver/swiftui-design-skill) | skill | 227 | 🟢 | 🤖 | SwiftUI 設計 skill：6 條去 AI 味鐵則、設計方向諮詢、品牌素材規範與五面向審查 |
+| [no-slop-design](https://github.com/agshinrajabov/no-slop-design) | skill | 184 | 🟢 | 🤖🧩 | 讓 coding agent 先研究需求、用真實參考建立情緒板、設定設計 Token、遵守平台規範，最後為成果評分的設計 skill |
 | [mobile-taste-skill](https://github.com/draftbit/mobile-taste-skill) | skill | 70 | 🟢 | 🤖🧩 | Draftbit 出品，React Native／Expo App 的去 AI 味設計品味：6 個 skill，涵蓋畫面建置、導覽規劃、設計系統、設計審查，以及單頁或整個 App 重設計 |
 
 <a id="task-design-motion-principles"></a>
